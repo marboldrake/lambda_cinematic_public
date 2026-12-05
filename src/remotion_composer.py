@@ -1,4 +1,4 @@
-"""Composición del vídeo final con Remotion (React) en lugar de FFmpeg.
+﻿"""Composición del vídeo final con Remotion (React) en lugar de FFmpeg.
 
 FFmpeg sigue siendo imprescindible para dos cosas que no cambian: convertir los
 frames PNG en un ``.mp4`` por escena y verificar la calidad del resultado. Lo que
@@ -22,7 +22,7 @@ import os
 import shutil
 import subprocess
 import time
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from pathlib import Path
 from typing import Final
 
@@ -109,6 +109,30 @@ def _publish(source: Path, target: Path) -> str:
     return target.relative_to(REMOTION_DIR / "public").as_posix()
 
 
+def _cover_for(
+    scene_id: int,
+    cover_clips: Mapping[int, Path] | None,
+    public_dir: Path,
+) -> str | None:
+    """Publica el clip externo de una escena y devuelve su ruta para Remotion.
+
+    Args:
+        scene_id: Escena del guion.
+        cover_clips: ``{scene_id: archivo}`` de los clips resueltos.
+        public_dir: Carpeta pública de la tanda.
+
+    Returns:
+        Ruta relativa para ``staticFile`` o ``None`` si no hay clip.
+    """
+    if not cover_clips:
+        return None
+    clip = cover_clips.get(scene_id)
+    if clip is None or not Path(clip).is_file():
+        return None
+    target = public_dir / f"cover_{scene_id:02d}{Path(clip).suffix}"
+    return _publish(Path(clip), target)
+
+
 def _build_props(
     scene_videos: Sequence[Path],
     script: VideoScript,
@@ -120,6 +144,7 @@ def _build_props(
     run_name: str,
     fps: int,
     closing_title: ClosingTitle | None = None,
+    cover_clips: Mapping[int, Path] | None = None,
 ) -> dict[str, object]:
     """Compone las props JSON de la composición de Remotion."""
     public = REMOTION_DIR / "public"
@@ -135,6 +160,7 @@ def _build_props(
                 "template": scene.template.value,
                 "background": scene.background_asset,
                 "pose": scene.character_pose,
+                "coverClip": _cover_for(scene.id, cover_clips, public / "run" / run_name),
             }
         )
 

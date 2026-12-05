@@ -8,6 +8,8 @@ export type SceneClip = {
   template: string;
   background: string;
   pose: string;
+  /** Clip de apoyo (b-roll) en la zona derecha; relativo a `public`. */
+  coverClip?: string | null;
 };
 
 export type CaptionWord = {

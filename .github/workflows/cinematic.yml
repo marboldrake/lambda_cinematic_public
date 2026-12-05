@@ -1,4 +1,4 @@
-# Producción de Shorts con motor cinematográfico (Lambda Cinematic).
+﻿# Producción de Shorts con motor cinematográfico (Lambda Cinematic).
 #
 # Solo ejecución manual: no hay cron y la publicación en YouTube está apagada.
 # El perfil visual se elige al lanzar el workflow (low / medium / high).
@@ -163,6 +163,7 @@ jobs:
             output/**/metadata.txt
             output/**/quality_report.json
             output/**/asset_plan.json
+            output/**/asset_resolution.json
             output/**/frames/render_diag.json
             output/**/work/compose_diag.json
             output/**/work/music_config.json

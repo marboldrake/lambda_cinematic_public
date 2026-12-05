@@ -1,4 +1,4 @@
-"""Ensamblaje del vídeo final.
+﻿"""Ensamblaje del vídeo final.
 
 Dos compositores intercambiables, con la misma entrada:
 
@@ -573,6 +573,7 @@ def compose(
     timeline: Timeline | None = None,
     animations: Mapping[int, float] | None = None,
     overlays: Mapping[int, Sequence[str]] | None = None,
+    cover_clips: Mapping[int, Path] | None = None,
 ) -> Path:
     """Ensambla el vídeo final con el compositor configurado.
 
@@ -657,6 +658,7 @@ def compose(
                 captions=caption_lines,
                 closing_title=title,
                 sfx_events=sfx_events,
+                cover_clips=cover_clips,
                 music_path=music_path,
                 output_path=Path(output_path),
                 work_dir=work,

@@ -1,4 +1,4 @@
-"""Orquestador de producción: N vídeos independientes por ejecución.
+﻿"""Orquestador de producción: N vídeos independientes por ejecución.
 
 Flujo por vídeo:
     guion (con plan de assets) -> TTS -> timeline -> música -> render -> montaje
@@ -283,7 +283,7 @@ def _resolve_cover_clips(
     discovery: object,
     directory: Path,
     result: VideoResult,
-) -> dict[int, str]:
+) -> dict[int, Path]:
     """Resuelve recursos externos para las escenas (biblioteca → Coverr).
 
     Args:
@@ -295,10 +295,10 @@ def _resolve_cover_clips(
     Returns:
         ``{scene_id: url}`` de los clips utilizables.
     """
-    from lib.asset_request_builder import build_requests  # noqa: PLC0415
+    from lib.asset_request_builder import build_requests, build_requests_with_ai  # noqa: PLC0415
     from lib.asset_resolver import resolve_requests, save_plan  # noqa: PLC0415
 
-    batch = build_requests(script, discovery)
+    batch = build_requests_with_ai(script, discovery) or build_requests(script, discovery)
     if not batch.requests:
         return {}
 
@@ -331,14 +331,12 @@ def _resolve_cover_clips(
         "items": [item.to_dict() for item in plan.items],
     }
 
-    clips: dict[int, str] = {}
+    clips: dict[int, Path] = {}
     for scene_id in sorted({item.scene_id for item in plan.items if item.usable}):
         chosen = plan.for_scene(scene_id)[0]
-        try:
-            relative = Path(chosen.path).resolve().relative_to(PROJECT_ROOT).as_posix()
-        except ValueError:
-            continue
-        clips[scene_id] = "/" + quote(relative, safe="/")
+        path = Path(chosen.path)
+        if path.is_file():
+            clips[scene_id] = path.resolve()
     return clips
 
 
@@ -439,7 +437,7 @@ def produce_video(
         result.timings["discovery"] = round(time.monotonic() - started, 2)
 
         started = time.monotonic()
-        cover_clips: dict[int, str] = {}
+        cover_clips: dict[int, Path] = {}
         try:
             cover_clips = _resolve_cover_clips(script, discovery, directory, result)
         except Exception as exc:  # noqa: BLE001 - nunca debe tumbar el vídeo
@@ -501,6 +499,7 @@ def produce_video(
             timeline=timeline,
             animations=animation_times,
             overlays=overlay_map,
+            cover_clips=cover_clips,
         )
         result.timings["compose"] = round(time.monotonic() - started, 2)
         compose_diag_path = work_dir / "compose_diag.json"

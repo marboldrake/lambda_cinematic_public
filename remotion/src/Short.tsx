@@ -11,6 +11,7 @@ import {
 import { Captions } from './Captions';
 import { ChapterTitle } from './ChapterTitle';
 import { ClosingTitle } from './ClosingTitle';
+import { SpotlightClip } from './SpotlightClip';
 import { useProjectFonts } from './Fonts';
 import type { SceneClip, ShortProps } from './types';
 
@@ -115,6 +116,7 @@ export const Short: React.FC<ShortProps> = ({
             layout="none"
           >
             <SceneShot scene={scene} index={index} durationInFrames={durationInFrames} />
+            <SpotlightClip clip={scene.coverClip} durationSec={scene.durationSec} />
             <Audio src={staticFile(scene.src)} />
             <ChapterTitle
               template={scene.template}
