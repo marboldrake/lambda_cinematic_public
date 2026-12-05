@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 *.egg-info/
@@ -42,3 +42,9 @@ assets/**
 !assets/fonts/**
 !assets/asset_catalog.json
 !assets/ASSET_NAMES.md
+
+# Estado local del proveedor de assets: puede contener URLs firmadas con la clave
+state/cover_cache.json
+state/cover_rate.json
+state/discovery/
+output/cover_assets/

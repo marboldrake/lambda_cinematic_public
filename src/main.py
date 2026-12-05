@@ -278,6 +278,70 @@ def _choose_script(
     return script
 
 
+def _resolve_cover_clips(
+    script: VideoScript,
+    discovery: object,
+    directory: Path,
+    result: VideoResult,
+) -> dict[int, str]:
+    """Resuelve recursos externos para las escenas (biblioteca → Coverr).
+
+    Args:
+        script: Guion del vídeo.
+        discovery: Plan visual del vídeo.
+        directory: Carpeta del vídeo.
+        result: Resultado en curso, donde se anota el resumen.
+
+    Returns:
+        ``{scene_id: url}`` de los clips utilizables.
+    """
+    from lib.asset_request_builder import build_requests  # noqa: PLC0415
+    from lib.asset_resolver import resolve_requests, save_plan  # noqa: PLC0415
+
+    batch = build_requests(script, discovery)
+    if not batch.requests:
+        return {}
+
+    library = None
+    library_root = PROJECT_ROOT / "assets"
+    if (library_root / "_library").is_dir():
+        try:
+            from lib.asset_library_manager import AssetLibrary  # noqa: PLC0415
+
+            library = AssetLibrary(library_root)
+        except Exception as exc:  # noqa: BLE001
+            LOGGER.warning("Biblioteca no disponible (%s); se consultará Coverr", exc)
+
+    provider = None
+    try:
+        from lib.cover_asset_provider import CoverProvider, api_key  # noqa: PLC0415
+
+        if api_key():
+            provider = CoverProvider(project_root=PROJECT_ROOT)
+        else:
+            LOGGER.info("Sin COVER_API_KEY: solo se usa la biblioteca local")
+    except Exception as exc:  # noqa: BLE001
+        LOGGER.warning("Proveedor de Coverr no disponible (%s)", exc)
+
+    plan = resolve_requests(batch, script, library=library, provider=provider, root=PROJECT_ROOT)
+    save_plan(plan, directory / "asset_resolution.json")
+    result.assets["cover"] = {
+        "calls": plan.cover_calls,
+        "skipped": plan.skipped,
+        "items": [item.to_dict() for item in plan.items],
+    }
+
+    clips: dict[int, str] = {}
+    for scene_id in sorted({item.scene_id for item in plan.items if item.usable}):
+        chosen = plan.for_scene(scene_id)[0]
+        try:
+            relative = Path(chosen.path).resolve().relative_to(PROJECT_ROOT).as_posix()
+        except ValueError:
+            continue
+        clips[scene_id] = "/" + quote(relative, safe="/")
+    return clips
+
+
 def produce_video(
     index: int,
     *,
@@ -373,6 +437,14 @@ def produce_video(
             }
             animation_times[item.scene_id] = ANIMATION_START_SEC
         result.timings["discovery"] = round(time.monotonic() - started, 2)
+
+        started = time.monotonic()
+        cover_clips: dict[int, str] = {}
+        try:
+            cover_clips = _resolve_cover_clips(script, discovery, directory, result)
+        except Exception as exc:  # noqa: BLE001 - nunca debe tumbar el vídeo
+            LOGGER.warning("Resolución de clips de Coverr falló (%s); se sigue sin ellos", exc)
+        result.timings["assets"] = round(time.monotonic() - started, 2)
         (directory / "asset_plan.json").write_text(
             json.dumps(result.assets, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",

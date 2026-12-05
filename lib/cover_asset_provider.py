@@ -452,8 +452,13 @@ class CoverProvider:
             )
             payload = json.loads(completed.stdout or "{}")
         except Exception as exc:  # noqa: BLE001 - ffprobe ausente
-            LOGGER.warning("Coverr: no se pudo validar %s (%s)", path.name, exc)
-            return {"ok": False, "duration_sec": 0.0, "width": 0, "height": 0}
+            LOGGER.warning("Coverr: ffprobe no disponible (%s); validación básica", exc)
+            try:
+                blob = Path(path).read_bytes()[:64]
+            except OSError:
+                return {"ok": False, "duration_sec": 0.0, "width": 0, "height": 0}
+            ok = len(blob) >= 24 and b"ftyp" in blob
+            return {"ok": ok, "duration_sec": 0.0, "width": 0, "height": 0}
 
         streams = payload.get("streams") or [{}]
         stream = streams[0] if streams else {}
