@@ -3786,6 +3786,283 @@
           ]
         }
       }
+    },
+    {
+      "date": "2026-12-05T16:46:12+00:00",
+      "title": "¿Y si la LUNA se acercara 10 veces más?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 47.54,
+      "scenes": 6,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-08T18:00:00Z",
+      "music": "cinematic / tensión apocalíptica",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "genre": "cinematic",
+          "emotion": "tensión apocalíptica",
+          "atmosphere": "oscura y colosal",
+          "bpm": 110,
+          "key_root": "C",
+          "scale": "minor",
+          "progression": [
+            0,
+            5,
+            3,
+            4
+          ],
+          "chords": "triads",
+          "percussion": "cinematic",
+          "bass_style": "sub",
+          "lead": "synth",
+          "pad": "dark",
+          "melody_density": 0.4,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.85,
+          "tension": 0.95,
+          "brightness": 0.3,
+          "impact_positions": [
+            0.1,
+            0.65,
+            0.8
+          ],
+          "phase_energy": {
+            "hook": 0.6,
+            "context": 0.45,
+            "development": 0.75,
+            "climax": 1.0,
+            "close": 0.35
+          },
+          "ending": "cut",
+          "variation_seed": 4921
+        },
+        "publish_at_utc": "2026-12-08T18:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "apocaliptic/postapocalypce1/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+                "at_sec": 0.1,
+                "duration_sec": 1.0,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "apocaliptic/postapocalypce1/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/postapocalypse1.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce2/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "nature/mixkit_storm_rumble_starting_2409",
+                "at_sec": 0.5,
+                "duration_sec": 2.0,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce2/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/postapocalypse2.png",
+            "pose": "enfadado",
+            "character_file": "assets/Personajes/astonauta/astronautra_enfadado.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cool_impact_movie_trailer_2909",
+                "at_sec": 0.2,
+                "duration_sec": 1.5,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce3/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.2,
+                "duration_sec": 2.0,
+                "gain": 0.9
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "close",
+            "background": "apocaliptic/postapocalypce4/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+            "pose": "saludando",
+            "character_file": "assets/Personajes/astonauta/astronautra_saludando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_positive_notification_951",
+                "at_sec": 0.5,
+                "duration_sec": 1.2,
+                "gain": 0.7
+              }
+            ]
+          }
+        ],
+        "visual_profile": "medium",
+        "discovery": {
+          "source": "heuristica",
+          "scenes": [
+            {
+              "scene_id": 1,
+              "concept": "¿Qué pasaría si la Luna estuviera diez veces más cerca?",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 2,
+              "concept": "Actualmente la Luna orbita a 384 mil kilómetros. Si se acercara, su atracción gr",
+              "primitive": "fall",
+              "animation": {
+                "id": "cf87325b55",
+                "kind": "fall",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/fall_cf87325b55.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "falling_object",
+                "description": "Objeto que cae con estela y flecha de gravedad",
+                "tags": [
+                  "fall",
+                  "falling_object"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: orbita"
+            },
+            {
+              "scene_id": 3,
+              "concept": "Veríamos mareas gigantescas. Las ciudades costeras quedarían sumergidas bajo ola",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 4,
+              "concept": "La enorme atracción gravitacional deformaría la corteza terrestre, desatando ter",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 5,
+              "concept": "¡Al cruzar el límite de Roche, la gravedad destruirá la Luna en mil pedazos, cre",
+              "primitive": "fall",
+              "animation": {
+                "id": "cf87325b55",
+                "kind": "fall",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/fall_cf87325b55.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "falling_object",
+                "description": "Objeto que cae con estela y flecha de gravedad",
+                "tags": [
+                  "fall",
+                  "falling_object"
+                ]
+              },
+              "overlays": [],
+              "rationale": "coincidencias: gravedad"
+            },
+            {
+              "scene_id": 6,
+              "concept": "¿Sobrevivirías a este apocalipsis espacial? ¡Dímelo en los comentarios y suscríb",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            }
+          ]
+        },
+        "cover": {
+          "calls": 4,
+          "skipped": 0,
+          "items": [
+            {
+              "request_id": "s5-fall",
+              "scene_id": 5,
+              "source": "coverr",
+              "path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/cover_assets/QVTv8H17IG.mp4",
+              "provider_id": "QVTv8H17IG",
+              "title": "Red apples",
+              "license_name": "coverr",
+              "attribution": "Vídeos: Coverr (coverr.co)",
+              "score": 0.5,
+              "reason": "encontrado en Coverr"
+            },
+            {
+              "request_id": "s2-fall",
+              "scene_id": 2,
+              "source": "coverr",
+              "path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/cover_assets/QVTv8H17IG.mp4",
+              "provider_id": "QVTv8H17IG",
+              "title": "Red apples",
+              "license_name": "coverr",
+              "attribution": "Vídeos: Coverr (coverr.co)",
+              "score": 0.5,
+              "reason": "encontrado en Coverr"
+            }
+          ]
+        }
+      }
     }
   ]
 }
