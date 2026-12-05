@@ -3463,6 +3463,329 @@
           ]
         }
       }
+    },
+    {
+      "date": "2026-12-05T16:16:19+00:00",
+      "title": "¿Y si la Tierra fuera EXPULSADA del Sistema Solar? 🌌",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 49.58,
+      "scenes": 6,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-08T18:00:00Z",
+      "music": "cinematic / tensión apocalíptica",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "genre": "cinematic",
+          "emotion": "tensión apocalíptica",
+          "atmosphere": "helada y sombría",
+          "bpm": 110,
+          "key_root": "D",
+          "scale": "minor",
+          "progression": [
+            0,
+            5,
+            3,
+            4
+          ],
+          "chords": "triads",
+          "percussion": "cinematic",
+          "bass_style": "sub",
+          "lead": "synth",
+          "pad": "dark",
+          "melody_density": 0.4,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.8,
+          "tension": 0.95,
+          "brightness": 0.2,
+          "impact_positions": [
+            0.08,
+            0.72
+          ],
+          "phase_energy": {
+            "hook": 0.6,
+            "context": 0.45,
+            "development": 0.65,
+            "climax": 0.95,
+            "close": 0.35
+          },
+          "ending": "riser",
+          "variation_seed": 8421
+        },
+        "publish_at_utc": "2026-12-08T18:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "apocaliptic/postapocalypce1/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+                "at_sec": 0.1,
+                "duration_sec": 1.0,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "apocaliptic/postapocalypce2/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce3/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_pensativo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "nature/mixkit_storm_rumble_starting_2409",
+                "at_sec": 0.2,
+                "duration_sec": 2.0,
+                "gain": 0.5
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce4/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+            "pose": "enfadado",
+            "character_file": "assets/Personajes/astonauta/astronautra_enfadado.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce1/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/postapocalypse1.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.1,
+                "duration_sec": 1.5,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "close",
+            "background": "apocaliptic/postapocalypce2/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/postapocalypse2.png",
+            "pose": "saludando",
+            "character_file": "assets/Personajes/astonauta/astronautra_saludando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 0.3,
+                "duration_sec": 1.0,
+                "gain": 0.6
+              }
+            ]
+          }
+        ],
+        "visual_profile": "medium",
+        "discovery": {
+          "source": "heuristica",
+          "scenes": [
+            {
+              "scene_id": 1,
+              "concept": "¿Qué pasaría si la Tierra fuera expulsada del Sistema Solar?",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 2,
+              "concept": "Si una estrella gigante pasara cerca, su gravedad rompería nuestra órbita, convi",
+              "primitive": "fall",
+              "animation": {
+                "id": "cf87325b55",
+                "kind": "fall",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/fall_cf87325b55.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "falling_object",
+                "description": "Objeto que cae con estela y flecha de gravedad",
+                "tags": [
+                  "fall",
+                  "falling_object"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: gravedad, orbita"
+            },
+            {
+              "scene_id": 3,
+              "concept": "En pocos meses, la temperatura caería a cien grados bajo cero. Los océanos se co",
+              "primitive": "fall",
+              "animation": {
+                "id": "cf87325b55",
+                "kind": "fall",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/fall_cf87325b55.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "falling_object",
+                "description": "Objeto que cae con estela y flecha de gravedad",
+                "tags": [
+                  "fall",
+                  "falling_object"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: cae, caer"
+            },
+            {
+              "scene_id": 4,
+              "concept": "Toda la red eléctrica colapsaría y la atmósfera empezaría a congelarse, lloviend",
+              "primitive": "flow",
+              "animation": {
+                "id": "7d6b5c3585",
+                "kind": "flow",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/flow_7d6b5c3585.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "particle_flow",
+                "description": "Partículas que recorren una trayectoria",
+                "tags": [
+                  "flow",
+                  "particle_flow"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: electric, red"
+            },
+            {
+              "scene_id": 5,
+              "concept": "¡Pero la vida no terminaría! La única supervivencia humana estaría bajo tierra, ",
+              "primitive": "reveal",
+              "animation": {
+                "id": "c2f8ef5990",
+                "kind": "reveal",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/reveal_c2f8ef5990.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "diagram_reveal",
+                "description": "Diagrama de barras que se despliega",
+                "tags": [
+                  "reveal",
+                  "diagram_reveal"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: anos, millones"
+            },
+            {
+              "scene_id": 6,
+              "concept": "¿Preferirías vivir en un búnker subterráneo o arriesgarte en la superficie conge",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            }
+          ]
+        },
+        "cover": {
+          "calls": 0,
+          "skipped": 4,
+          "items": [
+            {
+              "request_id": "s3-fall",
+              "scene_id": 3,
+              "source": "none",
+              "path": "",
+              "provider_id": "",
+              "title": "",
+              "license_name": "",
+              "attribution": "",
+              "score": 0.0,
+              "reason": "sin recurso adecuado; la escena usa su animación procedural"
+            },
+            {
+              "request_id": "s4-flow",
+              "scene_id": 4,
+              "source": "none",
+              "path": "",
+              "provider_id": "",
+              "title": "",
+              "license_name": "",
+              "attribution": "",
+              "score": 0.0,
+              "reason": "sin recurso adecuado; la escena usa su animación procedural"
+            },
+            {
+              "request_id": "s5-reveal",
+              "scene_id": 5,
+              "source": "none",
+              "path": "",
+              "provider_id": "",
+              "title": "",
+              "license_name": "",
+              "attribution": "",
+              "score": 0.0,
+              "reason": "sin recurso adecuado; la escena usa su animación procedural"
+            },
+            {
+              "request_id": "s2-fall",
+              "scene_id": 2,
+              "source": "none",
+              "path": "",
+              "provider_id": "",
+              "title": "",
+              "license_name": "",
+              "attribution": "",
+              "score": 0.0,
+              "reason": "sin recurso adecuado; la escena usa su animación procedural"
+            }
+          ]
+        }
+      }
     }
   ]
 }
