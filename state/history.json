@@ -3182,149 +3182,147 @@
       }
     },
     {
-      "date": "2026-12-05T15:24:43+00:00",
-      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "date": "2026-12-05T15:29:13+00:00",
+      "title": "¿Y si la Tierra se quedara sin oxígeno 5 segundos? 😱",
       "topic": "automático",
       "channel": "what_if",
-      "character": "filosofo",
-      "duration_sec": 42.37,
-      "scenes": 7,
+      "character": "astonauta",
+      "duration_sec": 38.78,
+      "scenes": 6,
       "video_id": null,
-      "file": "output\\video_01\\short.mp4",
+      "file": "output/video_01/short.mp4",
       "quality_passed": true,
-      "compositor": "ffmpeg",
-      "publish_at_utc": "2027-01-15T18:30:00Z",
-      "music": "cinematic / tensión creciente",
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-08T18:00:00Z",
+      "music": "cinematic / tensión dramática",
       "assets": {
         "channel": "what_if",
-        "character": "filosofo",
+        "character": "astonauta",
         "music": {
           "genre": "cinematic",
-          "emotion": "tensión creciente",
-          "atmosphere": "oscura y épica",
-          "bpm": 92,
-          "key_root": "D",
-          "scale": "minor",
+          "emotion": "tensión dramática",
+          "atmosphere": "caótica y destructiva",
+          "bpm": 125,
+          "key_root": "C",
+          "scale": "phrygian",
           "progression": [
             0,
-            5,
+            1,
             3,
-            4
+            0
           ],
-          "chords": "triads",
+          "chords": "power",
           "percussion": "cinematic",
           "bass_style": "sub",
-          "lead": "bell",
+          "lead": "synth",
           "pad": "dark",
-          "melody_density": 0.3,
-          "harmonic_rhythm_bars": 2,
-          "energy": 0.7,
-          "tension": 0.9,
-          "brightness": 0.25,
+          "melody_density": 0.4,
+          "harmonic_rhythm_bars": 1,
+          "energy": 0.85,
+          "tension": 0.95,
+          "brightness": 0.2,
           "impact_positions": [
-            0.15,
-            0.68
+            0.1,
+            0.55,
+            0.8
           ],
           "phase_energy": {
-            "hook": 0.55,
-            "context": 0.4,
-            "development": 0.6,
-            "climax": 0.95,
-            "close": 0.3
+            "hook": 0.6,
+            "context": 0.45,
+            "development": 0.75,
+            "climax": 0.98,
+            "close": 0.4
           },
-          "ending": "resolve",
-          "variation_seed": 11
+          "ending": "cut",
+          "variation_seed": 48291
         },
-        "publish_at_utc": "2027-01-15T18:30:00Z",
+        "publish_at_utc": "2026-12-08T18:00:00Z",
         "scenes": [
           {
             "id": 1,
             "template": "hook",
-            "background": "nature/nature_3",
-            "background_file": "assets/Backgrounds/nature/nature_3/origbig.png",
+            "background": "city/city_1",
+            "background_file": "assets/Backgrounds/city/city 1/10.png",
             "pose": "sorprendido",
-            "character_file": "assets/Personajes/filosofo/filosofo_sorprendido.png",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
             "overlays": [],
             "sfx": [
               {
-                "asset": "extras/mixkit_air_woosh_1489",
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
                 "at_sec": 0.2,
-                "duration_sec": 1.2,
-                "gain": 0.8
+                "duration_sec": 1.0,
+                "gain": 0.6
               }
             ]
           },
           {
             "id": 2,
             "template": "context",
-            "background": "nature/nature_1",
-            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "background": "city/city_2",
+            "background_file": "assets/Backgrounds/city/city 2/10.png",
             "pose": "explicativo",
-            "character_file": "assets/Personajes/filosofo/filosofo_explicativo.png",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
             "overlays": [],
             "sfx": []
           },
           {
             "id": 3,
             "template": "development",
-            "background": "nature/nature_5",
-            "background_file": "assets/Backgrounds/nature/nature_5/origbig.png",
-            "pose": "pensativo",
-            "character_file": "assets/Personajes/filosofo/filosofo_pensativo.png",
+            "background": "city/city_3",
+            "background_file": "assets/Backgrounds/city/city 3/7.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
             "overlays": [],
-            "sfx": []
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_electric_buzz_glitch_2594",
+                "at_sec": 1.0,
+                "duration_sec": 1.5,
+                "gain": 0.5
+              }
+            ]
           },
           {
             "id": 4,
             "template": "development",
-            "background": "nature/nature_2",
-            "background_file": "assets/Backgrounds/nature/nature_2/origbig.png",
-            "pose": "caminando",
-            "character_file": "assets/Personajes/filosofo/filosofo_caminando.png",
+            "background": "city/city_4",
+            "background_file": "assets/Backgrounds/city/city 4/9.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
             "overlays": [],
             "sfx": []
           },
           {
             "id": 5,
             "template": "climax",
-            "background": "nature/nature_4",
-            "background_file": "assets/Backgrounds/nature/nature_4/origbig.png",
-            "pose": "indicando",
-            "character_file": "assets/Personajes/filosofo/filosofo_indicando.png",
+            "background": "city/city_5",
+            "background_file": "assets/Backgrounds/city/city 5/7.png",
+            "pose": "enfadado",
+            "character_file": "assets/Personajes/astonauta/astronautra_enfadado.png",
             "overlays": [],
             "sfx": [
               {
                 "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
-                "at_sec": 0.4,
-                "duration_sec": 1.6,
-                "gain": 0.9
+                "at_sec": 0.5,
+                "duration_sec": 2.0,
+                "gain": 0.7
               }
             ]
           },
           {
             "id": 6,
-            "template": "development",
-            "background": "nature/nature_6",
-            "background_file": "assets/Backgrounds/nature/nature_6/origbig.png",
-            "pose": "feliz",
-            "character_file": "assets/Personajes/filosofo/filosofo_feliz.png",
-            "overlays": [],
-            "sfx": []
-          },
-          {
-            "id": 7,
             "template": "close",
-            "background": "nature/nature_7",
-            "background_file": "assets/Backgrounds/nature/nature_7/origbig.png",
-            "pose": "saludando",
-            "character_file": "assets/Personajes/filosofo/filosofo_saludando.png",
+            "background": "city/city_6",
+            "background_file": "assets/Backgrounds/city/city 6/8.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_pensativo.png",
             "overlays": [],
             "sfx": [
               {
-                "asset": "notfication/mixkit_bell_notification_933",
-                "at_sec": 3.6,
-                "duration_sec": 0.8,
-                "gain": 0.6
+                "asset": "human/mixkit_female_astonished_gasp_964",
+                "at_sec": 0.3,
+                "duration_sec": 1.0,
+                "gain": 0.5
               }
             ]
           }
@@ -3335,62 +3333,83 @@
           "scenes": [
             {
               "scene_id": 1,
-              "concept": "Si el Sol se apagara ahora, tardarías ocho minutos en notarlo.",
-              "primitive": null,
-              "animation": null,
+              "concept": "¿Qué pasaría si el planeta perdiera el oxígeno cinco segundos?",
+              "primitive": "pulse",
+              "animation": {
+                "id": "9051bc55f1",
+                "kind": "pulse",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/pulse_9051bc55f1.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "inflate_object",
+                "description": "Objeto que se expande y contrae (respiración)",
+                "tags": [
+                  "pulse",
+                  "inflate_object"
+                ]
+              },
               "overlays": [
                 "fianzas/fianza_balance"
               ],
-              "rationale": "sin conceptos visuales claros"
+              "rationale": "coincidencias: oxigeno"
             },
             {
               "scene_id": 2,
-              "concept": "La luz tarda ocho minutos en llegar. Cuando se apagara, seguiríamos viendo el ci",
-              "primitive": null,
-              "animation": null,
-              "overlays": [
-                "fianzas/fianza_balance"
-              ],
-              "rationale": "sin conceptos visuales claros"
+              "concept": "Parece poco tiempo, pero el oxígeno es el pegamento fundamental de nuestra infra",
+              "primitive": "pulse",
+              "animation": {
+                "id": "9051bc55f1",
+                "kind": "pulse",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/pulse_9051bc55f1.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "inflate_object",
+                "description": "Objeto que se expande y contrae (respiración)",
+                "tags": [
+                  "pulse",
+                  "inflate_object"
+                ]
+              },
+              "overlays": [],
+              "rationale": "coincidencias: oxigeno"
             },
             {
               "scene_id": 3,
-              "concept": "y la Tierra seguiría girando, congelándose desde la superficie hacia el interior",
-              "primitive": null,
-              "animation": null,
+              "concept": "Sin él, todo el concreto del mundo se desmoronaría al instante reduciéndose a me",
+              "primitive": "flow",
+              "animation": {
+                "id": "7d6b5c3585",
+                "kind": "flow",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/flow_7d6b5c3585.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "particle_flow",
+                "description": "Partículas que recorren una trayectoria",
+                "tags": [
+                  "flow",
+                  "particle_flow"
+                ]
+              },
               "overlays": [
+                "fianzas/fianza_sacodedinero",
                 "fianzas/fianza_balance"
               ],
-              "rationale": "sin conceptos visuales claros"
+              "rationale": "coincidencias: red"
             },
             {
               "scene_id": 4,
-              "concept": "En una semana las ciudades quedarían a oscuras y el agua empezaría a congelarse.",
-              "primitive": null,
-              "animation": null,
-              "overlays": [
-                "fianzas/fianza_balance"
-              ],
-              "rationale": "sin conceptos visuales claros"
-            },
-            {
-              "scene_id": 5,
-              "concept": "El pánico llegaría antes que el frío: sin luz no hay cosechas ni telecomunicacio",
-              "primitive": null,
-              "animation": null,
-              "overlays": [
-                "fianzas/fianza_balance"
-              ],
-              "rationale": "sin conceptos visuales claros"
-            },
-            {
-              "scene_id": 6,
-              "concept": "Pero la gravedad no cambiaría: la Tierra seguiría atrapada en su órbita.",
+              "concept": "Los aviones en pleno vuelo caerían en picada porque los motores de combustión se",
               "primitive": "fall",
               "animation": {
                 "id": "cf87325b55",
                 "kind": "fall",
-                "sheet_path": "C:\\Users\\arafa\\Documents\\lambda_cinematic_public\\output\\video_01\\animations\\fall_cf87325b55.png",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/fall_cf87325b55.png",
                 "frames": 24,
                 "frame_width": 256,
                 "frame_height": 256,
@@ -3405,11 +3424,35 @@
               "overlays": [
                 "fianzas/fianza_balance"
               ],
-              "rationale": "coincidencias: gravedad, orbita"
+              "rationale": "coincidencias: cae, caer"
             },
             {
-              "scene_id": 7,
-              "concept": "Así que el fin del mundo no sería tan rápido como te contaron. ¿Lo sabías?",
+              "scene_id": 5,
+              "concept": "Y lo peor: la corteza terrestre colapsaría, haciéndonos caer a todos hacia el ce",
+              "primitive": "fall",
+              "animation": {
+                "id": "cf87325b55",
+                "kind": "fall",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/fall_cf87325b55.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "falling_object",
+                "description": "Objeto que cae con estela y flecha de gravedad",
+                "tags": [
+                  "fall",
+                  "falling_object"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: cae, caer"
+            },
+            {
+              "scene_id": 6,
+              "concept": "¿Sobrevivirías a este escenario destructivo? ¡Escribe tu teoría en los comentari",
               "primitive": null,
               "animation": null,
               "overlays": [
