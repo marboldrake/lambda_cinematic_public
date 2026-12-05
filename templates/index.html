@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Lambda Cinematic · render</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #05060a;
+        overflow: hidden;
+      }
+      canvas {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      Lambda Cinematic: escenario 3D por capas + personaje 2D con contorno de
+      tinta. Playwright inyecta la escena (__initScene) y pide un frame por
+      instante (__renderFrame). Nada se anima por reloj propio.
+    -->
+    <script type="module">
+      import * as THREE from '../lib/vendor/three.module.js';
+      import { preloadTextures, createOverlay } from '../lib/asset_stage.js';
+      import { createCinematicStage } from '../lib/cinematic/stage.js';
+      import { createCinematicCharacter } from '../lib/cinematic/ink.js';
+      import { resolveProfile } from '../lib/cinematic/profiles.js';
+      import { buildHook } from './cinematic_scene.js';
+      import { buildContext } from './cinematic_scene.js';
+      import { buildDevelopment } from './cinematic_scene.js';
+      import { buildClimax } from './cinematic_scene.js';
+      import { buildClose } from './cinematic_scene.js';
+
+      const BUILDERS = {
+        hook: buildHook,
+        context: buildContext,
+        development: buildDevelopment,
+        climax: buildClimax,
+        close: buildClose,
+      };
+
+      let renderer = null;
+      let scene = null;
+      let camera = null;
+      let current = null;
+      let overlays = [];
+
+      window.__sceneReady = false;
+      window.__lastRenderError = null;
+      window.__lastTemplate = null;
+      window.__assetReport = null;
+
+      window.addEventListener('error', (event) => {
+        window.__lastRenderError = String(event.message ?? event.error ?? 'error');
+      });
+
+      window.__initScene = async (payload) => {
+        try {
+          window.__sceneReady = false;
+          window.__lastRenderError = null;
+          window.__assetReport = null;
+          current = null;
+          overlays = [];
+
+          const profile = resolveProfile(payload.visual_profile);
+          const poseUrls = (payload.pose_sequence ?? []).map((entry) => entry.url);
+
+          await preloadTextures(THREE, [
+            payload.background_url,
+            payload.character_url,
+            ...poseUrls,
+            ...(payload.overlay_urls ?? []),
+          ]);
+
+          if (renderer === null) {
+            renderer = new THREE.WebGLRenderer({
+              antialias: false,
+              preserveDrawingBuffer: true,
+              alpha: false,
+            });
+            renderer.setPixelRatio(1);
+            renderer.setSize(payload.width, payload.height);
+            renderer.setClearColor(0x05060a, 1);
+            document.body.appendChild(renderer.domElement);
+          } else {
+            renderer.setSize(payload.width, payload.height);
+          }
+
+          scene = new THREE.Scene();
+          scene.background = new THREE.Color(0x05060a);
+          scene.fog = new THREE.Fog(0x0a1224, 14, 34);
+
+          camera = new THREE.PerspectiveCamera(
+            45,
+            payload.width / payload.height,
+            0.1,
+            1000
+          );
+
+          const background = createCinematicStage(THREE, {
+            settings: profile.settings,
+            textureUrl: payload.background_url,
+            seed: payload.id ?? 1,
+            grade: payload.grade,
+          });
+          const character = createCinematicCharacter(THREE, {
+            emotion: payload.character_emotion,
+            textureUrl: payload.character_url,
+            poseSequence: payload.pose_sequence ?? [],
+            flags: profile.settings,
+          });
+
+          scene.add(background.group);
+          scene.add(character.group);
+
+          overlays = (payload.overlay_urls ?? [])
+            .map((url) => createOverlay(THREE, url))
+            .filter((overlay) => overlay !== null);
+          overlays.forEach((overlay) => scene.add(overlay.group));
+
+          window.__assetReport = {
+            profile: profile.name,
+            character: payload.character,
+            pose: payload.character_pose,
+            background: payload.background_asset,
+            character_texture: Boolean(payload.character_url),
+            background_texture: Boolean(payload.background_url),
+            overlays: overlays.length,
+            depth_layers: profile.settings.depthLayers,
+            particles: profile.settings.particles,
+            shafts: profile.settings.lightShafts,
+          };
+
+          current = window.renderScene(payload, {
+            THREE,
+            scene,
+            camera,
+            character,
+            background,
+            settings: profile.settings,
+            profile: profile.name,
+          });
+          if (current === null) {
+            return false;
+          }
+
+          current.update(0);
+          overlays.forEach((overlay) => overlay.update(0));
+          renderer.render(scene, camera);
+          window.__sceneReady = true;
+          return true;
+        } catch (error) {
+          window.__lastRenderError = String(error && error.stack ? error.stack : error);
+          window.__sceneReady = false;
+          return false;
+        }
+      };
+
+      /**
+       * Router explícito: la plantilla desconocida es un error, no un fallback.
+       *
+       * @param {object} sceneData Payload de la escena.
+       * @param {object} context Objetos ya creados.
+       * @returns {{update: (t: number) => void} | null}
+       */
+      window.renderScene = (sceneData, context) => {
+        const template = String(sceneData.template ?? '').toLowerCase();
+        const builder = BUILDERS[template];
+        if (typeof builder !== 'function') {
+          window.__lastRenderError =
+            `plantilla desconocida: ${JSON.stringify(sceneData.template)} ` +
+            `(válidas: ${Object.keys(BUILDERS).join(', ')})`;
+          window.__lastTemplate = null;
+          return null;
+        }
+        window.__lastTemplate = template;
+        return builder({ ...context, params: sceneData });
+      };
+
+      window.__renderFrame = (time) => {
+        if (!current) {
+          return false;
+        }
+        try {
+          current.update(time);
+          overlays.forEach((overlay) => overlay.update(time));
+          renderer.render(scene, camera);
+          return true;
+        } catch (error) {
+          window.__lastRenderError = String(error && error.stack ? error.stack : error);
+          return false;
+        }
+      };
+
+      window.__booted = true;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "id": "what_if",
+  "name": "What If",
+  "description": "Escenarios hipotéticos de divulgación: '¿qué pasaría si...?'. Canal abierto: cualquier personaje del catálogo puede protagonizar el vídeo.",
+  "locked_character": null,
+  "background_families": [],
+  "sfx_groups": [],
+  "overlay_groups": [],
+  "topic_domain": "escenarios hipotéticos, ciencia y curiosidades con un giro especulativo",
+  "tts_voice": "es-ES-AlvaroNeural",
+  "target_sec": 40
+}

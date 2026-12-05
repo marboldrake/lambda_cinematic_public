@@ -1,0 +1,44 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Secretos y configuracion local
+.env
+.env.*
+!.env.example
+
+# Salidas del pipeline
+output/
+frames/
+
+# Remotion: dependencias, temporales, render de pruebas y medios publicados
+remotion/node_modules/
+remotion/.tmp/
+remotion/out/
+remotion/public/run/
+remotion/public/demo/
+
+# Artefactos de herramientas locales
+graphify-out/
+.obsidian/
+
+# Sistema
+.DS_Store
+
+# Logs
+*.log
+remotion/demo-props.json
+remotion/public/fonts/
+
+# En el repositorio publico los assets viven en lambda-assets-library
+assets/**
+!assets/fonts/**
+!assets/asset_catalog.json
+!assets/ASSET_NAMES.md

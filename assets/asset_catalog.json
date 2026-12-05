@@ -1,0 +1,4617 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-04T15:29:11+00:00",
+  "counts": {
+    "characters": 10,
+    "backgrounds": 27,
+    "sfx": 472,
+    "overlays": 139
+  },
+  "characters": {
+    "abogado": {
+      "id": "abogado",
+      "display": "abogado",
+      "dir": "assets/Personajes/abogado",
+      "images": {
+        "agachado": "assets/Personajes/abogado/abogado_agachado.png",
+        "caminando": "assets/Personajes/abogado/abogado_caminando.png",
+        "cayendo": "assets/Personajes/abogado/abogado_cayendo.png",
+        "corriendo": "assets/Personajes/abogado/abogado_corriendo.png",
+        "enfadado": "assets/Personajes/abogado/abogado_enfadado.png",
+        "explicativo": "assets/Personajes/abogado/abogado_explicativo.png",
+        "feliz": "assets/Personajes/abogado/abogado_feliz.png",
+        "indicando": "assets/Personajes/abogado/abogado_indicando.png",
+        "pensativo": "assets/Personajes/abogado/abogado_pensativo.png",
+        "saludando": "assets/Personajes/abogado/abogado_saludando.png",
+        "sorprendido": "assets/Personajes/abogado/abogado_sorprendido.png",
+        "triste": "assets/Personajes/abogado/abogado_triste.png"
+      },
+      "poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "enfadado",
+        "explicativo",
+        "feliz",
+        "indicando",
+        "pensativo",
+        "saludando",
+        "sorprendido",
+        "triste"
+      ],
+      "emotion_poses": [
+        "enfadado",
+        "feliz",
+        "pensativo",
+        "sorprendido",
+        "triste"
+      ],
+      "motion_poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "explicativo",
+        "indicando",
+        "saludando"
+      ],
+      "default_pose": "explicativo"
+    },
+    "astonauta": {
+      "id": "astonauta",
+      "display": "astonauta",
+      "dir": "assets/Personajes/astonauta",
+      "images": {
+        "agachado": "assets/Personajes/astonauta/astronauta_agachado.png",
+        "caminando": "assets/Personajes/astonauta/astronauta_caminando.png",
+        "cayendo": "assets/Personajes/astonauta/astronauta_cayendo.png",
+        "corriendo": "assets/Personajes/astonauta/astronautra_corriendo.png",
+        "enfadado": "assets/Personajes/astonauta/astronautra_enfadado.png",
+        "explicativo": "assets/Personajes/astonauta/astronautra_explicativo.png",
+        "feliz": "assets/Personajes/astonauta/astronautra_feliz.png",
+        "idle": "assets/Personajes/astonauta/movimiento/astronauta_idle.png",
+        "indicando": "assets/Personajes/astonauta/astronautra_indicando.png",
+        "pensativo": "assets/Personajes/astonauta/astronautra_pensativo.png",
+        "saludando": "assets/Personajes/astonauta/astronautra_saludando.png",
+        "sorprendido": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+        "triste": "assets/Personajes/astonauta/astronautra_triste.png"
+      },
+      "poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "enfadado",
+        "explicativo",
+        "feliz",
+        "idle",
+        "indicando",
+        "pensativo",
+        "saludando",
+        "sorprendido",
+        "triste"
+      ],
+      "emotion_poses": [
+        "enfadado",
+        "feliz",
+        "pensativo",
+        "sorprendido",
+        "triste"
+      ],
+      "motion_poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "explicativo",
+        "idle",
+        "indicando",
+        "saludando"
+      ],
+      "default_pose": "explicativo"
+    },
+    "chef": {
+      "id": "chef",
+      "display": "chef",
+      "dir": "assets/Personajes/chef",
+      "images": {
+        "agachado": "assets/Personajes/chef/chef_agachado.png",
+        "caminando": "assets/Personajes/chef/chef_caminando.png",
+        "cayendo": "assets/Personajes/chef/chef_cayendo.png",
+        "corriendo": "assets/Personajes/chef/chef_corriendo.png",
+        "enfadado": "assets/Personajes/chef/chef_enfadado.png",
+        "explicativo": "assets/Personajes/chef/chef_explicativo.png",
+        "feliz": "assets/Personajes/chef/chef_feliz.png",
+        "idle": "assets/Personajes/chef/movimiento/chef_idle.png",
+        "indicando": "assets/Personajes/chef/chef_indicando.png",
+        "pensativo": "assets/Personajes/chef/chef_pensativo.png",
+        "saludando": "assets/Personajes/chef/chef_saludando.png",
+        "sorprendido": "assets/Personajes/chef/chef_sorprendido.png",
+        "triste": "assets/Personajes/chef/chef_triste.png"
+      },
+      "poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "enfadado",
+        "explicativo",
+        "feliz",
+        "idle",
+        "indicando",
+        "pensativo",
+        "saludando",
+        "sorprendido",
+        "triste"
+      ],
+      "emotion_poses": [
+        "enfadado",
+        "feliz",
+        "pensativo",
+        "sorprendido",
+        "triste"
+      ],
+      "motion_poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "explicativo",
+        "idle",
+        "indicando",
+        "saludando"
+      ],
+      "default_pose": "explicativo"
+    },
+    "filosofo": {
+      "id": "filosofo",
+      "display": "filosofo",
+      "dir": "assets/Personajes/filosofo",
+      "images": {
+        "agachado": "assets/Personajes/filosofo/filosofo_agachado.png",
+        "caminando": "assets/Personajes/filosofo/filosofo_caminando.png",
+        "cayendo": "assets/Personajes/filosofo/filosofo_cayendo.png",
+        "corriendo": "assets/Personajes/filosofo/filosofo_corriendo.png",
+        "enfadado": "assets/Personajes/filosofo/filosofo_enfadado.png",
+        "explicativo": "assets/Personajes/filosofo/filosofo_explicativo.png",
+        "feliz": "assets/Personajes/filosofo/filosofo_feliz.png",
+        "idle": "assets/Personajes/filosofo/Movimiento/filosofo_idle.png",
+        "indicando": "assets/Personajes/filosofo/filosofo_indicando.png",
+        "pensativo": "assets/Personajes/filosofo/filosofo_pensativo.png",
+        "saludando": "assets/Personajes/filosofo/filosofo_saludando.png",
+        "sorprendido": "assets/Personajes/filosofo/filosofo_sorprendido.png",
+        "triste": "assets/Personajes/filosofo/filosofo_triste.png"
+      },
+      "poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "enfadado",
+        "explicativo",
+        "feliz",
+        "idle",
+        "indicando",
+        "pensativo",
+        "saludando",
+        "sorprendido",
+        "triste"
+      ],
+      "emotion_poses": [
+        "enfadado",
+        "feliz",
+        "pensativo",
+        "sorprendido",
+        "triste"
+      ],
+      "motion_poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "explicativo",
+        "idle",
+        "indicando",
+        "saludando"
+      ],
+      "default_pose": "explicativo"
+    },
+    "guerro_romano": {
+      "id": "guerro_romano",
+      "display": "guerro romano",
+      "dir": "assets/Personajes/guerro romano",
+      "images": {
+        "agachado": "assets/Personajes/guerro romano/guerrero_romano_agachado.png",
+        "caminando": "assets/Personajes/guerro romano/guerrero_romano_caminando.png",
+        "cayendo": "assets/Personajes/guerro romano/guerrero_romano_cayendo.png",
+        "corriendo": "assets/Personajes/guerro romano/guerrero_romano_corriendo.png",
+        "enfadado": "assets/Personajes/guerro romano/guerrero_romano_enfadado.png",
+        "explicativo": "assets/Personajes/guerro romano/guerrero_romano_explicativo.png",
+        "feliz": "assets/Personajes/guerro romano/guerrero_romano_feliz.png",
+        "idle": "assets/Personajes/guerro romano/movimiento/romano_idle.png",
+        "indicando": "assets/Personajes/guerro romano/guerrero_romano_indicando.png",
+        "pensativo": "assets/Personajes/guerro romano/guerrero_romano_pensativo.png",
+        "saludando": "assets/Personajes/guerro romano/guerrero_romano_saludando.png",
+        "sorprendido": "assets/Personajes/guerro romano/guerrero_romano_sorprendido.png",
+        "triste": "assets/Personajes/guerro romano/guerrero_romano_triste.png"
+      },
+      "poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "enfadado",
+        "explicativo",
+        "feliz",
+        "idle",
+        "indicando",
+        "pensativo",
+        "saludando",
+        "sorprendido",
+        "triste"
+      ],
+      "emotion_poses": [
+        "enfadado",
+        "feliz",
+        "pensativo",
+        "sorprendido",
+        "triste"
+      ],
+      "motion_poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "explicativo",
+        "idle",
+        "indicando",
+        "saludando"
+      ],
+      "default_pose": "explicativo"
+    },
+    "ingeniero": {
+      "id": "ingeniero",
+      "display": "ingeniero",
+      "dir": "assets/Personajes/ingeniero",
+      "images": {
+        "agachado": "assets/Personajes/ingeniero/ingeniero_agachado.png",
+        "caminando": "assets/Personajes/ingeniero/ingeniero_caminando.png",
+        "cayendo": "assets/Personajes/ingeniero/ingeniero_cayendo.png",
+        "corriendo": "assets/Personajes/ingeniero/ingeniero_corriendo.png",
+        "enfadado": "assets/Personajes/ingeniero/ingeniero_enfadado.png",
+        "explicativo": "assets/Personajes/ingeniero/ingeniero_explicativo.png",
+        "feliz": "assets/Personajes/ingeniero/ingeniero_feliz.png",
+        "idle": "assets/Personajes/ingeniero/movimiento/ingeniero_idle.png",
+        "indicando": "assets/Personajes/ingeniero/ingeniero_indicando.png",
+        "pensativo": "assets/Personajes/ingeniero/ingeniero_pensativo.png",
+        "saludando": "assets/Personajes/ingeniero/ingeniero_saludando.png",
+        "sorprendido": "assets/Personajes/ingeniero/ingeniero_sorprendido.png",
+        "triste": "assets/Personajes/ingeniero/ingeniero_triste.png"
+      },
+      "poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "enfadado",
+        "explicativo",
+        "feliz",
+        "idle",
+        "indicando",
+        "pensativo",
+        "saludando",
+        "sorprendido",
+        "triste"
+      ],
+      "emotion_poses": [
+        "enfadado",
+        "feliz",
+        "pensativo",
+        "sorprendido",
+        "triste"
+      ],
+      "motion_poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "explicativo",
+        "idle",
+        "indicando",
+        "saludando"
+      ],
+      "default_pose": "explicativo"
+    },
+    "medico": {
+      "id": "medico",
+      "display": "medico",
+      "dir": "assets/Personajes/medico",
+      "images": {
+        "agachado": "assets/Personajes/medico/doctor_agachado.png",
+        "caminando": "assets/Personajes/medico/doctor_caminando.png",
+        "cayendo": "assets/Personajes/medico/doctor_cayendo.png",
+        "corriendo": "assets/Personajes/medico/doctor_corriendo.png",
+        "enfadado": "assets/Personajes/medico/doctor_enfadado.png",
+        "explicativo": "assets/Personajes/medico/doctor_explicativo.png",
+        "feliz": "assets/Personajes/medico/doctor_feliz.png",
+        "idle": "assets/Personajes/medico/movimiento/medico_idle.png",
+        "indicando": "assets/Personajes/medico/doctor_indicando.png",
+        "pensativo": "assets/Personajes/medico/doctor_pensativo.png",
+        "saludando": "assets/Personajes/medico/doctor_saludando.png",
+        "sorprendido": "assets/Personajes/medico/doctor_sorprendido.png",
+        "triste": "assets/Personajes/medico/doctor_triste.png"
+      },
+      "poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "enfadado",
+        "explicativo",
+        "feliz",
+        "idle",
+        "indicando",
+        "pensativo",
+        "saludando",
+        "sorprendido",
+        "triste"
+      ],
+      "emotion_poses": [
+        "enfadado",
+        "feliz",
+        "pensativo",
+        "sorprendido",
+        "triste"
+      ],
+      "motion_poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "explicativo",
+        "idle",
+        "indicando",
+        "saludando"
+      ],
+      "default_pose": "explicativo"
+    },
+    "ninja": {
+      "id": "ninja",
+      "display": "Ninja",
+      "dir": "assets/Personajes/Ninja",
+      "images": {
+        "agachado": "assets/Personajes/Ninja/ninja_agachado.png",
+        "caminando": "assets/Personajes/Ninja/ninja_caminando.png",
+        "cayendo": "assets/Personajes/Ninja/ninja_cayendo.png",
+        "corriendo": "assets/Personajes/Ninja/ninja_corriendo.png",
+        "enfadado": "assets/Personajes/Ninja/ninja_enfadado.png",
+        "explicativo": "assets/Personajes/Ninja/ninja_explicativo.png",
+        "feliz": "assets/Personajes/Ninja/ninja_feliz.png",
+        "idle": "assets/Personajes/Ninja/movimiento/ninja_idle.png",
+        "indicando": "assets/Personajes/Ninja/ninja_indicando.png",
+        "pensativo": "assets/Personajes/Ninja/ninja_pensativo.png",
+        "saludando": "assets/Personajes/Ninja/ninja_saludando.png",
+        "sorprendido": "assets/Personajes/Ninja/ninja_sorprendido.png",
+        "triste": "assets/Personajes/Ninja/ninja_triste.png"
+      },
+      "poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "enfadado",
+        "explicativo",
+        "feliz",
+        "idle",
+        "indicando",
+        "pensativo",
+        "saludando",
+        "sorprendido",
+        "triste"
+      ],
+      "emotion_poses": [
+        "enfadado",
+        "feliz",
+        "pensativo",
+        "sorprendido",
+        "triste"
+      ],
+      "motion_poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "explicativo",
+        "idle",
+        "indicando",
+        "saludando"
+      ],
+      "default_pose": "explicativo"
+    },
+    "policia": {
+      "id": "policia",
+      "display": "policia",
+      "dir": "assets/Personajes/policia",
+      "images": {
+        "agachado": "assets/Personajes/policia/policia_agachado.png",
+        "caminando": "assets/Personajes/policia/policia_caminando.png",
+        "cayendo": "assets/Personajes/policia/policia_cayendo.png",
+        "corriendo": "assets/Personajes/policia/policia_corriendo.png",
+        "enfadado": "assets/Personajes/policia/policia_enfadado.png",
+        "explicativo": "assets/Personajes/policia/policia_explicativo.png",
+        "feliz": "assets/Personajes/policia/policia_feliz.png",
+        "idle": "assets/Personajes/policia/movimiento/policia_idle.png",
+        "indicando": "assets/Personajes/policia/policia_indicando.png",
+        "pensativo": "assets/Personajes/policia/policia_pensativo.png",
+        "saludando": "assets/Personajes/policia/policia_saludando.png",
+        "sorprendido": "assets/Personajes/policia/policia_sorprendido.png",
+        "triste": "assets/Personajes/policia/policia_triste.png"
+      },
+      "poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "enfadado",
+        "explicativo",
+        "feliz",
+        "idle",
+        "indicando",
+        "pensativo",
+        "saludando",
+        "sorprendido",
+        "triste"
+      ],
+      "emotion_poses": [
+        "enfadado",
+        "feliz",
+        "pensativo",
+        "sorprendido",
+        "triste"
+      ],
+      "motion_poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "explicativo",
+        "idle",
+        "indicando",
+        "saludando"
+      ],
+      "default_pose": "explicativo"
+    },
+    "yo": {
+      "id": "yo",
+      "display": "Yo",
+      "dir": "assets/Personajes/Yo",
+      "images": {
+        "agachado": "assets/Personajes/Yo/yo_agachado.png",
+        "caminando": "assets/Personajes/Yo/yo_caminando.png",
+        "cayendo": "assets/Personajes/Yo/yo_cayendo.png",
+        "corriendo": "assets/Personajes/Yo/yo_corriendo.png",
+        "enfadado": "assets/Personajes/Yo/yo_enfadado.png",
+        "explicativo": "assets/Personajes/Yo/yo_explicativo.png",
+        "feliz": "assets/Personajes/Yo/yo_feliz.png",
+        "idle": "assets/Personajes/Yo/Movimiento/yo_idle.png",
+        "indicando": "assets/Personajes/Yo/yo_indicando.png",
+        "pensativo": "assets/Personajes/Yo/yo_pensativo.png",
+        "saludando": "assets/Personajes/Yo/yo_saludando.png",
+        "sorprendido": "assets/Personajes/Yo/yo_sorprendido.png",
+        "triste": "assets/Personajes/Yo/yo_triste.png"
+      },
+      "poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "enfadado",
+        "explicativo",
+        "feliz",
+        "idle",
+        "indicando",
+        "pensativo",
+        "saludando",
+        "sorprendido",
+        "triste"
+      ],
+      "emotion_poses": [
+        "enfadado",
+        "feliz",
+        "pensativo",
+        "sorprendido",
+        "triste"
+      ],
+      "motion_poses": [
+        "agachado",
+        "caminando",
+        "cayendo",
+        "corriendo",
+        "explicativo",
+        "idle",
+        "indicando",
+        "saludando"
+      ],
+      "default_pose": "explicativo"
+    }
+  },
+  "backgrounds": {
+    "apocaliptic": {
+      "id": "apocaliptic",
+      "display": "apocaliptic",
+      "ids": [
+        "apocaliptic/postapocalypce1/bright",
+        "apocaliptic/postapocalypce1/pale",
+        "apocaliptic/postapocalypce2/bright",
+        "apocaliptic/postapocalypce2/pale",
+        "apocaliptic/postapocalypce3/bright",
+        "apocaliptic/postapocalypce3/pale",
+        "apocaliptic/postapocalypce4/bright",
+        "apocaliptic/postapocalypce4/pale"
+      ],
+      "variants": {
+        "apocaliptic/postapocalypce1/bright": {
+          "id": "apocaliptic/postapocalypce1/bright",
+          "family": "apocaliptic",
+          "label": "apocaliptic / Postapocalypce1 / Bright",
+          "hero": "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+          "layers": [
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/clouds1.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/clouds2.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/fence.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/ground&houses.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/ground&houses2.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/ground&houses_bg.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/road.png"
+          ]
+        },
+        "apocaliptic/postapocalypce1/pale": {
+          "id": "apocaliptic/postapocalypce1/pale",
+          "family": "apocaliptic",
+          "label": "apocaliptic / Postapocalypce1 / Pale",
+          "hero": "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/postapocalypse1.png",
+          "layers": [
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/clouds1.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/clouds2.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/fence.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/ground&houses.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/ground&houses2.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/ground&houses_bg.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/postapocalypse1.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/road.png"
+          ]
+        },
+        "apocaliptic/postapocalypce2/bright": {
+          "id": "apocaliptic/postapocalypce2/bright",
+          "family": "apocaliptic",
+          "label": "apocaliptic / Postapocalypce2 / Bright",
+          "hero": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+          "layers": [
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/bird1.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/bird2.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/bird3.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/car_trees_etc.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/fence.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/houses&trees_bg.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/houses.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/road.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/sky.png"
+          ]
+        },
+        "apocaliptic/postapocalypce2/pale": {
+          "id": "apocaliptic/postapocalypce2/pale",
+          "family": "apocaliptic",
+          "label": "apocaliptic / Postapocalypce2 / Pale",
+          "hero": "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/postapocalypse2.png",
+          "layers": [
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/bird1.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/bird2.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/bird3.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/car_trees_etc.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/fence.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/houses&trees_bg.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/houses.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/postapocalypse2.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/road.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/sky.png"
+          ]
+        },
+        "apocaliptic/postapocalypce3/bright": {
+          "id": "apocaliptic/postapocalypce3/bright",
+          "family": "apocaliptic",
+          "label": "apocaliptic / Postapocalypce3 / Bright",
+          "hero": "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+          "layers": [
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/moon.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/sand&objects1.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/sand&objects2.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/sand&objects3.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/sand.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/sand_back.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/sky.png"
+          ]
+        },
+        "apocaliptic/postapocalypce3/pale": {
+          "id": "apocaliptic/postapocalypce3/pale",
+          "family": "apocaliptic",
+          "label": "apocaliptic / Postapocalypce3 / Pale",
+          "hero": "assets/Backgrounds/apocaliptic/Postapocalypce3/Pale/postapocalypse3.png",
+          "layers": [
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Pale/moon.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Pale/postapocalypse3.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Pale/sand&objects1.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Pale/sand&objects2.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Pale/sand&objects3.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Pale/sand.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Pale/sand_back.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce3/Pale/sky.png"
+          ]
+        },
+        "apocaliptic/postapocalypce4/bright": {
+          "id": "apocaliptic/postapocalypce4/bright",
+          "family": "apocaliptic",
+          "label": "apocaliptic / Postapocalypce4 / Bright",
+          "hero": "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+          "layers": [
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/bg.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/columns&floor.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/floor&underfloor.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/infopost&wires.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/rail&wall.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/train.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/wires.png"
+          ]
+        },
+        "apocaliptic/postapocalypce4/pale": {
+          "id": "apocaliptic/postapocalypce4/pale",
+          "family": "apocaliptic",
+          "label": "apocaliptic / Postapocalypce4 / Pale",
+          "hero": "assets/Backgrounds/apocaliptic/Postapocalypce4/Pale/postapocalypse4.png",
+          "layers": [
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Pale/bg.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Pale/columns&floor.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Pale/infopost&wires.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Pale/postapocalypse4.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Pale/rail&wall.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Pale/train.png",
+            "assets/Backgrounds/apocaliptic/Postapocalypce4/Pale/wires.png"
+          ]
+        }
+      }
+    },
+    "castleinterior": {
+      "id": "castleinterior",
+      "display": "castleinterior",
+      "ids": [
+        "castleinterior"
+      ],
+      "variants": {
+        "castleinterior": {
+          "id": "castleinterior",
+          "family": "castleinterior",
+          "label": "castleinterior",
+          "hero": "assets/Backgrounds/castleinterior/background 3.png",
+          "layers": [
+            "assets/Backgrounds/castleinterior/background 1.png",
+            "assets/Backgrounds/castleinterior/background 2.png",
+            "assets/Backgrounds/castleinterior/background 3.png",
+            "assets/Backgrounds/castleinterior/background 4.png"
+          ]
+        }
+      }
+    },
+    "city": {
+      "id": "city",
+      "display": "city",
+      "ids": [
+        "city/city_1",
+        "city/city_2",
+        "city/city_3",
+        "city/city_4",
+        "city/city_5",
+        "city/city_6",
+        "city/city_7",
+        "city/city_8"
+      ],
+      "variants": {
+        "city/city_1": {
+          "id": "city/city_1",
+          "family": "city",
+          "label": "city / city 1",
+          "hero": "assets/Backgrounds/city/city 1/10.png",
+          "layers": [
+            "assets/Backgrounds/city/city 1/1.png",
+            "assets/Backgrounds/city/city 1/10.png",
+            "assets/Backgrounds/city/city 1/2.png",
+            "assets/Backgrounds/city/city 1/3.png",
+            "assets/Backgrounds/city/city 1/4.png",
+            "assets/Backgrounds/city/city 1/5.png",
+            "assets/Backgrounds/city/city 1/6.png"
+          ]
+        },
+        "city/city_2": {
+          "id": "city/city_2",
+          "family": "city",
+          "label": "city / city 2",
+          "hero": "assets/Backgrounds/city/city 2/10.png",
+          "layers": [
+            "assets/Backgrounds/city/city 2/1.png",
+            "assets/Backgrounds/city/city 2/10.png",
+            "assets/Backgrounds/city/city 2/2.png",
+            "assets/Backgrounds/city/city 2/3.png",
+            "assets/Backgrounds/city/city 2/4.png",
+            "assets/Backgrounds/city/city 2/5.png",
+            "assets/Backgrounds/city/city 2/6.png",
+            "assets/Backgrounds/city/city 2/7.png"
+          ]
+        },
+        "city/city_3": {
+          "id": "city/city_3",
+          "family": "city",
+          "label": "city / city 3",
+          "hero": "assets/Backgrounds/city/city 3/7.png",
+          "layers": [
+            "assets/Backgrounds/city/city 3/1.png",
+            "assets/Backgrounds/city/city 3/2.png",
+            "assets/Backgrounds/city/city 3/3.png",
+            "assets/Backgrounds/city/city 3/4.png",
+            "assets/Backgrounds/city/city 3/5.png",
+            "assets/Backgrounds/city/city 3/6.png",
+            "assets/Backgrounds/city/city 3/7.png"
+          ]
+        },
+        "city/city_4": {
+          "id": "city/city_4",
+          "family": "city",
+          "label": "city / city 4",
+          "hero": "assets/Backgrounds/city/city 4/9.png",
+          "layers": [
+            "assets/Backgrounds/city/city 4/1.png",
+            "assets/Backgrounds/city/city 4/2.png",
+            "assets/Backgrounds/city/city 4/3.png",
+            "assets/Backgrounds/city/city 4/4.png",
+            "assets/Backgrounds/city/city 4/5.png",
+            "assets/Backgrounds/city/city 4/7.png",
+            "assets/Backgrounds/city/city 4/8.png",
+            "assets/Backgrounds/city/city 4/9.png"
+          ]
+        },
+        "city/city_5": {
+          "id": "city/city_5",
+          "family": "city",
+          "label": "city / city 5",
+          "hero": "assets/Backgrounds/city/city 5/7.png",
+          "layers": [
+            "assets/Backgrounds/city/city 5/1.png",
+            "assets/Backgrounds/city/city 5/2.png",
+            "assets/Backgrounds/city/city 5/3.png",
+            "assets/Backgrounds/city/city 5/4.png",
+            "assets/Backgrounds/city/city 5/5.png",
+            "assets/Backgrounds/city/city 5/6.png",
+            "assets/Backgrounds/city/city 5/7.png"
+          ]
+        },
+        "city/city_6": {
+          "id": "city/city_6",
+          "family": "city",
+          "label": "city / city 6",
+          "hero": "assets/Backgrounds/city/city 6/8.png",
+          "layers": [
+            "assets/Backgrounds/city/city 6/1.png",
+            "assets/Backgrounds/city/city 6/2.png",
+            "assets/Backgrounds/city/city 6/3.png",
+            "assets/Backgrounds/city/city 6/4.png",
+            "assets/Backgrounds/city/city 6/5.png",
+            "assets/Backgrounds/city/city 6/6.png",
+            "assets/Backgrounds/city/city 6/7.png",
+            "assets/Backgrounds/city/city 6/8.png"
+          ]
+        },
+        "city/city_7": {
+          "id": "city/city_7",
+          "family": "city",
+          "label": "city / city 7",
+          "hero": "assets/Backgrounds/city/city 7/7.png",
+          "layers": [
+            "assets/Backgrounds/city/city 7/1.png",
+            "assets/Backgrounds/city/city 7/2.png",
+            "assets/Backgrounds/city/city 7/3.png",
+            "assets/Backgrounds/city/city 7/4.png",
+            "assets/Backgrounds/city/city 7/5.png",
+            "assets/Backgrounds/city/city 7/6.png",
+            "assets/Backgrounds/city/city 7/7.png"
+          ]
+        },
+        "city/city_8": {
+          "id": "city/city_8",
+          "family": "city",
+          "label": "city / city 8",
+          "hero": "assets/Backgrounds/city/city 8/7.png",
+          "layers": [
+            "assets/Backgrounds/city/city 8/1.png",
+            "assets/Backgrounds/city/city 8/2.png",
+            "assets/Backgrounds/city/city 8/3.png",
+            "assets/Backgrounds/city/city 8/4.png",
+            "assets/Backgrounds/city/city 8/5.png",
+            "assets/Backgrounds/city/city 8/6.png",
+            "assets/Backgrounds/city/city 8/7.png"
+          ]
+        }
+      }
+    },
+    "fantasylands": {
+      "id": "fantasylands",
+      "display": "fantasylands",
+      "ids": [
+        "fantasylands"
+      ],
+      "variants": {
+        "fantasylands": {
+          "id": "fantasylands",
+          "family": "fantasylands",
+          "label": "fantasylands",
+          "hero": "assets/Backgrounds/fantasylands/game_background_4.png",
+          "layers": [
+            "assets/Backgrounds/fantasylands/game_background_1.png",
+            "assets/Backgrounds/fantasylands/game_background_2.png",
+            "assets/Backgrounds/fantasylands/game_background_3.png",
+            "assets/Backgrounds/fantasylands/game_background_4.png"
+          ]
+        }
+      }
+    },
+    "hospital": {
+      "id": "hospital",
+      "display": "hospital",
+      "ids": [
+        "hospital"
+      ],
+      "variants": {
+        "hospital": {
+          "id": "hospital",
+          "family": "hospital",
+          "label": "hospital",
+          "hero": "assets/Backgrounds/hospital/—Pngtree—empty hospital bed with a_3643417.jpg",
+          "layers": [
+            "assets/Backgrounds/hospital/—Pngtree—a large mri machine in_15865135.jpg",
+            "assets/Backgrounds/hospital/—Pngtree—empty hospital bed with a_3643417.jpg"
+          ]
+        }
+      }
+    },
+    "nature": {
+      "id": "nature",
+      "display": "nature",
+      "ids": [
+        "nature/nature_1",
+        "nature/nature_2",
+        "nature/nature_3",
+        "nature/nature_4",
+        "nature/nature_5",
+        "nature/nature_6",
+        "nature/nature_7",
+        "nature/nature_8"
+      ],
+      "variants": {
+        "nature/nature_1": {
+          "id": "nature/nature_1",
+          "family": "nature",
+          "label": "nature / nature_1",
+          "hero": "assets/Backgrounds/nature/nature_1/origbig.png",
+          "layers": [
+            "assets/Backgrounds/nature/nature_1/1.png",
+            "assets/Backgrounds/nature/nature_1/10.png",
+            "assets/Backgrounds/nature/nature_1/2.png",
+            "assets/Backgrounds/nature/nature_1/3.png",
+            "assets/Backgrounds/nature/nature_1/5.png",
+            "assets/Backgrounds/nature/nature_1/6.png",
+            "assets/Backgrounds/nature/nature_1/7.png",
+            "assets/Backgrounds/nature/nature_1/8.png",
+            "assets/Backgrounds/nature/nature_1/orig.png",
+            "assets/Backgrounds/nature/nature_1/origbig.png"
+          ]
+        },
+        "nature/nature_2": {
+          "id": "nature/nature_2",
+          "family": "nature",
+          "label": "nature / nature_2",
+          "hero": "assets/Backgrounds/nature/nature_2/origbig.png",
+          "layers": [
+            "assets/Backgrounds/nature/nature_2/1.png",
+            "assets/Backgrounds/nature/nature_2/2.png",
+            "assets/Backgrounds/nature/nature_2/3.png",
+            "assets/Backgrounds/nature/nature_2/4.png",
+            "assets/Backgrounds/nature/nature_2/orig.png",
+            "assets/Backgrounds/nature/nature_2/origbig.png"
+          ]
+        },
+        "nature/nature_3": {
+          "id": "nature/nature_3",
+          "family": "nature",
+          "label": "nature / nature_3",
+          "hero": "assets/Backgrounds/nature/nature_3/origbig.png",
+          "layers": [
+            "assets/Backgrounds/nature/nature_3/1.png",
+            "assets/Backgrounds/nature/nature_3/2.png",
+            "assets/Backgrounds/nature/nature_3/3.png",
+            "assets/Backgrounds/nature/nature_3/4.png",
+            "assets/Backgrounds/nature/nature_3/orig.png",
+            "assets/Backgrounds/nature/nature_3/origbig.png"
+          ]
+        },
+        "nature/nature_4": {
+          "id": "nature/nature_4",
+          "family": "nature",
+          "label": "nature / nature_4",
+          "hero": "assets/Backgrounds/nature/nature_4/origbig.png",
+          "layers": [
+            "assets/Backgrounds/nature/nature_4/1.png",
+            "assets/Backgrounds/nature/nature_4/2.png",
+            "assets/Backgrounds/nature/nature_4/3.png",
+            "assets/Backgrounds/nature/nature_4/4.png",
+            "assets/Backgrounds/nature/nature_4/orig.png",
+            "assets/Backgrounds/nature/nature_4/origbig.png"
+          ]
+        },
+        "nature/nature_5": {
+          "id": "nature/nature_5",
+          "family": "nature",
+          "label": "nature / nature_5",
+          "hero": "assets/Backgrounds/nature/nature_5/origbig.png",
+          "layers": [
+            "assets/Backgrounds/nature/nature_5/1.png",
+            "assets/Backgrounds/nature/nature_5/2.png",
+            "assets/Backgrounds/nature/nature_5/3.png",
+            "assets/Backgrounds/nature/nature_5/4.png",
+            "assets/Backgrounds/nature/nature_5/5.png",
+            "assets/Backgrounds/nature/nature_5/orig.png",
+            "assets/Backgrounds/nature/nature_5/origbig.png"
+          ]
+        },
+        "nature/nature_6": {
+          "id": "nature/nature_6",
+          "family": "nature",
+          "label": "nature / nature_6",
+          "hero": "assets/Backgrounds/nature/nature_6/origbig.png",
+          "layers": [
+            "assets/Backgrounds/nature/nature_6/1.png",
+            "assets/Backgrounds/nature/nature_6/2.png",
+            "assets/Backgrounds/nature/nature_6/3.png",
+            "assets/Backgrounds/nature/nature_6/orig.png",
+            "assets/Backgrounds/nature/nature_6/origbig.png"
+          ]
+        },
+        "nature/nature_7": {
+          "id": "nature/nature_7",
+          "family": "nature",
+          "label": "nature / nature_7",
+          "hero": "assets/Backgrounds/nature/nature_7/origbig.png",
+          "layers": [
+            "assets/Backgrounds/nature/nature_7/1.png",
+            "assets/Backgrounds/nature/nature_7/2.png",
+            "assets/Backgrounds/nature/nature_7/orig.png",
+            "assets/Backgrounds/nature/nature_7/origbig.png"
+          ]
+        },
+        "nature/nature_8": {
+          "id": "nature/nature_8",
+          "family": "nature",
+          "label": "nature / nature_8",
+          "hero": "assets/Backgrounds/nature/nature_8/origbig.png",
+          "layers": [
+            "assets/Backgrounds/nature/nature_8/1.png",
+            "assets/Backgrounds/nature/nature_8/orig.png",
+            "assets/Backgrounds/nature/nature_8/origbig.png"
+          ]
+        }
+      }
+    }
+  },
+  "background_ids": [
+    "apocaliptic/postapocalypce1/bright",
+    "apocaliptic/postapocalypce1/pale",
+    "apocaliptic/postapocalypce2/bright",
+    "apocaliptic/postapocalypce2/pale",
+    "apocaliptic/postapocalypce3/bright",
+    "apocaliptic/postapocalypce3/pale",
+    "apocaliptic/postapocalypce4/bright",
+    "apocaliptic/postapocalypce4/pale",
+    "castleinterior",
+    "city/city_1",
+    "city/city_2",
+    "city/city_3",
+    "city/city_4",
+    "city/city_5",
+    "city/city_6",
+    "city/city_7",
+    "city/city_8",
+    "fantasylands",
+    "hospital",
+    "nature/nature_1",
+    "nature/nature_2",
+    "nature/nature_3",
+    "nature/nature_4",
+    "nature/nature_5",
+    "nature/nature_6",
+    "nature/nature_7",
+    "nature/nature_8"
+  ],
+  "sfx": {
+    "animal/100preview": {
+      "id": "animal/100preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/100preview.mp3",
+      "duration_sec": 1.225
+    },
+    "animal/101preview": {
+      "id": "animal/101preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/101preview.mp3",
+      "duration_sec": 0.424
+    },
+    "animal/102preview": {
+      "id": "animal/102preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/102preview.mp3",
+      "duration_sec": 1.562
+    },
+    "animal/103preview": {
+      "id": "animal/103preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/103preview.mp3",
+      "duration_sec": 4.276
+    },
+    "animal/104preview": {
+      "id": "animal/104preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/104preview.mp3",
+      "duration_sec": 1.842
+    },
+    "animal/105preview": {
+      "id": "animal/105preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/105preview.mp3",
+      "duration_sec": 1.914
+    },
+    "animal/106preview": {
+      "id": "animal/106preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/106preview.mp3",
+      "duration_sec": 2.136
+    },
+    "animal/1241preview": {
+      "id": "animal/1241preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1241preview.mp3",
+      "duration_sec": 113.813
+    },
+    "animal/12preview": {
+      "id": "animal/12preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/12preview.mp3",
+      "duration_sec": 3.425
+    },
+    "animal/14preview": {
+      "id": "animal/14preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/14preview.mp3",
+      "duration_sec": 3.212
+    },
+    "animal/15preview": {
+      "id": "animal/15preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/15preview.mp3",
+      "duration_sec": 2.145
+    },
+    "animal/16preview": {
+      "id": "animal/16preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/16preview.mp3",
+      "duration_sec": 5.2
+    },
+    "animal/1746preview": {
+      "id": "animal/1746preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1746preview.mp3",
+      "duration_sec": 3.561
+    },
+    "animal/1747preview": {
+      "id": "animal/1747preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1747preview.mp3",
+      "duration_sec": 1.815
+    },
+    "animal/1748preview": {
+      "id": "animal/1748preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1748preview.mp3",
+      "duration_sec": 1.599
+    },
+    "animal/1749preview": {
+      "id": "animal/1749preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1749preview.mp3",
+      "duration_sec": 3.363
+    },
+    "animal/1750preview": {
+      "id": "animal/1750preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1750preview.mp3",
+      "duration_sec": 3.75
+    },
+    "animal/1752preview": {
+      "id": "animal/1752preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1752preview.mp3",
+      "duration_sec": 1.353
+    },
+    "animal/1753preview": {
+      "id": "animal/1753preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1753preview.mp3",
+      "duration_sec": 23.751
+    },
+    "animal/1754preview": {
+      "id": "animal/1754preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1754preview.mp3",
+      "duration_sec": 31.863
+    },
+    "animal/1755preview": {
+      "id": "animal/1755preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1755preview.mp3",
+      "duration_sec": 54.597
+    },
+    "animal/1756preview": {
+      "id": "animal/1756preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1756preview.mp3",
+      "duration_sec": 11.04
+    },
+    "animal/1757preview": {
+      "id": "animal/1757preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1757preview.mp3",
+      "duration_sec": 81.552
+    },
+    "animal/1758preview": {
+      "id": "animal/1758preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1758preview.mp3",
+      "duration_sec": 23.511
+    },
+    "animal/1759preview": {
+      "id": "animal/1759preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1759preview.mp3",
+      "duration_sec": 3.375
+    },
+    "animal/1760preview": {
+      "id": "animal/1760preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1760preview.mp3",
+      "duration_sec": 1.068
+    },
+    "animal/1761preview": {
+      "id": "animal/1761preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1761preview.mp3",
+      "duration_sec": 4.209
+    },
+    "animal/1762preview": {
+      "id": "animal/1762preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1762preview.mp3",
+      "duration_sec": 2.994
+    },
+    "animal/1763preview": {
+      "id": "animal/1763preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1763preview.mp3",
+      "duration_sec": 1.17
+    },
+    "animal/1764preview": {
+      "id": "animal/1764preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1764preview.mp3",
+      "duration_sec": 0.585
+    },
+    "animal/1765preview": {
+      "id": "animal/1765preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1765preview.mp3",
+      "duration_sec": 43.674
+    },
+    "animal/1766preview": {
+      "id": "animal/1766preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1766preview.mp3",
+      "duration_sec": 1.923
+    },
+    "animal/1767preview": {
+      "id": "animal/1767preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1767preview.mp3",
+      "duration_sec": 7.281
+    },
+    "animal/1768preview": {
+      "id": "animal/1768preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1768preview.mp3",
+      "duration_sec": 1.38
+    },
+    "animal/1769preview": {
+      "id": "animal/1769preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1769preview.mp3",
+      "duration_sec": 5.106
+    },
+    "animal/1770preview": {
+      "id": "animal/1770preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1770preview.mp3",
+      "duration_sec": 9.345
+    },
+    "animal/1771preview": {
+      "id": "animal/1771preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1771preview.mp3",
+      "duration_sec": 0.846
+    },
+    "animal/1772preview": {
+      "id": "animal/1772preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1772preview.mp3",
+      "duration_sec": 2.604
+    },
+    "animal/1773preview": {
+      "id": "animal/1773preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1773preview.mp3",
+      "duration_sec": 1.503
+    },
+    "animal/1774preview": {
+      "id": "animal/1774preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1774preview.mp3",
+      "duration_sec": 1.755
+    },
+    "animal/1777preview": {
+      "id": "animal/1777preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1777preview.mp3",
+      "duration_sec": 5.025
+    },
+    "animal/1781preview": {
+      "id": "animal/1781preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/1781preview.mp3",
+      "duration_sec": 1.416
+    },
+    "animal/18preview": {
+      "id": "animal/18preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/18preview.mp3",
+      "duration_sec": 0.797
+    },
+    "animal/21preview": {
+      "id": "animal/21preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/21preview.mp3",
+      "duration_sec": 0.586
+    },
+    "animal/2230preview": {
+      "id": "animal/2230preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2230preview.mp3",
+      "duration_sec": 4.332
+    },
+    "animal/2231preview": {
+      "id": "animal/2231preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2231preview.mp3",
+      "duration_sec": 1.902
+    },
+    "animal/2241preview": {
+      "id": "animal/2241preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2241preview.mp3",
+      "duration_sec": 1.443
+    },
+    "animal/2242preview": {
+      "id": "animal/2242preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2242preview.mp3",
+      "duration_sec": 9.837
+    },
+    "animal/2245preview": {
+      "id": "animal/2245preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2245preview.mp3",
+      "duration_sec": 20.75
+    },
+    "animal/2246preview": {
+      "id": "animal/2246preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2246preview.mp3",
+      "duration_sec": 5.25
+    },
+    "animal/22preview": {
+      "id": "animal/22preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/22preview.mp3",
+      "duration_sec": 0.363
+    },
+    "animal/2419preview": {
+      "id": "animal/2419preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2419preview.mp3",
+      "duration_sec": 1.699
+    },
+    "animal/2458preview": {
+      "id": "animal/2458preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2458preview.mp3",
+      "duration_sec": 60.168
+    },
+    "animal/2479preview": {
+      "id": "animal/2479preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2479preview.mp3",
+      "duration_sec": 1.179
+    },
+    "animal/2487preview": {
+      "id": "animal/2487preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2487preview.mp3",
+      "duration_sec": 2.789
+    },
+    "animal/2493preview": {
+      "id": "animal/2493preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2493preview.mp3",
+      "duration_sec": 4.167
+    },
+    "animal/2496preview": {
+      "id": "animal/2496preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2496preview.mp3",
+      "duration_sec": 1.02
+    },
+    "animal/2497preview": {
+      "id": "animal/2497preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2497preview.mp3",
+      "duration_sec": 1.035
+    },
+    "animal/24preview": {
+      "id": "animal/24preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/24preview.mp3",
+      "duration_sec": 1.069
+    },
+    "animal/25preview": {
+      "id": "animal/25preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/25preview.mp3",
+      "duration_sec": 0.362
+    },
+    "animal/2694preview": {
+      "id": "animal/2694preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2694preview.mp3",
+      "duration_sec": 2.865
+    },
+    "animal/2697preview": {
+      "id": "animal/2697preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2697preview.mp3",
+      "duration_sec": 5.652
+    },
+    "animal/2702preview": {
+      "id": "animal/2702preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2702preview.mp3",
+      "duration_sec": 3.441
+    },
+    "animal/2703preview": {
+      "id": "animal/2703preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2703preview.mp3",
+      "duration_sec": 5.238
+    },
+    "animal/28preview": {
+      "id": "animal/28preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/28preview.mp3",
+      "duration_sec": 33.891
+    },
+    "animal/29preview": {
+      "id": "animal/29preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/29preview.mp3",
+      "duration_sec": 8.598
+    },
+    "animal/2preview": {
+      "id": "animal/2preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/2preview.mp3",
+      "duration_sec": 2.834
+    },
+    "animal/305preview": {
+      "id": "animal/305preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/305preview.mp3",
+      "duration_sec": 7.169
+    },
+    "animal/306preview": {
+      "id": "animal/306preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/306preview.mp3",
+      "duration_sec": 2.983
+    },
+    "animal/307preview": {
+      "id": "animal/307preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/307preview.mp3",
+      "duration_sec": 3.566
+    },
+    "animal/308preview": {
+      "id": "animal/308preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/308preview.mp3",
+      "duration_sec": 1.759
+    },
+    "animal/3091preview": {
+      "id": "animal/3091preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/3091preview.mp3",
+      "duration_sec": 7.302
+    },
+    "animal/3092preview": {
+      "id": "animal/3092preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/3092preview.mp3",
+      "duration_sec": 2.783
+    },
+    "animal/30preview": {
+      "id": "animal/30preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/30preview.mp3",
+      "duration_sec": 6.181
+    },
+    "animal/310preview": {
+      "id": "animal/310preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/310preview.mp3",
+      "duration_sec": 12.267
+    },
+    "animal/311preview": {
+      "id": "animal/311preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/311preview.mp3",
+      "duration_sec": 1.173
+    },
+    "animal/312preview": {
+      "id": "animal/312preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/312preview.mp3",
+      "duration_sec": 14.811
+    },
+    "animal/313preview": {
+      "id": "animal/313preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/313preview.mp3",
+      "duration_sec": 11.553
+    },
+    "animal/314preview": {
+      "id": "animal/314preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/314preview.mp3",
+      "duration_sec": 0.564
+    },
+    "animal/315preview": {
+      "id": "animal/315preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/315preview.mp3",
+      "duration_sec": 0.645
+    },
+    "animal/316preview": {
+      "id": "animal/316preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/316preview.mp3",
+      "duration_sec": 0.813
+    },
+    "animal/317preview": {
+      "id": "animal/317preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/317preview.mp3",
+      "duration_sec": 2.19
+    },
+    "animal/318preview": {
+      "id": "animal/318preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/318preview.mp3",
+      "duration_sec": 1.767
+    },
+    "animal/319preview": {
+      "id": "animal/319preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/319preview.mp3",
+      "duration_sec": 1.056
+    },
+    "animal/320preview": {
+      "id": "animal/320preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/320preview.mp3",
+      "duration_sec": 1.457
+    },
+    "animal/321preview": {
+      "id": "animal/321preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/321preview.mp3",
+      "duration_sec": 1.148
+    },
+    "animal/326preview": {
+      "id": "animal/326preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/326preview.mp3",
+      "duration_sec": 24.261
+    },
+    "animal/327preview": {
+      "id": "animal/327preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/327preview.mp3",
+      "duration_sec": 0.574
+    },
+    "animal/329preview": {
+      "id": "animal/329preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/329preview.mp3",
+      "duration_sec": 1.479
+    },
+    "animal/32preview": {
+      "id": "animal/32preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/32preview.mp3",
+      "duration_sec": 2.45
+    },
+    "animal/33preview": {
+      "id": "animal/33preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/33preview.mp3",
+      "duration_sec": 0.55
+    },
+    "animal/34preview": {
+      "id": "animal/34preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/34preview.mp3",
+      "duration_sec": 1.11
+    },
+    "animal/3preview": {
+      "id": "animal/3preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/3preview.mp3",
+      "duration_sec": 11.775
+    },
+    "animal/419preview": {
+      "id": "animal/419preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/419preview.mp3",
+      "duration_sec": 2.095
+    },
+    "animal/41preview": {
+      "id": "animal/41preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/41preview.mp3",
+      "duration_sec": 1.328
+    },
+    "animal/42preview": {
+      "id": "animal/42preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/42preview.mp3",
+      "duration_sec": 2.322
+    },
+    "animal/49preview": {
+      "id": "animal/49preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/49preview.mp3",
+      "duration_sec": 4.863
+    },
+    "animal/50preview": {
+      "id": "animal/50preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/50preview.mp3",
+      "duration_sec": 5.707
+    },
+    "animal/52preview": {
+      "id": "animal/52preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/52preview.mp3",
+      "duration_sec": 3.522
+    },
+    "animal/53preview": {
+      "id": "animal/53preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/53preview.mp3",
+      "duration_sec": 3.52
+    },
+    "animal/55preview": {
+      "id": "animal/55preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/55preview.mp3",
+      "duration_sec": 6.228
+    },
+    "animal/56preview": {
+      "id": "animal/56preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/56preview.mp3",
+      "duration_sec": 6.288
+    },
+    "animal/57preview": {
+      "id": "animal/57preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/57preview.mp3",
+      "duration_sec": 5.712
+    },
+    "animal/58preview": {
+      "id": "animal/58preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/58preview.mp3",
+      "duration_sec": 9.996
+    },
+    "animal/5preview": {
+      "id": "animal/5preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/5preview.mp3",
+      "duration_sec": 5.339
+    },
+    "animal/62preview": {
+      "id": "animal/62preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/62preview.mp3",
+      "duration_sec": 1.743
+    },
+    "animal/63preview": {
+      "id": "animal/63preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/63preview.mp3",
+      "duration_sec": 3.261
+    },
+    "animal/64preview": {
+      "id": "animal/64preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/64preview.mp3",
+      "duration_sec": 29.955
+    },
+    "animal/65preview": {
+      "id": "animal/65preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/65preview.mp3",
+      "duration_sec": 3.93
+    },
+    "animal/66preview": {
+      "id": "animal/66preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/66preview.mp3",
+      "duration_sec": 5.184
+    },
+    "animal/67preview": {
+      "id": "animal/67preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/67preview.mp3",
+      "duration_sec": 1.827
+    },
+    "animal/68preview": {
+      "id": "animal/68preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/68preview.mp3",
+      "duration_sec": 2.289
+    },
+    "animal/69preview": {
+      "id": "animal/69preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/69preview.mp3",
+      "duration_sec": 33.786
+    },
+    "animal/70preview": {
+      "id": "animal/70preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/70preview.mp3",
+      "duration_sec": 0.873
+    },
+    "animal/71preview": {
+      "id": "animal/71preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/71preview.mp3",
+      "duration_sec": 1.707
+    },
+    "animal/72preview": {
+      "id": "animal/72preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/72preview.mp3",
+      "duration_sec": 2.979
+    },
+    "animal/73preview": {
+      "id": "animal/73preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/73preview.mp3",
+      "duration_sec": 4.878
+    },
+    "animal/74preview": {
+      "id": "animal/74preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/74preview.mp3",
+      "duration_sec": 6.162
+    },
+    "animal/75preview": {
+      "id": "animal/75preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/75preview.mp3",
+      "duration_sec": 1.387
+    },
+    "animal/78preview": {
+      "id": "animal/78preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/78preview.mp3",
+      "duration_sec": 13.196
+    },
+    "animal/79preview": {
+      "id": "animal/79preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/79preview.mp3",
+      "duration_sec": 13.008
+    },
+    "animal/80preview": {
+      "id": "animal/80preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/80preview.mp3",
+      "duration_sec": 1.477
+    },
+    "animal/81preview": {
+      "id": "animal/81preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/81preview.mp3",
+      "duration_sec": 13.206
+    },
+    "animal/82preview": {
+      "id": "animal/82preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/82preview.mp3",
+      "duration_sec": 13.153
+    },
+    "animal/84preview": {
+      "id": "animal/84preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/84preview.mp3",
+      "duration_sec": 13.196
+    },
+    "animal/86preview": {
+      "id": "animal/86preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/86preview.mp3",
+      "duration_sec": 0.739
+    },
+    "animal/88preview": {
+      "id": "animal/88preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/88preview.mp3",
+      "duration_sec": 1.547
+    },
+    "animal/89preview": {
+      "id": "animal/89preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/89preview.mp3",
+      "duration_sec": 0.859
+    },
+    "animal/8preview": {
+      "id": "animal/8preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/8preview.mp3",
+      "duration_sec": 4.184
+    },
+    "animal/90preview": {
+      "id": "animal/90preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/90preview.mp3",
+      "duration_sec": 4.415
+    },
+    "animal/94preview": {
+      "id": "animal/94preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/94preview.mp3",
+      "duration_sec": 0.546
+    },
+    "animal/95preview": {
+      "id": "animal/95preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/95preview.mp3",
+      "duration_sec": 2.657
+    },
+    "animal/96preview": {
+      "id": "animal/96preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/96preview.mp3",
+      "duration_sec": 3.605
+    },
+    "animal/97preview": {
+      "id": "animal/97preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/97preview.mp3",
+      "duration_sec": 3.009
+    },
+    "animal/98preview": {
+      "id": "animal/98preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/98preview.mp3",
+      "duration_sec": 2.7
+    },
+    "animal/99preview": {
+      "id": "animal/99preview",
+      "group": "animal",
+      "file": "assets/audio efects/animal/99preview.mp3",
+      "duration_sec": 2.577
+    },
+    "extras/mixkit_aggressive_beast_roar_13": {
+      "id": "extras/mixkit_aggressive_beast_roar_13",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-aggressive-beast-roar-13.wav",
+      "duration_sec": 1.457
+    },
+    "extras/mixkit_air_woosh_1489": {
+      "id": "extras/mixkit_air_woosh_1489",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-air-woosh-1489.wav",
+      "duration_sec": 2.321
+    },
+    "extras/mixkit_air_zoom_vacuum_2608": {
+      "id": "extras/mixkit_air_zoom_vacuum_2608",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-air-zoom-vacuum-2608.wav",
+      "duration_sec": 1.275
+    },
+    "extras/mixkit_arcade_retro_game_over_213": {
+      "id": "extras/mixkit_arcade_retro_game_over_213",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-arcade-retro-game-over-213.wav",
+      "duration_sec": 1.667
+    },
+    "extras/mixkit_arrow_whoosh_1491": {
+      "id": "extras/mixkit_arrow_whoosh_1491",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-arrow-whoosh-1491.wav",
+      "duration_sec": 1.099
+    },
+    "extras/mixkit_cartoon_toy_whistle_616": {
+      "id": "extras/mixkit_cartoon_toy_whistle_616",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-cartoon-toy-whistle-616.wav",
+      "duration_sec": 1.212
+    },
+    "extras/mixkit_cinematic_laser_gun_thunder_1287": {
+      "id": "extras/mixkit_cinematic_laser_gun_thunder_1287",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-cinematic-laser-gun-thunder-1287.wav",
+      "duration_sec": 4.809
+    },
+    "extras/mixkit_cinematic_transition_swoosh_heartbeat_trailer_488": {
+      "id": "extras/mixkit_cinematic_transition_swoosh_heartbeat_trailer_488",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-cinematic-transition-swoosh-heartbeat-trailer-488.wav",
+      "duration_sec": 8.109
+    },
+    "extras/mixkit_cinematic_tunnel_reverb_woosh_1486": {
+      "id": "extras/mixkit_cinematic_tunnel_reverb_woosh_1486",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-cinematic-tunnel-reverb-woosh-1486.wav",
+      "duration_sec": 6.747
+    },
+    "extras/mixkit_cinematic_whoosh_fast_transition_1492": {
+      "id": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-cinematic-whoosh-fast-transition-1492.wav",
+      "duration_sec": 1.334
+    },
+    "extras/mixkit_classic_alarm_995": {
+      "id": "extras/mixkit_classic_alarm_995",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-classic-alarm-995.wav",
+      "duration_sec": 5.026
+    },
+    "extras/mixkit_clock_countdown_bleeps_916": {
+      "id": "extras/mixkit_clock_countdown_bleeps_916",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-clock-countdown-bleeps-916.wav",
+      "duration_sec": 5.0
+    },
+    "extras/mixkit_cool_impact_movie_trailer_2909": {
+      "id": "extras/mixkit_cool_impact_movie_trailer_2909",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-cool-impact-movie-trailer-2909.wav",
+      "duration_sec": 6.0
+    },
+    "extras/mixkit_crickets_and_insects_in_the_wild_ambience_39": {
+      "id": "extras/mixkit_crickets_and_insects_in_the_wild_ambience_39",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-crickets-and-insects-in-the-wild-ambience-39.wav",
+      "duration_sec": 26.012
+    },
+    "extras/mixkit_crowd_laugh_424": {
+      "id": "extras/mixkit_crowd_laugh_424",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-crowd-laugh-424.wav",
+      "duration_sec": 4.125
+    },
+    "extras/mixkit_dog_barking_twice_1": {
+      "id": "extras/mixkit_dog_barking_twice_1",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-dog-barking-twice-1.wav",
+      "duration_sec": 1.623
+    },
+    "extras/mixkit_epic_orchestra_transition_2290": {
+      "id": "extras/mixkit_epic_orchestra_transition_2290",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-epic-orchestra-transition-2290.wav",
+      "duration_sec": 7.123
+    },
+    "extras/mixkit_fast_rocket_whoosh_1714": {
+      "id": "extras/mixkit_fast_rocket_whoosh_1714",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-fast-rocket-whoosh-1714.wav",
+      "duration_sec": 4.747
+    },
+    "extras/mixkit_fast_small_sweep_transition_166": {
+      "id": "extras/mixkit_fast_small_sweep_transition_166",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-fast-small-sweep-transition-166.wav",
+      "duration_sec": 0.781
+    },
+    "extras/mixkit_fast_whoosh_transition_1490": {
+      "id": "extras/mixkit_fast_whoosh_transition_1490",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-fast-whoosh-transition-1490.wav",
+      "duration_sec": 1.757
+    },
+    "extras/mixkit_female_astonished_gasp_964": {
+      "id": "extras/mixkit_female_astonished_gasp_964",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-female-astonished-gasp-964.wav",
+      "duration_sec": 1.093
+    },
+    "extras/mixkit_flock_of_wild_geese_20": {
+      "id": "extras/mixkit_flock_of_wild_geese_20",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-flock-of-wild-geese-20.wav",
+      "duration_sec": 5.218
+    },
+    "extras/mixkit_footsteps_on_tall_grass_532": {
+      "id": "extras/mixkit_footsteps_on_tall_grass_532",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-footsteps-on-tall-grass-532.wav",
+      "duration_sec": 23.103
+    },
+    "extras/mixkit_game_show_suspense_waiting_667": {
+      "id": "extras/mixkit_game_show_suspense_waiting_667",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-game-show-suspense-waiting-667.wav",
+      "duration_sec": 41.808
+    },
+    "extras/mixkit_intro_transition_1146": {
+      "id": "extras/mixkit_intro_transition_1146",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-intro-transition-1146.wav",
+      "duration_sec": 7.511
+    },
+    "extras/mixkit_keyboard_typing_1386": {
+      "id": "extras/mixkit_keyboard_typing_1386",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-keyboard-typing-1386.wav",
+      "duration_sec": 26.313
+    },
+    "extras/mixkit_light_rain_loop_2393": {
+      "id": "extras/mixkit_light_rain_loop_2393",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-light-rain-loop-2393.wav",
+      "duration_sec": 15.0
+    },
+    "extras/mixkit_little_birds_singing_in_the_trees_17": {
+      "id": "extras/mixkit_little_birds_singing_in_the_trees_17",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-little-birds-singing-in-the-trees-17.wav",
+      "duration_sec": 8.332
+    },
+    "extras/mixkit_martial_arts_fast_punch_2047": {
+      "id": "extras/mixkit_martial_arts_fast_punch_2047",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-martial-arts-fast-punch-2047.wav",
+      "duration_sec": 1.342
+    },
+    "extras/mixkit_melodical_flute_music_notification_2310": {
+      "id": "extras/mixkit_melodical_flute_music_notification_2310",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-melodical-flute-music-notification-2310.wav",
+      "duration_sec": 7.535
+    },
+    "extras/mixkit_movie_trailer_epic_impact_2908": {
+      "id": "extras/mixkit_movie_trailer_epic_impact_2908",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-movie-trailer-epic-impact-2908.wav",
+      "duration_sec": 4.866
+    },
+    "extras/mixkit_mystwrious_bass_pulse_2298": {
+      "id": "extras/mixkit_mystwrious_bass_pulse_2298",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-mystwrious-bass-pulse-2298.wav",
+      "duration_sec": 16.557
+    },
+    "extras/mixkit_rain_and_thunder_storm_2390": {
+      "id": "extras/mixkit_rain_and_thunder_storm_2390",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-rain-and-thunder-storm-2390.wav",
+      "duration_sec": 29.0
+    },
+    "extras/mixkit_retro_game_emergency_alarm_1000": {
+      "id": "extras/mixkit_retro_game_emergency_alarm_1000",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-retro-game-emergency-alarm-1000.wav",
+      "duration_sec": 25.425
+    },
+    "extras/mixkit_retro_game_notification_212": {
+      "id": "extras/mixkit_retro_game_notification_212",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-retro-game-notification-212.wav",
+      "duration_sec": 1.467
+    },
+    "extras/mixkit_sad_game_over_trombone_471": {
+      "id": "extras/mixkit_sad_game_over_trombone_471",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-sad-game-over-trombone-471.wav",
+      "duration_sec": 5.613
+    },
+    "extras/mixkit_sick_man_sneeze_2213": {
+      "id": "extras/mixkit_sick_man_sneeze_2213",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-sick-man-sneeze-2213.wav",
+      "duration_sec": 0.861
+    },
+    "extras/mixkit_small_crowd_laugh_and_applause_422": {
+      "id": "extras/mixkit_small_crowd_laugh_and_applause_422",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-small-crowd-laugh-and-applause-422.wav",
+      "duration_sec": 5.763
+    },
+    "extras/mixkit_small_group_cheer_and_applause_518": {
+      "id": "extras/mixkit_small_group_cheer_and_applause_518",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-small-group-cheer-and-applause-518.wav",
+      "duration_sec": 10.597
+    },
+    "extras/mixkit_stadium_crowd_light_applause_362": {
+      "id": "extras/mixkit_stadium_crowd_light_applause_362",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-stadium-crowd-light-applause-362.wav",
+      "duration_sec": 11.093
+    },
+    "extras/mixkit_technological_futuristic_hum_2133": {
+      "id": "extras/mixkit_technological_futuristic_hum_2133",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-technological-futuristic-hum-2133.wav",
+      "duration_sec": 6.0
+    },
+    "extras/mixkit_tick_tock_clock_timer_1045": {
+      "id": "extras/mixkit_tick_tock_clock_timer_1045",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-tick-tock-clock-timer-1045.wav",
+      "duration_sec": 16.845
+    },
+    "extras/mixkit_transition_windy_swoosh_1474": {
+      "id": "extras/mixkit_transition_windy_swoosh_1474",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-transition-windy-swoosh-1474.wav",
+      "duration_sec": 3.204
+    },
+    "extras/mixkit_trumpet_fanfare_2293": {
+      "id": "extras/mixkit_trumpet_fanfare_2293",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-trumpet-fanfare-2293.wav",
+      "duration_sec": 8.0
+    },
+    "extras/mixkit_vacuum_swoosh_transition_1465": {
+      "id": "extras/mixkit_vacuum_swoosh_transition_1465",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-vacuum-swoosh-transition-1465.wav",
+      "duration_sec": 2.257
+    },
+    "extras/mixkit_vintage_telephone_ringtone_1356": {
+      "id": "extras/mixkit_vintage_telephone_ringtone_1356",
+      "group": "extras",
+      "file": "assets/audio efects/extras/mixkit-vintage-telephone-ringtone-1356.wav",
+      "duration_sec": 7.387
+    },
+    "funny/mixkit_arcade_video_game_pop_2887": {
+      "id": "funny/mixkit_arcade_video_game_pop_2887",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-arcade-video-game-pop-2887.wav",
+      "duration_sec": 1.382
+    },
+    "funny/mixkit_bad_joke_drums_2893": {
+      "id": "funny/mixkit_bad_joke_drums_2893",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-bad-joke-drums-2893.wav",
+      "duration_sec": 2.026
+    },
+    "funny/mixkit_boing_hit_sound_2894": {
+      "id": "funny/mixkit_boing_hit_sound_2894",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-boing-hit-sound-2894.wav",
+      "duration_sec": 1.241
+    },
+    "funny/mixkit_cartoon_character_sneeze_2209": {
+      "id": "funny/mixkit_cartoon_character_sneeze_2209",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-character-sneeze-2209.wav",
+      "duration_sec": 1.109
+    },
+    "funny/mixkit_cartoon_clown_fun_nose_sound_528": {
+      "id": "funny/mixkit_cartoon_clown_fun_nose_sound_528",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-clown-fun-nose-sound-528.wav",
+      "duration_sec": 0.594
+    },
+    "funny/mixkit_cartoon_dazzle_hit_and_birds_746": {
+      "id": "funny/mixkit_cartoon_dazzle_hit_and_birds_746",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-dazzle-hit-and-birds-746.wav",
+      "duration_sec": 1.873
+    },
+    "funny/mixkit_cartoon_failure_piano_473": {
+      "id": "funny/mixkit_cartoon_failure_piano_473",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-failure-piano-473.wav",
+      "duration_sec": 2.31
+    },
+    "funny/mixkit_cartoon_falling_whistle_395": {
+      "id": "funny/mixkit_cartoon_falling_whistle_395",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-falling-whistle-395.wav",
+      "duration_sec": 2.685
+    },
+    "funny/mixkit_cartoon_fart_or_splat_3056": {
+      "id": "funny/mixkit_cartoon_fart_or_splat_3056",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-fart-or-splat-3056.wav",
+      "duration_sec": 1.142
+    },
+    "funny/mixkit_cartoon_fart_sound_2891": {
+      "id": "funny/mixkit_cartoon_fart_sound_2891",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-fart-sound-2891.wav",
+      "duration_sec": 1.118
+    },
+    "funny/mixkit_cartoon_friendly_kiss_2194": {
+      "id": "funny/mixkit_cartoon_friendly_kiss_2194",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-friendly-kiss-2194.wav",
+      "duration_sec": 1.03
+    },
+    "funny/mixkit_cartoon_laugh_voice_2882": {
+      "id": "funny/mixkit_cartoon_laugh_voice_2882",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-laugh-voice-2882.wav",
+      "duration_sec": 2.078
+    },
+    "funny/mixkit_cartoon_positive_sound_2255": {
+      "id": "funny/mixkit_cartoon_positive_sound_2255",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-positive-sound-2255.wav",
+      "duration_sec": 2.939
+    },
+    "funny/mixkit_cartoon_quick_splat_2890": {
+      "id": "funny/mixkit_cartoon_quick_splat_2890",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-quick-splat-2890.wav",
+      "duration_sec": 1.012
+    },
+    "funny/mixkit_cartoon_sad_party_horn_527": {
+      "id": "funny/mixkit_cartoon_sad_party_horn_527",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-sad-party-horn-527.wav",
+      "duration_sec": 1.548
+    },
+    "funny/mixkit_cartoon_strong_fart_3050": {
+      "id": "funny/mixkit_cartoon_strong_fart_3050",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-strong-fart-3050.wav",
+      "duration_sec": 1.385
+    },
+    "funny/mixkit_cartoon_toy_whistle_616": {
+      "id": "funny/mixkit_cartoon_toy_whistle_616",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-toy-whistle-616.wav",
+      "duration_sec": 1.212
+    },
+    "funny/mixkit_cartoon_voice_laugh_343": {
+      "id": "funny/mixkit_cartoon_voice_laugh_343",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-cartoon-voice-laugh-343.wav",
+      "duration_sec": 1.261
+    },
+    "funny/mixkit_children_happy_countdown_923": {
+      "id": "funny/mixkit_children_happy_countdown_923",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-children-happy-countdown-923.wav",
+      "duration_sec": 9.928
+    },
+    "funny/mixkit_clown_funny_sound_2880": {
+      "id": "funny/mixkit_clown_funny_sound_2880",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-clown-funny-sound-2880.wav",
+      "duration_sec": 1.919
+    },
+    "funny/mixkit_clown_horn_at_circus_715": {
+      "id": "funny/mixkit_clown_horn_at_circus_715",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-clown-horn-at-circus-715.wav",
+      "duration_sec": 2.48
+    },
+    "funny/mixkit_creepy_little_creature_2873": {
+      "id": "funny/mixkit_creepy_little_creature_2873",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-creepy-little-creature-2873.wav",
+      "duration_sec": 1.926
+    },
+    "funny/mixkit_crowd_laugh_424": {
+      "id": "funny/mixkit_crowd_laugh_424",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-crowd-laugh-424.wav",
+      "duration_sec": 4.125
+    },
+    "funny/mixkit_drum_joke_accent_579": {
+      "id": "funny/mixkit_drum_joke_accent_579",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-drum-joke-accent-579.wav",
+      "duration_sec": 2.484
+    },
+    "funny/mixkit_falling_into_mud_surface_385": {
+      "id": "funny/mixkit_falling_into_mud_surface_385",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-falling-into-mud-surface-385.wav",
+      "duration_sec": 1.3
+    },
+    "funny/mixkit_falling_male_scream_391": {
+      "id": "funny/mixkit_falling_male_scream_391",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-falling-male-scream-391.wav",
+      "duration_sec": 3.835
+    },
+    "funny/mixkit_funny_cartoon_fast_splat_2889": {
+      "id": "funny/mixkit_funny_cartoon_fast_splat_2889",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-cartoon-fast-splat-2889.wav",
+      "duration_sec": 1.036
+    },
+    "funny/mixkit_funny_cartoon_laugh_2874": {
+      "id": "funny/mixkit_funny_cartoon_laugh_2874",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-cartoon-laugh-2874.wav",
+      "duration_sec": 1.266
+    },
+    "funny/mixkit_funny_cartoon_melody_2881": {
+      "id": "funny/mixkit_funny_cartoon_melody_2881",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-cartoon-melody-2881.wav",
+      "duration_sec": 2.448
+    },
+    "funny/mixkit_funny_cartoon_splash_2884": {
+      "id": "funny/mixkit_funny_cartoon_splash_2884",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-cartoon-splash-2884.wav",
+      "duration_sec": 1.473
+    },
+    "funny/mixkit_funny_cartoon_tones_2892": {
+      "id": "funny/mixkit_funny_cartoon_tones_2892",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-cartoon-tones-2892.wav",
+      "duration_sec": 2.349
+    },
+    "funny/mixkit_funny_clown_horn_sounds_2886": {
+      "id": "funny/mixkit_funny_clown_horn_sounds_2886",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-clown-horn-sounds-2886.wav",
+      "duration_sec": 2.48
+    },
+    "funny/mixkit_funny_critter_laugh_2875": {
+      "id": "funny/mixkit_funny_critter_laugh_2875",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-critter-laugh-2875.wav",
+      "duration_sec": 1.345
+    },
+    "funny/mixkit_funny_fail_low_tone_2876": {
+      "id": "funny/mixkit_funny_fail_low_tone_2876",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-fail-low-tone-2876.wav",
+      "duration_sec": 1.515
+    },
+    "funny/mixkit_funny_game_lose_tone_2877": {
+      "id": "funny/mixkit_funny_game_lose_tone_2877",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-game-lose-tone-2877.wav",
+      "duration_sec": 1.483
+    },
+    "funny/mixkit_funny_game_over_2878": {
+      "id": "funny/mixkit_funny_game_over_2878",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-game-over-2878.wav",
+      "duration_sec": 1.592
+    },
+    "funny/mixkit_funny_giggling_2885": {
+      "id": "funny/mixkit_funny_giggling_2885",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-giggling-2885.wav",
+      "duration_sec": 2.092
+    },
+    "funny/mixkit_funny_kid_voice_2879": {
+      "id": "funny/mixkit_funny_kid_voice_2879",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-kid-voice-2879.wav",
+      "duration_sec": 1.566
+    },
+    "funny/mixkit_funny_little_creature_laughing_2872": {
+      "id": "funny/mixkit_funny_little_creature_laughing_2872",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-little-creature-laughing-2872.wav",
+      "duration_sec": 1.283
+    },
+    "funny/mixkit_funny_squeaky_toy_2814": {
+      "id": "funny/mixkit_funny_squeaky_toy_2814",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-squeaky-toy-2814.wav",
+      "duration_sec": 1.506
+    },
+    "funny/mixkit_funny_system_break_down_2955": {
+      "id": "funny/mixkit_funny_system_break_down_2955",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-system-break-down-2955.wav",
+      "duration_sec": 1.534
+    },
+    "funny/mixkit_funny_video_game_slide_2888": {
+      "id": "funny/mixkit_funny_video_game_slide_2888",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-funny-video-game-slide-2888.wav",
+      "duration_sec": 1.044
+    },
+    "funny/mixkit_happy_party_horn_sound_530": {
+      "id": "funny/mixkit_happy_party_horn_sound_530",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-happy-party-horn-sound-530.wav",
+      "duration_sec": 2.01
+    },
+    "funny/mixkit_hard_pop_click_2364": {
+      "id": "funny/mixkit_hard_pop_click_2364",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-hard-pop-click-2364.wav",
+      "duration_sec": 1.175
+    },
+    "funny/mixkit_joke_drums_578": {
+      "id": "funny/mixkit_joke_drums_578",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-joke-drums-578.wav",
+      "duration_sec": 2.042
+    },
+    "funny/mixkit_laughing_cartoon_creature_414": {
+      "id": "funny/mixkit_laughing_cartoon_creature_414",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-laughing-cartoon-creature-414.wav",
+      "duration_sec": 3.531
+    },
+    "funny/mixkit_laughing_teenagers_429": {
+      "id": "funny/mixkit_laughing_teenagers_429",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-laughing-teenagers-429.wav",
+      "duration_sec": 11.792
+    },
+    "funny/mixkit_long_pop_2358": {
+      "id": "funny/mixkit_long_pop_2358",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-long-pop-2358.wav",
+      "duration_sec": 0.479
+    },
+    "funny/mixkit_metallic_boing_hit_2895": {
+      "id": "funny/mixkit_metallic_boing_hit_2895",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-metallic-boing-hit-2895.wav",
+      "duration_sec": 1.205
+    },
+    "funny/mixkit_musical_game_over_959": {
+      "id": "funny/mixkit_musical_game_over_959",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-musical-game-over-959.wav",
+      "duration_sec": 2.668
+    },
+    "funny/mixkit_party_trumpet_horn_isolated_526": {
+      "id": "funny/mixkit_party_trumpet_horn_isolated_526",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-party-trumpet-horn-isolated-526.wav",
+      "duration_sec": 1.29
+    },
+    "funny/mixkit_person_nasal_laugh_2883": {
+      "id": "funny/mixkit_person_nasal_laugh_2883",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-person-nasal-laugh-2883.wav",
+      "duration_sec": 2.215
+    },
+    "funny/mixkit_sad_game_over_trombone_471": {
+      "id": "funny/mixkit_sad_game_over_trombone_471",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-sad-game-over-trombone-471.wav",
+      "duration_sec": 5.613
+    },
+    "funny/mixkit_small_crowd_laugh_and_applause_422": {
+      "id": "funny/mixkit_small_crowd_laugh_and_applause_422",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-small-crowd-laugh-and-applause-422.wav",
+      "duration_sec": 5.763
+    },
+    "funny/mixkit_trombone_disappoint_744": {
+      "id": "funny/mixkit_trombone_disappoint_744",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-trombone-disappoint-744.wav",
+      "duration_sec": 2.651
+    },
+    "funny/mixkit_winning_an_extra_bonus_2060": {
+      "id": "funny/mixkit_winning_an_extra_bonus_2060",
+      "group": "funny",
+      "file": "assets/audio efects/funny/mixkit-winning-an-extra-bonus-2060.wav",
+      "duration_sec": 1.547
+    },
+    "human/mixkit_adult_sneeze_2212": {
+      "id": "human/mixkit_adult_sneeze_2212",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-adult-sneeze-2212.wav",
+      "duration_sec": 1.251
+    },
+    "human/mixkit_ah_woman_exclamation_of_pain_2205": {
+      "id": "human/mixkit_ah_woman_exclamation_of_pain_2205",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-ah-woman-exclamation-of-pain-2205.wav",
+      "duration_sec": 1.233
+    },
+    "human/mixkit_big_loving_kiss_2191": {
+      "id": "human/mixkit_big_loving_kiss_2191",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-big-loving-kiss-2191.wav",
+      "duration_sec": 1.151
+    },
+    "human/mixkit_busy_park_playground_with_kids_playing_2264": {
+      "id": "human/mixkit_busy_park_playground_with_kids_playing_2264",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-busy-park-playground-with-kids-playing-2264.wav",
+      "duration_sec": 60.321
+    },
+    "human/mixkit_cartoon_girl_saying_no_no_no_2257": {
+      "id": "human/mixkit_cartoon_girl_saying_no_no_no_2257",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-cartoon-girl-saying-no-no-no-2257.wav",
+      "duration_sec": 1.797
+    },
+    "human/mixkit_cartoon_vocal_yawn_2268": {
+      "id": "human/mixkit_cartoon_vocal_yawn_2268",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-cartoon-vocal-yawn-2268.wav",
+      "duration_sec": 1.746
+    },
+    "human/mixkit_chewing_something_crunchy_2244": {
+      "id": "human/mixkit_chewing_something_crunchy_2244",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-chewing-something-crunchy-2244.wav",
+      "duration_sec": 0.938
+    },
+    "human/mixkit_child_deep_breath_2237": {
+      "id": "human/mixkit_child_deep_breath_2237",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-child-deep-breath-2237.wav",
+      "duration_sec": 1.704
+    },
+    "human/mixkit_child_laughing_happily_2263": {
+      "id": "human/mixkit_child_laughing_happily_2263",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-child-laughing-happily-2263.wav",
+      "duration_sec": 0.759
+    },
+    "human/mixkit_deep_child_breathing_and_exhaling_2238": {
+      "id": "human/mixkit_deep_child_breathing_and_exhaling_2238",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-deep-child-breathing-and-exhaling-2238.wav",
+      "duration_sec": 2.412
+    },
+    "human/mixkit_female_astonished_gasp_964": {
+      "id": "human/mixkit_female_astonished_gasp_964",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-female-astonished-gasp-964.wav",
+      "duration_sec": 1.093
+    },
+    "human/mixkit_footsteps_on_tall_grass_532": {
+      "id": "human/mixkit_footsteps_on_tall_grass_532",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-footsteps-on-tall-grass-532.wav",
+      "duration_sec": 23.103
+    },
+    "human/mixkit_frightening_zombie_roar_2235": {
+      "id": "human/mixkit_frightening_zombie_roar_2235",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-frightening-zombie-roar-2235.wav",
+      "duration_sec": 1.038
+    },
+    "human/mixkit_happy_child_laughing_2265": {
+      "id": "human/mixkit_happy_child_laughing_2265",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-happy-child-laughing-2265.wav",
+      "duration_sec": 2.397
+    },
+    "human/mixkit_human_fighter_pain_scream_2768": {
+      "id": "human/mixkit_human_fighter_pain_scream_2768",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-human-fighter-pain-scream-2768.wav",
+      "duration_sec": 1.071
+    },
+    "human/mixkit_human_mouth_fast_blow_2659": {
+      "id": "human/mixkit_human_mouth_fast_blow_2659",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-human-mouth-fast-blow-2659.wav",
+      "duration_sec": 0.408
+    },
+    "human/mixkit_human_nose_blow_2663": {
+      "id": "human/mixkit_human_nose_blow_2663",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-human-nose-blow-2663.wav",
+      "duration_sec": 1.026
+    },
+    "human/mixkit_hungry_man_eating_2252": {
+      "id": "human/mixkit_hungry_man_eating_2252",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-hungry-man-eating-2252.wav",
+      "duration_sec": 1.325
+    },
+    "human/mixkit_kids_playing_and_laughing_2261": {
+      "id": "human/mixkit_kids_playing_and_laughing_2261",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-kids-playing-and-laughing-2261.wav",
+      "duration_sec": 6.99
+    },
+    "human/mixkit_little_baby_sneeze_2214": {
+      "id": "human/mixkit_little_baby_sneeze_2214",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-little-baby-sneeze-2214.wav",
+      "duration_sec": 0.78
+    },
+    "human/mixkit_little_boy_gibberish_talk_2260": {
+      "id": "human/mixkit_little_boy_gibberish_talk_2260",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-little-boy-gibberish-talk-2260.wav",
+      "duration_sec": 2.529
+    },
+    "human/mixkit_little_boy_saying_hiya_2259": {
+      "id": "human/mixkit_little_boy_saying_hiya_2259",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-little-boy-saying-hiya-2259.wav",
+      "duration_sec": 1.146
+    },
+    "human/mixkit_little_cute_kiss_2192": {
+      "id": "human/mixkit_little_cute_kiss_2192",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-little-cute-kiss-2192.wav",
+      "duration_sec": 1.079
+    },
+    "human/mixkit_long_kiss_2190": {
+      "id": "human/mixkit_long_kiss_2190",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-long-kiss-2190.wav",
+      "duration_sec": 1.196
+    },
+    "human/mixkit_long_loving_kiss_2195": {
+      "id": "human/mixkit_long_loving_kiss_2195",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-long-loving-kiss-2195.wav",
+      "duration_sec": 1.047
+    },
+    "human/mixkit_loud_creature_breathing_2231": {
+      "id": "human/mixkit_loud_creature_breathing_2231",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-loud-creature-breathing-2231.wav",
+      "duration_sec": 1.902
+    },
+    "human/mixkit_male_sleep_breathe_2236": {
+      "id": "human/mixkit_male_sleep_breathe_2236",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-male-sleep-breathe-2236.wav",
+      "duration_sec": 5.238
+    },
+    "human/mixkit_male_sleepy_yawning_2269": {
+      "id": "human/mixkit_male_sleepy_yawning_2269",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-male-sleepy-yawning-2269.wav",
+      "duration_sec": 2.616
+    },
+    "human/mixkit_male_tired_yawn_2272": {
+      "id": "human/mixkit_male_tired_yawn_2272",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-male-tired-yawn-2272.wav",
+      "duration_sec": 2.385
+    },
+    "human/mixkit_male_yawning_while_streching_2277": {
+      "id": "human/mixkit_male_yawning_while_streching_2277",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-male-yawning-while-streching-2277.wav",
+      "duration_sec": 2.298
+    },
+    "human/mixkit_man_coughing_2224": {
+      "id": "human/mixkit_man_coughing_2224",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-man-coughing-2224.wav",
+      "duration_sec": 1.105
+    },
+    "human/mixkit_man_coughing_hard_2228": {
+      "id": "human/mixkit_man_coughing_hard_2228",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-man-coughing-hard-2228.wav",
+      "duration_sec": 2.322
+    },
+    "human/mixkit_man_coughing_loud_2222": {
+      "id": "human/mixkit_man_coughing_loud_2222",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-man-coughing-loud-2222.wav",
+      "duration_sec": 1.219
+    },
+    "human/mixkit_man_slweepy_long_yawn_2273": {
+      "id": "human/mixkit_man_slweepy_long_yawn_2273",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-man-slweepy-long-yawn-2273.wav",
+      "duration_sec": 2.742
+    },
+    "human/mixkit_man_stretches_and_yawns_2468": {
+      "id": "human/mixkit_man_stretches_and_yawns_2468",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-man-stretches-and-yawns-2468.wav",
+      "duration_sec": 4.8
+    },
+    "human/mixkit_man_waking_up_in_the_morning_2469": {
+      "id": "human/mixkit_man_waking_up_in_the_morning_2469",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-man-waking-up-in-the-morning-2469.wav",
+      "duration_sec": 6.291
+    },
+    "human/mixkit_man_yawning_heavily_2276": {
+      "id": "human/mixkit_man_yawning_heavily_2276",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-man-yawning-heavily-2276.wav",
+      "duration_sec": 3.372
+    },
+    "human/mixkit_man_yawns_quietly_2271": {
+      "id": "human/mixkit_man_yawns_quietly_2271",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-man-yawns-quietly-2271.wav",
+      "duration_sec": 3.858
+    },
+    "human/mixkit_nasty_criature_roar_2781": {
+      "id": "human/mixkit_nasty_criature_roar_2781",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-nasty-criature-roar-2781.wav",
+      "duration_sec": 1.785
+    },
+    "human/mixkit_ow_exclamation_of_pain_2204": {
+      "id": "human/mixkit_ow_exclamation_of_pain_2204",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-ow-exclamation-of-pain-2204.wav",
+      "duration_sec": 0.486
+    },
+    "human/mixkit_people_indoors_ambience_2981": {
+      "id": "human/mixkit_people_indoors_ambience_2981",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-people-indoors-ambience-2981.wav",
+      "duration_sec": 51.715
+    },
+    "human/mixkit_person_blows_2660": {
+      "id": "human/mixkit_person_blows_2660",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-person-blows-2660.wav",
+      "duration_sec": 0.42
+    },
+    "human/mixkit_person_nasal_laugh_2883": {
+      "id": "human/mixkit_person_nasal_laugh_2883",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-person-nasal-laugh-2883.wav",
+      "duration_sec": 2.215
+    },
+    "human/mixkit_persons_mouth_blowing_2661": {
+      "id": "human/mixkit_persons_mouth_blowing_2661",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-persons-mouth-blowing-2661.wav",
+      "duration_sec": 1.131
+    },
+    "human/mixkit_persons_nose_blowing_2662": {
+      "id": "human/mixkit_persons_nose_blowing_2662",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-persons-nose-blowing-2662.wav",
+      "duration_sec": 1.284
+    },
+    "human/mixkit_playground_with_kids_playing_2266": {
+      "id": "human/mixkit_playground_with_kids_playing_2266",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-playground-with-kids-playing-2266.wav",
+      "duration_sec": 20.829
+    },
+    "human/mixkit_satisfied_drink_voice_2832": {
+      "id": "human/mixkit_satisfied_drink_voice_2832",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-satisfied-drink-voice-2832.wav",
+      "duration_sec": 1.573
+    },
+    "human/mixkit_shaman_ancient_tribal_voice_2424": {
+      "id": "human/mixkit_shaman_ancient_tribal_voice_2424",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-shaman-ancient-tribal-voice-2424.wav",
+      "duration_sec": 4.385
+    },
+    "human/mixkit_sick_man_coughing_2221": {
+      "id": "human/mixkit_sick_man_coughing_2221",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-sick-man-coughing-2221.wav",
+      "duration_sec": 1.242
+    },
+    "human/mixkit_sick_man_sneeze_2213": {
+      "id": "human/mixkit_sick_man_sneeze_2213",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-sick-man-sneeze-2213.wav",
+      "duration_sec": 0.861
+    },
+    "human/mixkit_sick_woman_coughing_2218": {
+      "id": "human/mixkit_sick_woman_coughing_2218",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-sick-woman-coughing-2218.wav",
+      "duration_sec": 1.729
+    },
+    "human/mixkit_single_artificial_breathe_2239": {
+      "id": "human/mixkit_single_artificial_breathe_2239",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-single-artificial-breathe-2239.wav",
+      "duration_sec": 1.152
+    },
+    "human/mixkit_single_zombie_breath_2233": {
+      "id": "human/mixkit_single_zombie_breath_2233",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-single-zombie-breath-2233.wav",
+      "duration_sec": 2.089
+    },
+    "human/mixkit_sleeping_mouth_smacking_lips_2480": {
+      "id": "human/mixkit_sleeping_mouth_smacking_lips_2480",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-sleeping-mouth-smacking-lips-2480.wav",
+      "duration_sec": 2.814
+    },
+    "human/mixkit_small_group_cheer_and_applause_518": {
+      "id": "human/mixkit_small_group_cheer_and_applause_518",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-small-group-cheer-and-applause-518.wav",
+      "duration_sec": 10.597
+    },
+    "human/mixkit_strange_man_cough_2220": {
+      "id": "human/mixkit_strange_man_cough_2220",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-strange-man-cough-2220.wav",
+      "duration_sec": 1.184
+    },
+    "human/mixkit_strong_breathing_of_a_person_2232": {
+      "id": "human/mixkit_strong_breathing_of_a_person_2232",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-strong-breathing-of-a-person-2232.wav",
+      "duration_sec": 5.108
+    },
+    "human/mixkit_tired_man_yawns_2274": {
+      "id": "human/mixkit_tired_man_yawns_2274",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-tired-man-yawns-2274.wav",
+      "duration_sec": 3.384
+    },
+    "human/mixkit_very_sick_man_coughing_2219": {
+      "id": "human/mixkit_very_sick_man_coughing_2219",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-very-sick-man-coughing-2219.wav",
+      "duration_sec": 2.792
+    },
+    "human/mixkit_vocal_kids_playing_and_screaming_2262": {
+      "id": "human/mixkit_vocal_kids_playing_and_screaming_2262",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-vocal-kids-playing-and-screaming-2262.wav",
+      "duration_sec": 4.011
+    },
+    "human/mixkit_vocal_male_yawn_2270": {
+      "id": "human/mixkit_vocal_male_yawn_2270",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-vocal-male-yawn-2270.wav",
+      "duration_sec": 3.411
+    },
+    "human/mixkit_woman_coughing_fast_2217": {
+      "id": "human/mixkit_woman_coughing_fast_2217",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-woman-coughing-fast-2217.wav",
+      "duration_sec": 1.1
+    },
+    "human/mixkit_yawn_of_adult_man_2267": {
+      "id": "human/mixkit_yawn_of_adult_man_2267",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-yawn-of-adult-man-2267.wav",
+      "duration_sec": 1.257
+    },
+    "human/mixkit_young_man_coughing_2227": {
+      "id": "human/mixkit_young_man_coughing_2227",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-young-man-coughing-2227.wav",
+      "duration_sec": 1.186
+    },
+    "human/mixkit_young_tired_male_yawns_2278": {
+      "id": "human/mixkit_young_tired_male_yawns_2278",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-young-tired-male-yawns-2278.wav",
+      "duration_sec": 2.979
+    },
+    "human/mixkit_young_woman_sneeze_2216": {
+      "id": "human/mixkit_young_woman_sneeze_2216",
+      "group": "human",
+      "file": "assets/audio efects/human/mixkit-young-woman-sneeze-2216.wav",
+      "duration_sec": 1.623
+    },
+    "nature/mixkit_big_volcano_lava_bubble_burst_2448": {
+      "id": "nature/mixkit_big_volcano_lava_bubble_burst_2448",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-big-volcano-lava-bubble-burst-2448.wav",
+      "duration_sec": 2.712
+    },
+    "nature/mixkit_bird_screech_2435": {
+      "id": "nature/mixkit_bird_screech_2435",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-bird-screech-2435.wav",
+      "duration_sec": 2.034
+    },
+    "nature/mixkit_bird_screeching_in_the_jungle_2436": {
+      "id": "nature/mixkit_bird_screeching_in_the_jungle_2436",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-bird-screeching-in-the-jungle-2436.wav",
+      "duration_sec": 1.515
+    },
+    "nature/mixkit_bird_singing_and_flapping_wings_2432": {
+      "id": "nature/mixkit_bird_singing_and_flapping_wings_2432",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-bird-singing-and-flapping-wings-2432.wav",
+      "duration_sec": 3.666
+    },
+    "nature/mixkit_birds_and_snapping_branch_2421": {
+      "id": "nature/mixkit_birds_and_snapping_branch_2421",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-birds-and-snapping-branch-2421.wav",
+      "duration_sec": 9.491
+    },
+    "nature/mixkit_birds_chirping_in_the_jungle_2433": {
+      "id": "nature/mixkit_birds_chirping_in_the_jungle_2433",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-birds-chirping-in-the-jungle-2433.wav",
+      "duration_sec": 6.69
+    },
+    "nature/mixkit_breeze_through_the_trees_2427": {
+      "id": "nature/mixkit_breeze_through_the_trees_2427",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-breeze-through-the-trees-2427.wav",
+      "duration_sec": 14.332
+    },
+    "nature/mixkit_crickets_singing_in_a_jungle_at_night_2416": {
+      "id": "nature/mixkit_crickets_singing_in_a_jungle_at_night_2416",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-crickets-singing-in-a-jungle-at-night-2416.wav",
+      "duration_sec": 11.256
+    },
+    "nature/mixkit_dry_leaves_rustling_2430": {
+      "id": "nature/mixkit_dry_leaves_rustling_2430",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-dry-leaves-rustling-2430.wav",
+      "duration_sec": 1.3
+    },
+    "nature/mixkit_dry_leaves_sound_2428": {
+      "id": "nature/mixkit_dry_leaves_sound_2428",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-dry-leaves-sound-2428.wav",
+      "duration_sec": 1.215
+    },
+    "nature/mixkit_fish_moving_in_water_2921": {
+      "id": "nature/mixkit_fish_moving_in_water_2921",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-fish-moving-in-water-2921.wav",
+      "duration_sec": 2.288
+    },
+    "nature/mixkit_heavy_rain_2403": {
+      "id": "nature/mixkit_heavy_rain_2403",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-heavy-rain-2403.wav",
+      "duration_sec": 7.5
+    },
+    "nature/mixkit_heavy_rain_drops_2399": {
+      "id": "nature/mixkit_heavy_rain_drops_2399",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-heavy-rain-drops-2399.wav",
+      "duration_sec": 12.174
+    },
+    "nature/mixkit_heavy_storm_rain_loop_2400": {
+      "id": "nature/mixkit_heavy_storm_rain_loop_2400",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-heavy-storm-rain-loop-2400.wav",
+      "duration_sec": 18.0
+    },
+    "nature/mixkit_inside_a_volcano_2438": {
+      "id": "nature/mixkit_inside_a_volcano_2438",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-inside-a-volcano-2438.wav",
+      "duration_sec": 10.39
+    },
+    "nature/mixkit_knocking_on_wood_with_jungle_ambience_2422": {
+      "id": "nature/mixkit_knocking_on_wood_with_jungle_ambience_2422",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-knocking-on-wood-with-jungle-ambience-2422.wav",
+      "duration_sec": 15.969
+    },
+    "nature/mixkit_lava_entering_water_2446": {
+      "id": "nature/mixkit_lava_entering_water_2446",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-lava-entering-water-2446.wav",
+      "duration_sec": 2.739
+    },
+    "nature/mixkit_light_rain_loop_2393": {
+      "id": "nature/mixkit_light_rain_loop_2393",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-light-rain-loop-2393.wav",
+      "duration_sec": 15.0
+    },
+    "nature/mixkit_liquid_bubble_3000": {
+      "id": "nature/mixkit_liquid_bubble_3000",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-liquid-bubble-3000.wav",
+      "duration_sec": 1.047
+    },
+    "nature/mixkit_morning_birds_2472": {
+      "id": "nature/mixkit_morning_birds_2472",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-morning-birds-2472.wav",
+      "duration_sec": 209.715
+    },
+    "nature/mixkit_storm_rumble_starting_2409": {
+      "id": "nature/mixkit_storm_rumble_starting_2409",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-storm-rumble-starting-2409.wav",
+      "duration_sec": 5.751
+    },
+    "nature/mixkit_storm_vortex_2410": {
+      "id": "nature/mixkit_storm_vortex_2410",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-storm-vortex-2410.wav",
+      "duration_sec": 12.105
+    },
+    "nature/mixkit_thunder_strike_in_storm_2405": {
+      "id": "nature/mixkit_thunder_strike_in_storm_2405",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-thunder-strike-in-storm-2405.wav",
+      "duration_sec": 7.5
+    },
+    "nature/mixkit_thunderstorm_background_sound_2398": {
+      "id": "nature/mixkit_thunderstorm_background_sound_2398",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-thunderstorm-background-sound-2398.wav",
+      "duration_sec": 14.812
+    },
+    "nature/mixkit_twilight_jungle_2420": {
+      "id": "nature/mixkit_twilight_jungle_2420",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-twilight-jungle-2420.wav",
+      "duration_sec": 13.57
+    },
+    "nature/mixkit_volcano_lava_hiss_2447": {
+      "id": "nature/mixkit_volcano_lava_hiss_2447",
+      "group": "nature",
+      "file": "assets/audio efects/nature/mixkit-volcano-lava-hiss-2447.wav",
+      "duration_sec": 1.902
+    },
+    "notfication/mixkit_access_allowed_tone_2869": {
+      "id": "notfication/mixkit_access_allowed_tone_2869",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-access-allowed-tone-2869.wav",
+      "duration_sec": 1.946
+    },
+    "notfication/mixkit_arabian_mystery_harp_notification_2489": {
+      "id": "notfication/mixkit_arabian_mystery_harp_notification_2489",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-arabian-mystery-harp-notification-2489.wav",
+      "duration_sec": 3.52
+    },
+    "notfication/mixkit_arcade_magic_notification_2342": {
+      "id": "notfication/mixkit_arcade_magic_notification_2342",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-arcade-magic-notification-2342.wav",
+      "duration_sec": 2.826
+    },
+    "notfication/mixkit_atm_cash_machine_key_press_2841": {
+      "id": "notfication/mixkit_atm_cash_machine_key_press_2841",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-atm-cash-machine-key-press-2841.wav",
+      "duration_sec": 1.034
+    },
+    "notfication/mixkit_bell_notification_933": {
+      "id": "notfication/mixkit_bell_notification_933",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-bell-notification-933.wav",
+      "duration_sec": 3.361
+    },
+    "notfication/mixkit_bubble_pop_up_alert_notification_2357": {
+      "id": "notfication/mixkit_bubble_pop_up_alert_notification_2357",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-bubble-pop-up-alert-notification-2357.wav",
+      "duration_sec": 0.381
+    },
+    "notfication/mixkit_clear_announce_tones_2861": {
+      "id": "notfication/mixkit_clear_announce_tones_2861",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-clear-announce-tones-2861.wav",
+      "duration_sec": 3.975
+    },
+    "notfication/mixkit_confirmation_tone_2867": {
+      "id": "notfication/mixkit_confirmation_tone_2867",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-confirmation-tone-2867.wav",
+      "duration_sec": 1.304
+    },
+    "notfication/mixkit_cooking_stopwatch_alert_1792": {
+      "id": "notfication/mixkit_cooking_stopwatch_alert_1792",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-cooking-stopwatch-alert-1792.wav",
+      "duration_sec": 2.014
+    },
+    "notfication/mixkit_correct_answer_reward_952": {
+      "id": "notfication/mixkit_correct_answer_reward_952",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-correct-answer-reward-952.wav",
+      "duration_sec": 2.463
+    },
+    "notfication/mixkit_correct_answer_tone_2870": {
+      "id": "notfication/mixkit_correct_answer_tone_2870",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-correct-answer-tone-2870.wav",
+      "duration_sec": 1.96
+    },
+    "notfication/mixkit_digital_quick_tone_2866": {
+      "id": "notfication/mixkit_digital_quick_tone_2866",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-digital-quick-tone-2866.wav",
+      "duration_sec": 1.287
+    },
+    "notfication/mixkit_doorbell_single_press_333": {
+      "id": "notfication/mixkit_doorbell_single_press_333",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-doorbell-single-press-333.wav",
+      "duration_sec": 1.583
+    },
+    "notfication/mixkit_doorbell_tone_2864": {
+      "id": "notfication/mixkit_doorbell_tone_2864",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-doorbell-tone-2864.wav",
+      "duration_sec": 4.364
+    },
+    "notfication/mixkit_double_beep_tone_alert_2868": {
+      "id": "notfication/mixkit_double_beep_tone_alert_2868",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-double-beep-tone-alert-2868.wav",
+      "duration_sec": 1.167
+    },
+    "notfication/mixkit_dry_pop_up_notification_alert_2356": {
+      "id": "notfication/mixkit_dry_pop_up_notification_alert_2356",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-dry-pop-up-notification-alert-2356.wav",
+      "duration_sec": 0.305
+    },
+    "notfication/mixkit_elevator_tone_2863": {
+      "id": "notfication/mixkit_elevator_tone_2863",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-elevator-tone-2863.wav",
+      "duration_sec": 1.376
+    },
+    "notfication/mixkit_game_notification_wave_alarm_987": {
+      "id": "notfication/mixkit_game_notification_wave_alarm_987",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-game-notification-wave-alarm-987.wav",
+      "duration_sec": 1.597
+    },
+    "notfication/mixkit_gaming_lock_2848": {
+      "id": "notfication/mixkit_gaming_lock_2848",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-gaming-lock-2848.wav",
+      "duration_sec": 1.141
+    },
+    "notfication/mixkit_guitar_notification_alert_2320": {
+      "id": "notfication/mixkit_guitar_notification_alert_2320",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-guitar-notification-alert-2320.wav",
+      "duration_sec": 1.61
+    },
+    "notfication/mixkit_happy_bells_notification_937": {
+      "id": "notfication/mixkit_happy_bells_notification_937",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-happy-bells-notification-937.wav",
+      "duration_sec": 3.025
+    },
+    "notfication/mixkit_interface_hint_notification_911": {
+      "id": "notfication/mixkit_interface_hint_notification_911",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-interface-hint-notification-911.wav",
+      "duration_sec": 1.716
+    },
+    "notfication/mixkit_light_button_2580": {
+      "id": "notfication/mixkit_light_button_2580",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-light-button-2580.wav",
+      "duration_sec": 0.404
+    },
+    "notfication/mixkit_long_pop_2358": {
+      "id": "notfication/mixkit_long_pop_2358",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-long-pop-2358.wav",
+      "duration_sec": 0.479
+    },
+    "notfication/mixkit_magic_marimba_2820": {
+      "id": "notfication/mixkit_magic_marimba_2820",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-magic-marimba-2820.wav",
+      "duration_sec": 3.341
+    },
+    "notfication/mixkit_magic_notification_ring_2344": {
+      "id": "notfication/mixkit_magic_notification_ring_2344",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-magic-notification-ring-2344.wav",
+      "duration_sec": 3.012
+    },
+    "notfication/mixkit_melodical_flute_music_notification_2310": {
+      "id": "notfication/mixkit_melodical_flute_music_notification_2310",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-melodical-flute-music-notification-2310.wav",
+      "duration_sec": 7.535
+    },
+    "notfication/mixkit_message_pop_alert_2354": {
+      "id": "notfication/mixkit_message_pop_alert_2354",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-message-pop-alert-2354.mp3",
+      "duration_sec": 1.0
+    },
+    "notfication/mixkit_musical_alert_notification_2309": {
+      "id": "notfication/mixkit_musical_alert_notification_2309",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-musical-alert-notification-2309.wav",
+      "duration_sec": 1.426
+    },
+    "notfication/mixkit_musical_reveal_961": {
+      "id": "notfication/mixkit_musical_reveal_961",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-musical-reveal-961.wav",
+      "duration_sec": 2.464
+    },
+    "notfication/mixkit_orchestral_emergency_alarm_2974": {
+      "id": "notfication/mixkit_orchestral_emergency_alarm_2974",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-orchestral-emergency-alarm-2974.wav",
+      "duration_sec": 3.197
+    },
+    "notfication/mixkit_positive_notification_951": {
+      "id": "notfication/mixkit_positive_notification_951",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-positive-notification-951.wav",
+      "duration_sec": 2.8
+    },
+    "notfication/mixkit_sci_fi_click_900": {
+      "id": "notfication/mixkit_sci_fi_click_900",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-sci-fi-click-900.wav",
+      "duration_sec": 0.696
+    },
+    "notfication/mixkit_sci_fi_confirmation_914": {
+      "id": "notfication/mixkit_sci_fi_confirmation_914",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-sci-fi-confirmation-914.wav",
+      "duration_sec": 1.044
+    },
+    "notfication/mixkit_sci_fi_reject_notification_896": {
+      "id": "notfication/mixkit_sci_fi_reject_notification_896",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-sci-fi-reject-notification-896.wav",
+      "duration_sec": 3.19
+    },
+    "notfication/mixkit_software_interface_back_2575": {
+      "id": "notfication/mixkit_software_interface_back_2575",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-software-interface-back-2575.wav",
+      "duration_sec": 1.329
+    },
+    "notfication/mixkit_software_interface_remove_2576": {
+      "id": "notfication/mixkit_software_interface_remove_2576",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-software-interface-remove-2576.wav",
+      "duration_sec": 2.156
+    },
+    "notfication/mixkit_software_interface_start_2574": {
+      "id": "notfication/mixkit_software_interface_start_2574",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-software-interface-start-2574.wav",
+      "duration_sec": 2.347
+    },
+    "notfication/mixkit_store_door_bell_ring_934": {
+      "id": "notfication/mixkit_store_door_bell_ring_934",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-store-door-bell-ring-934.wav",
+      "duration_sec": 1.978
+    },
+    "notfication/mixkit_success_software_tone_2865": {
+      "id": "notfication/mixkit_success_software_tone_2865",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-success-software-tone-2865.wav",
+      "duration_sec": 1.619
+    },
+    "notfication/mixkit_tile_game_reveal_960": {
+      "id": "notfication/mixkit_tile_game_reveal_960",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-tile-game-reveal-960.wav",
+      "duration_sec": 2.171
+    },
+    "notfication/mixkit_uplifting_flute_notification_2317": {
+      "id": "notfication/mixkit_uplifting_flute_notification_2317",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-uplifting-flute-notification-2317.wav",
+      "duration_sec": 3.993
+    },
+    "notfication/mixkit_urgent_simple_tone_loop_2976": {
+      "id": "notfication/mixkit_urgent_simple_tone_loop_2976",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-urgent-simple-tone-loop-2976.wav",
+      "duration_sec": 9.484
+    },
+    "notfication/mixkit_weird_alarm_loop_2977": {
+      "id": "notfication/mixkit_weird_alarm_loop_2977",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-weird-alarm-loop-2977.wav",
+      "duration_sec": 22.556
+    },
+    "notfication/mixkit_wrong_answer_fail_notification_946": {
+      "id": "notfication/mixkit_wrong_answer_fail_notification_946",
+      "group": "notfication",
+      "file": "assets/audio efects/notfication/mixkit-wrong-answer-fail-notification-946.wav",
+      "duration_sec": 1.95
+    },
+    "tecnology/mixkit_alarm_tone_996": {
+      "id": "tecnology/mixkit_alarm_tone_996",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-alarm-tone-996.wav",
+      "duration_sec": 1.081
+    },
+    "tecnology/mixkit_alien_radio_frequency_call_2555": {
+      "id": "tecnology/mixkit_alien_radio_frequency_call_2555",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-alien-radio-frequency-call-2555.wav",
+      "duration_sec": 2.328
+    },
+    "tecnology/mixkit_alien_technology_button_3118": {
+      "id": "tecnology/mixkit_alien_technology_button_3118",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-alien-technology-button-3118.wav",
+      "duration_sec": 0.875
+    },
+    "tecnology/mixkit_alien_technology_hum_2134": {
+      "id": "tecnology/mixkit_alien_technology_hum_2134",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-alien-technology-hum-2134.wav",
+      "duration_sec": 6.0
+    },
+    "tecnology/mixkit_bass_double_swell_2666": {
+      "id": "tecnology/mixkit_bass_double_swell_2666",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-bass-double-swell-2666.wav",
+      "duration_sec": 8.712
+    },
+    "tecnology/mixkit_cartoon_robot_sound_3172": {
+      "id": "tecnology/mixkit_cartoon_robot_sound_3172",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-cartoon-robot-sound-3172.wav",
+      "duration_sec": 2.0
+    },
+    "tecnology/mixkit_classic_alarm_995": {
+      "id": "tecnology/mixkit_classic_alarm_995",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-classic-alarm-995.wav",
+      "duration_sec": 5.026
+    },
+    "tecnology/mixkit_classic_melodic_clock_strike_1058": {
+      "id": "tecnology/mixkit_classic_melodic_clock_strike_1058",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-classic-melodic-clock-strike-1058.wav",
+      "duration_sec": 9.645
+    },
+    "tecnology/mixkit_clock_countdown_bleeps_916": {
+      "id": "tecnology/mixkit_clock_countdown_bleeps_916",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-clock-countdown-bleeps-916.wav",
+      "duration_sec": 5.0
+    },
+    "tecnology/mixkit_cybernetic_technology_affirmation_3116": {
+      "id": "tecnology/mixkit_cybernetic_technology_affirmation_3116",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-cybernetic-technology-affirmation-3116.wav",
+      "duration_sec": 2.118
+    },
+    "tecnology/mixkit_deep_processor_mech_drone_3189": {
+      "id": "tecnology/mixkit_deep_processor_mech_drone_3189",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-deep-processor-mech-drone-3189.wav",
+      "duration_sec": 2.875
+    },
+    "tecnology/mixkit_electric_buzz_glitch_2594": {
+      "id": "tecnology/mixkit_electric_buzz_glitch_2594",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-electric-buzz-glitch-2594.wav",
+      "duration_sec": 1.019
+    },
+    "tecnology/mixkit_electric_fence_alert_2969": {
+      "id": "tecnology/mixkit_electric_fence_alert_2969",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-electric-fence-alert-2969.wav",
+      "duration_sec": 5.614
+    },
+    "tecnology/mixkit_electric_gamma_ray_whoosh_2614": {
+      "id": "tecnology/mixkit_electric_gamma_ray_whoosh_2614",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-electric-gamma-ray-whoosh-2614.wav",
+      "duration_sec": 1.451
+    },
+    "tecnology/mixkit_electronic_swell_noise_2670": {
+      "id": "tecnology/mixkit_electronic_swell_noise_2670",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-electronic-swell-noise-2670.wav",
+      "duration_sec": 8.376
+    },
+    "tecnology/mixkit_electronics_power_up_2602": {
+      "id": "tecnology/mixkit_electronics_power_up_2602",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-electronics-power-up-2602.wav",
+      "duration_sec": 5.019
+    },
+    "tecnology/mixkit_funny_magic_zoom_2624": {
+      "id": "tecnology/mixkit_funny_magic_zoom_2624",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-funny-magic-zoom-2624.wav",
+      "duration_sec": 1.342
+    },
+    "tecnology/mixkit_futuristic_cinematic_sweep_2635": {
+      "id": "tecnology/mixkit_futuristic_cinematic_sweep_2635",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-futuristic-cinematic-sweep-2635.wav",
+      "duration_sec": 1.287
+    },
+    "tecnology/mixkit_futuristic_electricity_sparks_2598": {
+      "id": "tecnology/mixkit_futuristic_electricity_sparks_2598",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-futuristic-electricity-sparks-2598.wav",
+      "duration_sec": 2.814
+    },
+    "tecnology/mixkit_futuristic_metal_transition_sweep_2636": {
+      "id": "tecnology/mixkit_futuristic_metal_transition_sweep_2636",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-futuristic-metal-transition-sweep-2636.wav",
+      "duration_sec": 0.951
+    },
+    "tecnology/mixkit_futuristic_transition_sweep_2634": {
+      "id": "tecnology/mixkit_futuristic_transition_sweep_2634",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-futuristic-transition-sweep-2634.wav",
+      "duration_sec": 2.337
+    },
+    "tecnology/mixkit_futuristic_zoom_move_2626": {
+      "id": "tecnology/mixkit_futuristic_zoom_move_2626",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-futuristic-zoom-move-2626.wav",
+      "duration_sec": 2.171
+    },
+    "tecnology/mixkit_glitch_in_radio_transmission_2683": {
+      "id": "tecnology/mixkit_glitch_in_radio_transmission_2683",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-glitch-in-radio-transmission-2683.wav",
+      "duration_sec": 8.845
+    },
+    "tecnology/mixkit_high_tech_bleep_2521": {
+      "id": "tecnology/mixkit_high_tech_bleep_2521",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-high-tech-bleep-2521.wav",
+      "duration_sec": 0.69
+    },
+    "tecnology/mixkit_high_tech_bleep_confirmation_2520": {
+      "id": "tecnology/mixkit_high_tech_bleep_confirmation_2520",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-high-tech-bleep-confirmation-2520.wav",
+      "duration_sec": 0.609
+    },
+    "tecnology/mixkit_high_tech_notification_bleep_2519": {
+      "id": "tecnology/mixkit_high_tech_notification_bleep_2519",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-high-tech-notification-bleep-2519.wav",
+      "duration_sec": 0.555
+    },
+    "tecnology/mixkit_high_tech_robot_movement_2526": {
+      "id": "tecnology/mixkit_high_tech_robot_movement_2526",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-high-tech-robot-movement-2526.wav",
+      "duration_sec": 3.529
+    },
+    "tecnology/mixkit_in_and_out_zoom_sound_2622": {
+      "id": "tecnology/mixkit_in_and_out_zoom_sound_2622",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-in-and-out-zoom-sound-2622.wav",
+      "duration_sec": 1.25
+    },
+    "tecnology/mixkit_interface_classic_zoom_2616": {
+      "id": "tecnology/mixkit_interface_classic_zoom_2616",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-interface-classic-zoom-2616.wav",
+      "duration_sec": 0.654
+    },
+    "tecnology/mixkit_interface_device_click_2577": {
+      "id": "tecnology/mixkit_interface_device_click_2577",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-interface-device-click-2577.wav",
+      "duration_sec": 1.047
+    },
+    "tecnology/mixkit_interface_option_select_2573": {
+      "id": "tecnology/mixkit_interface_option_select_2573",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-interface-option-select-2573.wav",
+      "duration_sec": 1.553
+    },
+    "tecnology/mixkit_item_chirp_3212": {
+      "id": "tecnology/mixkit_item_chirp_3212",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-item-chirp-3212.wav",
+      "duration_sec": 1.625
+    },
+    "tecnology/mixkit_mechanical_technology_movements_3117": {
+      "id": "tecnology/mixkit_mechanical_technology_movements_3117",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-mechanical-technology-movements-3117.wav",
+      "duration_sec": 2.5
+    },
+    "tecnology/mixkit_microphone_hit_2181": {
+      "id": "tecnology/mixkit_microphone_hit_2181",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-microphone-hit-2181.wav",
+      "duration_sec": 1.021
+    },
+    "tecnology/mixkit_retro_confirmation_tone_2860": {
+      "id": "tecnology/mixkit_retro_confirmation_tone_2860",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-retro-confirmation-tone-2860.wav",
+      "duration_sec": 1.843
+    },
+    "tecnology/mixkit_robot_positive_item_acquired_3205": {
+      "id": "tecnology/mixkit_robot_positive_item_acquired_3205",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-robot-positive-item-acquired-3205.wav",
+      "duration_sec": 1.5
+    },
+    "tecnology/mixkit_robotic_technology_chip_3119": {
+      "id": "tecnology/mixkit_robotic_technology_chip_3119",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-robotic-technology-chip-3119.wav",
+      "duration_sec": 3.0
+    },
+    "tecnology/mixkit_sci_fi_alien_space_metallic_machines_2691": {
+      "id": "tecnology/mixkit_sci_fi_alien_space_metallic_machines_2691",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-sci-fi-alien-space-metallic-machines-2691.wav",
+      "duration_sec": 3.942
+    },
+    "tecnology/mixkit_sci_fi_battle_laser_shots_2783": {
+      "id": "tecnology/mixkit_sci_fi_battle_laser_shots_2783",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-sci-fi-battle-laser-shots-2783.wav",
+      "duration_sec": 2.608
+    },
+    "tecnology/mixkit_sci_fi_flyby_wobble_2733": {
+      "id": "tecnology/mixkit_sci_fi_flyby_wobble_2733",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-sci-fi-flyby-wobble-2733.wav",
+      "duration_sec": 4.974
+    },
+    "tecnology/mixkit_sci_fi_loading_operative_system_2529": {
+      "id": "tecnology/mixkit_sci_fi_loading_operative_system_2529",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-sci-fi-loading-operative-system-2529.wav",
+      "duration_sec": 2.629
+    },
+    "tecnology/mixkit_sci_fi_power_3184": {
+      "id": "tecnology/mixkit_sci_fi_power_3184",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-sci-fi-power-3184.wav",
+      "duration_sec": 2.5
+    },
+    "tecnology/mixkit_sci_fi_spaceship_traveling_in_cosmos_2692": {
+      "id": "tecnology/mixkit_sci_fi_spaceship_traveling_in_cosmos_2692",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-sci-fi-spaceship-traveling-in-cosmos-2692.wav",
+      "duration_sec": 2.961
+    },
+    "tecnology/mixkit_sci_fi_sweep_2522": {
+      "id": "tecnology/mixkit_sci_fi_sweep_2522",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-sci-fi-sweep-2522.wav",
+      "duration_sec": 1.164
+    },
+    "tecnology/mixkit_short_sci_fi_swell_2669": {
+      "id": "tecnology/mixkit_short_sci_fi_swell_2669",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-short-sci-fi-swell-2669.wav",
+      "duration_sec": 2.91
+    },
+    "tecnology/mixkit_shuffling_gear_mech_item_3152": {
+      "id": "tecnology/mixkit_shuffling_gear_mech_item_3152",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-shuffling-gear-mech-item-3152.wav",
+      "duration_sec": 2.0
+    },
+    "tecnology/mixkit_spaceship_creepy_drone_2752": {
+      "id": "tecnology/mixkit_spaceship_creepy_drone_2752",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-spaceship-creepy-drone-2752.wav",
+      "duration_sec": 2.148
+    },
+    "tecnology/mixkit_technological_futuristic_hum_2133": {
+      "id": "tecnology/mixkit_technological_futuristic_hum_2133",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-technological-futuristic-hum-2133.wav",
+      "duration_sec": 6.0
+    },
+    "tecnology/mixkit_technology_alert_transition_3121": {
+      "id": "tecnology/mixkit_technology_alert_transition_3121",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-technology-alert-transition-3121.wav",
+      "duration_sec": 5.0
+    },
+    "tecnology/mixkit_technology_computer_calculations_3122": {
+      "id": "tecnology/mixkit_technology_computer_calculations_3122",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-technology-computer-calculations-3122.wav",
+      "duration_sec": 4.0
+    },
+    "tecnology/mixkit_technology_notification_3123": {
+      "id": "tecnology/mixkit_technology_notification_3123",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-technology-notification-3123.wav",
+      "duration_sec": 2.083
+    },
+    "tecnology/mixkit_technology_transition_slide_3120": {
+      "id": "tecnology/mixkit_technology_transition_slide_3120",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-technology-transition-slide-3120.wav",
+      "duration_sec": 1.65
+    },
+    "tecnology/mixkit_time_machine_working_2693": {
+      "id": "tecnology/mixkit_time_machine_working_2693",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-time-machine-working-2693.wav",
+      "duration_sec": 3.618
+    },
+    "tecnology/mixkit_ui_zoom_in_2617": {
+      "id": "tecnology/mixkit_ui_zoom_in_2617",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-ui-zoom-in-2617.wav",
+      "duration_sec": 0.657
+    },
+    "tecnology/mixkit_ui_zoom_in_long_sound_2621": {
+      "id": "tecnology/mixkit_ui_zoom_in_long_sound_2621",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-ui-zoom-in-long-sound-2621.wav",
+      "duration_sec": 1.146
+    },
+    "tecnology/mixkit_ui_zoom_out_2619": {
+      "id": "tecnology/mixkit_ui_zoom_out_2619",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-ui-zoom-out-2619.wav",
+      "duration_sec": 1.149
+    },
+    "tecnology/mixkit_underwater_transmitter_hum_2135": {
+      "id": "tecnology/mixkit_underwater_transmitter_hum_2135",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-underwater-transmitter-hum-2135.wav",
+      "duration_sec": 13.625
+    },
+    "tecnology/mixkit_unknown_technology_chirp_pattern_3125": {
+      "id": "tecnology/mixkit_unknown_technology_chirp_pattern_3125",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-unknown-technology-chirp-pattern-3125.wav",
+      "duration_sec": 3.625
+    },
+    "tecnology/mixkit_user_interface_zoom_in_2618": {
+      "id": "tecnology/mixkit_user_interface_zoom_in_2618",
+      "group": "tecnology",
+      "file": "assets/audio efects/tecnology/mixkit-user-interface-zoom-in-2618.wav",
+      "duration_sec": 0.657
+    },
+    "transport/mixkit_air_traffic_ambience_with_helicopter_2714": {
+      "id": "transport/mixkit_air_traffic_ambience_with_helicopter_2714",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-air-traffic-ambience-with-helicopter-2714.wav",
+      "duration_sec": 41.729
+    },
+    "transport/mixkit_bus_departure_zone_2710": {
+      "id": "transport/mixkit_bus_departure_zone_2710",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-bus-departure-zone-2710.wav",
+      "duration_sec": 8.76
+    },
+    "transport/mixkit_bus_interior_ambience_with_people_2707": {
+      "id": "transport/mixkit_bus_interior_ambience_with_people_2707",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-bus-interior-ambience-with-people-2707.wav",
+      "duration_sec": 19.236
+    },
+    "transport/mixkit_bus_passing_by_in_a_city_2706": {
+      "id": "transport/mixkit_bus_passing_by_in_a_city_2706",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-bus-passing-by-in-a-city-2706.wav",
+      "duration_sec": 14.082
+    },
+    "transport/mixkit_bus_station_ambience_2708": {
+      "id": "transport/mixkit_bus_station_ambience_2708",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-bus-station-ambience-2708.wav",
+      "duration_sec": 21.951
+    },
+    "transport/mixkit_bus_station_environment_2711": {
+      "id": "transport/mixkit_bus_station_environment_2711",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-bus-station-environment-2711.wav",
+      "duration_sec": 22.362
+    },
+    "transport/mixkit_helicopter_engine_working_close_2699": {
+      "id": "transport/mixkit_helicopter_engine_working_close_2699",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-helicopter-engine-working-close-2699.wav",
+      "duration_sec": 1.86
+    },
+    "transport/mixkit_helicopter_flying_far_away_2696": {
+      "id": "transport/mixkit_helicopter_flying_far_away_2696",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-helicopter-flying-far-away-2696.wav",
+      "duration_sec": 45.411
+    },
+    "transport/mixkit_helicopter_flying_far_away_2715": {
+      "id": "transport/mixkit_helicopter_flying_far_away_2715",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-helicopter-flying-far-away-2715.wav",
+      "duration_sec": 26.358
+    },
+    "transport/mixkit_helicopter_flying_in_the_sky_2700": {
+      "id": "transport/mixkit_helicopter_flying_in_the_sky_2700",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-helicopter-flying-in-the-sky-2700.wav",
+      "duration_sec": 19.68
+    },
+    "transport/mixkit_helicopter_propellers_in_the_sky_2704": {
+      "id": "transport/mixkit_helicopter_propellers_in_the_sky_2704",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-helicopter-propellers-in-the-sky-2704.wav",
+      "duration_sec": 19.115
+    },
+    "transport/mixkit_hydraulic_bus_door_2709": {
+      "id": "transport/mixkit_hydraulic_bus_door_2709",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-hydraulic-bus-door-2709.wav",
+      "duration_sec": 1.74
+    },
+    "transport/mixkit_metal_tank_door_closing_2754": {
+      "id": "transport/mixkit_metal_tank_door_closing_2754",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-metal-tank-door-closing-2754.wav",
+      "duration_sec": 1.809
+    },
+    "transport/mixkit_metal_tank_gear_shift_2757": {
+      "id": "transport/mixkit_metal_tank_gear_shift_2757",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-metal-tank-gear-shift-2757.wav",
+      "duration_sec": 1.287
+    },
+    "transport/mixkit_motocross_motorcycle_engine_2727_1": {
+      "id": "transport/mixkit_motocross_motorcycle_engine_2727_1",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-motocross-motorcycle-engine-2727 (1).wav",
+      "duration_sec": 19.806
+    },
+    "transport/mixkit_motorcycle_changing_gears_2730": {
+      "id": "transport/mixkit_motorcycle_changing_gears_2730",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-motorcycle-changing-gears-2730.wav",
+      "duration_sec": 3.513
+    },
+    "transport/mixkit_motorcycle_engine_decelerating_2726": {
+      "id": "transport/mixkit_motorcycle_engine_decelerating_2726",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-motorcycle-engine-decelerating-2726.wav",
+      "duration_sec": 11.172
+    },
+    "transport/mixkit_motorcycle_engine_doing_gearshift_2725": {
+      "id": "transport/mixkit_motorcycle_engine_doing_gearshift_2725",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-motorcycle-engine-doing-gearshift-2725.wav",
+      "duration_sec": 14.94
+    },
+    "transport/mixkit_motorcycle_engine_working_2721": {
+      "id": "transport/mixkit_motorcycle_engine_working_2721",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-motorcycle-engine-working-2721.wav",
+      "duration_sec": 2.676
+    },
+    "transport/mixkit_motorcycle_hum_passing_by_2732": {
+      "id": "transport/mixkit_motorcycle_hum_passing_by_2732",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-motorcycle-hum-passing-by-2732.wav",
+      "duration_sec": 7.362
+    },
+    "transport/mixkit_motorcycle_starts_the_ride_2731": {
+      "id": "transport/mixkit_motorcycle_starts_the_ride_2731",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-motorcycle-starts-the-ride-2731.wav",
+      "duration_sec": 6.075
+    },
+    "transport/mixkit_propellers_working_2698": {
+      "id": "transport/mixkit_propellers_working_2698",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-propellers-working-2698.wav",
+      "duration_sec": 1.86
+    },
+    "transport/mixkit_racing_motorcycle_engine_2722": {
+      "id": "transport/mixkit_racing_motorcycle_engine_2722",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-racing-motorcycle-engine-2722.wav",
+      "duration_sec": 7.347
+    },
+    "transport/mixkit_racing_motorcycle_engine_speeding_up_2723": {
+      "id": "transport/mixkit_racing_motorcycle_engine_speeding_up_2723",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-racing-motorcycle-engine-speeding-up-2723.wav",
+      "duration_sec": 9.219
+    },
+    "transport/mixkit_racing_motorcycle_speeding_up_2724": {
+      "id": "transport/mixkit_racing_motorcycle_speeding_up_2724",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-racing-motorcycle-speeding-up-2724.wav",
+      "duration_sec": 5.547
+    },
+    "transport/mixkit_sci_fi_helicopter_engine_hum_2718": {
+      "id": "transport/mixkit_sci_fi_helicopter_engine_hum_2718",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-sci-fi-helicopter-engine-hum-2718.wav",
+      "duration_sec": 4.815
+    },
+    "transport/mixkit_slow_tram_passing_3019": {
+      "id": "transport/mixkit_slow_tram_passing_3019",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-slow-tram-passing-3019.wav",
+      "duration_sec": 12.277
+    },
+    "transport/mixkit_small_tank_hatch_opening_2755": {
+      "id": "transport/mixkit_small_tank_hatch_opening_2755",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-small-tank-hatch-opening-2755.wav",
+      "duration_sec": 1.869
+    },
+    "transport/mixkit_sports_bike_engine_2728": {
+      "id": "transport/mixkit_sports_bike_engine_2728",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-sports-bike-engine-2728.wav",
+      "duration_sec": 14.205
+    },
+    "transport/mixkit_sports_bike_working_motor_2729": {
+      "id": "transport/mixkit_sports_bike_working_motor_2729",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-sports-bike-working-motor-2729.wav",
+      "duration_sec": 8.361
+    },
+    "transport/mixkit_synthetic_helicopter_flying_2717": {
+      "id": "transport/mixkit_synthetic_helicopter_flying_2717",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-synthetic-helicopter-flying-2717.wav",
+      "duration_sec": 2.712
+    },
+    "transport/mixkit_tank_engine_working_2753": {
+      "id": "transport/mixkit_tank_engine_working_2753",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-tank-engine-working-2753.wav",
+      "duration_sec": 15.429
+    },
+    "transport/mixkit_train_station_ambience_2677": {
+      "id": "transport/mixkit_train_station_ambience_2677",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-train-station-ambience-2677.wav",
+      "duration_sec": 17.007
+    },
+    "transport/mixkit_urban_tram_station_ambience_2676": {
+      "id": "transport/mixkit_urban_tram_station_ambience_2676",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-urban-tram-station-ambience-2676.wav",
+      "duration_sec": 9.108
+    },
+    "transport/mixkit_very_old_war_tank_2756": {
+      "id": "transport/mixkit_very_old_war_tank_2756",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-very-old-war-tank-2756.wav",
+      "duration_sec": 18.912
+    },
+    "transport/mixkit_vibrating_lips_as_a_helicopter_2713": {
+      "id": "transport/mixkit_vibrating_lips_as_a_helicopter_2713",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-vibrating-lips-as-a-helicopter-2713.wav",
+      "duration_sec": 2.159
+    },
+    "transport/mixkit_vibrating_wind_passing_by_2705": {
+      "id": "transport/mixkit_vibrating_wind_passing_by_2705",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-vibrating-wind-passing-by-2705.wav",
+      "duration_sec": 5.018
+    },
+    "transport/mixkit_video_game_helicopter_2716": {
+      "id": "transport/mixkit_video_game_helicopter_2716",
+      "group": "transport",
+      "file": "assets/audio efects/transport/mixkit-video-game-helicopter-2716.wav",
+      "duration_sec": 3.735
+    }
+  },
+  "overlays": {
+    "ia/ia_adobe_firefly": {
+      "id": "ia/ia_adobe_firefly",
+      "group": "ia",
+      "file": "assets/IA/ia_adobe_firefly.png"
+    },
+    "ia/ia_audio_generator": {
+      "id": "ia/ia_audio_generator",
+      "group": "ia",
+      "file": "assets/IA/ia_audio_generator.png"
+    },
+    "ia/ia_benchmark": {
+      "id": "ia/ia_benchmark",
+      "group": "ia",
+      "file": "assets/IA/ia_benchmark.png"
+    },
+    "ia/ia_bot_agent": {
+      "id": "ia/ia_bot_agent",
+      "group": "ia",
+      "file": "assets/IA/ia_bot_agent.png"
+    },
+    "ia/ia_brain": {
+      "id": "ia/ia_brain",
+      "group": "ia",
+      "file": "assets/IA/ia_brain.png"
+    },
+    "ia/ia_builder": {
+      "id": "ia/ia_builder",
+      "group": "ia",
+      "file": "assets/IA/ia_builder.png"
+    },
+    "ia/ia_chatgpt": {
+      "id": "ia/ia_chatgpt",
+      "group": "ia",
+      "file": "assets/IA/ia_chatgpt.png"
+    },
+    "ia/ia_chatgpt_imagegenerator": {
+      "id": "ia/ia_chatgpt_imagegenerator",
+      "group": "ia",
+      "file": "assets/IA/ia_chatgpt_imagegenerator.png"
+    },
+    "ia/ia_chip": {
+      "id": "ia/ia_chip",
+      "group": "ia",
+      "file": "assets/IA/ia_chip.png"
+    },
+    "ia/ia_claude": {
+      "id": "ia/ia_claude",
+      "group": "ia",
+      "file": "assets/IA/ia_claude.png"
+    },
+    "ia/ia_cloud_upload": {
+      "id": "ia/ia_cloud_upload",
+      "group": "ia",
+      "file": "assets/IA/ia_cloud_upload.png"
+    },
+    "ia/ia_coder": {
+      "id": "ia/ia_coder",
+      "group": "ia",
+      "file": "assets/IA/ia_coder.png"
+    },
+    "ia/ia_database": {
+      "id": "ia/ia_database",
+      "group": "ia",
+      "file": "assets/IA/ia_database.png"
+    },
+    "ia/ia_datacenter": {
+      "id": "ia/ia_datacenter",
+      "group": "ia",
+      "file": "assets/IA/ia_datacenter.png"
+    },
+    "ia/ia_deepseek": {
+      "id": "ia/ia_deepseek",
+      "group": "ia",
+      "file": "assets/IA/ia_deepseek.png"
+    },
+    "ia/ia_encrypt": {
+      "id": "ia/ia_encrypt",
+      "group": "ia",
+      "file": "assets/IA/ia_encrypt.png"
+    },
+    "ia/ia_gemini": {
+      "id": "ia/ia_gemini",
+      "group": "ia",
+      "file": "assets/IA/ia_gemini.png"
+    },
+    "ia/ia_gpu": {
+      "id": "ia/ia_gpu",
+      "group": "ia",
+      "file": "assets/IA/ia_gpu.png"
+    },
+    "ia/ia_humanizer": {
+      "id": "ia/ia_humanizer",
+      "group": "ia",
+      "file": "assets/IA/ia_humanizer.png"
+    },
+    "ia/ia_image_generator": {
+      "id": "ia/ia_image_generator",
+      "group": "ia",
+      "file": "assets/IA/ia_image_generator.png"
+    },
+    "ia/ia_meta": {
+      "id": "ia/ia_meta",
+      "group": "ia",
+      "file": "assets/IA/ia_meta.png"
+    },
+    "ia/ia_midjourney": {
+      "id": "ia/ia_midjourney",
+      "group": "ia",
+      "file": "assets/IA/ia_midjourney.png"
+    },
+    "ia/ia_mistral": {
+      "id": "ia/ia_mistral",
+      "group": "ia",
+      "file": "assets/IA/ia_mistral.png"
+    },
+    "ia/ia_neurolink": {
+      "id": "ia/ia_neurolink",
+      "group": "ia",
+      "file": "assets/IA/ia_neurolink.png"
+    },
+    "ia/ia_openai": {
+      "id": "ia/ia_openai",
+      "group": "ia",
+      "file": "assets/IA/ia_openai.png"
+    },
+    "ia/ia_robot_hand": {
+      "id": "ia/ia_robot_hand",
+      "group": "ia",
+      "file": "assets/IA/ia_robot_hand.png"
+    },
+    "ia/ia_text_generator": {
+      "id": "ia/ia_text_generator",
+      "group": "ia",
+      "file": "assets/IA/ia_text_generator.png"
+    },
+    "ia/ia_translator": {
+      "id": "ia/ia_translator",
+      "group": "ia",
+      "file": "assets/IA/ia_translator.png"
+    },
+    "ia/ia_video_generator": {
+      "id": "ia/ia_video_generator",
+      "group": "ia",
+      "file": "assets/IA/ia_video_generator.png"
+    },
+    "ia/ia_webai": {
+      "id": "ia/ia_webai",
+      "group": "ia",
+      "file": "assets/IA/ia_webai.png"
+    },
+    "fianzas/fianza_balance": {
+      "id": "fianzas/fianza_balance",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_balance.png"
+    },
+    "fianzas/fianza_banco": {
+      "id": "fianzas/fianza_banco",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_banco.png"
+    },
+    "fianzas/fianza_billetes": {
+      "id": "fianzas/fianza_billetes",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_billetes.png"
+    },
+    "fianzas/fianza_billeteseuro": {
+      "id": "fianzas/fianza_billeteseuro",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_billeteseuro.png"
+    },
+    "fianzas/fianza_bitcoin": {
+      "id": "fianzas/fianza_bitcoin",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_bitcoin.png"
+    },
+    "fianzas/fianza_bolsa": {
+      "id": "fianzas/fianza_bolsa",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_bolsa.png"
+    },
+    "fianzas/fianza_calculadora": {
+      "id": "fianzas/fianza_calculadora",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_calculadora.png"
+    },
+    "fianzas/fianza_casa": {
+      "id": "fianzas/fianza_casa",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_casa.png"
+    },
+    "fianzas/fianza_edificios": {
+      "id": "fianzas/fianza_edificios",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_edificios.png"
+    },
+    "fianzas/fianza_etherium": {
+      "id": "fianzas/fianza_etherium",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_etherium.png"
+    },
+    "fianzas/fianza_grafica": {
+      "id": "fianzas/fianza_grafica",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_grafica.png"
+    },
+    "fianzas/fianza_graficacircularporsectores": {
+      "id": "fianzas/fianza_graficacircularporsectores",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_graficacircularporsectores.png"
+    },
+    "fianzas/fianza_graficadeganancia": {
+      "id": "fianzas/fianza_graficadeganancia",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_graficadeganancia.png"
+    },
+    "fianzas/fianza_graficadeperdida": {
+      "id": "fianzas/fianza_graficadeperdida",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_graficadeperdida.png"
+    },
+    "fianzas/fianza_informefianza": {
+      "id": "fianzas/fianza_informefianza",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_informefianza.png"
+    },
+    "fianzas/fianza_inversion": {
+      "id": "fianzas/fianza_inversion",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_inversion.png"
+    },
+    "fianzas/fianza_lingoteoro": {
+      "id": "fianzas/fianza_lingoteoro",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_lingoteoro.png"
+    },
+    "fianzas/fianza_monedaeuro": {
+      "id": "fianzas/fianza_monedaeuro",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_monedaeuro.png"
+    },
+    "fianzas/fianza_monedas": {
+      "id": "fianzas/fianza_monedas",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_monedas.png"
+    },
+    "fianzas/fianza_monedasconplanta": {
+      "id": "fianzas/fianza_monedasconplanta",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_monedasconplanta.png"
+    },
+    "fianzas/fianza_petroleo": {
+      "id": "fianzas/fianza_petroleo",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_petroleo.png"
+    },
+    "fianzas/fianza_pickybank": {
+      "id": "fianzas/fianza_pickybank",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_pickybank.png"
+    },
+    "fianzas/fianza_porcentaje": {
+      "id": "fianzas/fianza_porcentaje",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_porcentaje.png"
+    },
+    "fianzas/fianza_prestamo": {
+      "id": "fianzas/fianza_prestamo",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_prestamo.png"
+    },
+    "fianzas/fianza_sacodedinero": {
+      "id": "fianzas/fianza_sacodedinero",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_sacodedinero.png"
+    },
+    "fianzas/fianza_seguridad_verificacion": {
+      "id": "fianzas/fianza_seguridad_verificacion",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_seguridad_verificacion.png"
+    },
+    "fianzas/fianza_tarjeta": {
+      "id": "fianzas/fianza_tarjeta",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_tarjeta.png"
+    },
+    "fianzas/fianza_vault": {
+      "id": "fianzas/fianza_vault",
+      "group": "fianzas",
+      "file": "assets/Fianzas/fianza_vault.png"
+    },
+    "marcas_deportivas/marcas_deportivas_adidas": {
+      "id": "marcas_deportivas/marcas_deportivas_adidas",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_adidas.png"
+    },
+    "marcas_deportivas/marcas_deportivas_asicis": {
+      "id": "marcas_deportivas/marcas_deportivas_asicis",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_asicis.png"
+    },
+    "marcas_deportivas/marcas_deportivas_champion": {
+      "id": "marcas_deportivas/marcas_deportivas_champion",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_champion.png"
+    },
+    "marcas_deportivas/marcas_deportivas_columbia": {
+      "id": "marcas_deportivas/marcas_deportivas_columbia",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_columbia.png"
+    },
+    "marcas_deportivas/marcas_deportivas_converse": {
+      "id": "marcas_deportivas/marcas_deportivas_converse",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_converse.png"
+    },
+    "marcas_deportivas/marcas_deportivas_decatlon": {
+      "id": "marcas_deportivas/marcas_deportivas_decatlon",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_decatlon.png"
+    },
+    "marcas_deportivas/marcas_deportivas_diadora": {
+      "id": "marcas_deportivas/marcas_deportivas_diadora",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_diadora.png"
+    },
+    "marcas_deportivas/marcas_deportivas_fila": {
+      "id": "marcas_deportivas/marcas_deportivas_fila",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_fila.png"
+    },
+    "marcas_deportivas/marcas_deportivas_hummel": {
+      "id": "marcas_deportivas/marcas_deportivas_hummel",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_hummel.png"
+    },
+    "marcas_deportivas/marcas_deportivas_jordan": {
+      "id": "marcas_deportivas/marcas_deportivas_jordan",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_jordan.png"
+    },
+    "marcas_deportivas/marcas_deportivas_kappa": {
+      "id": "marcas_deportivas/marcas_deportivas_kappa",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_kappa.png"
+    },
+    "marcas_deportivas/marcas_deportivas_lotto": {
+      "id": "marcas_deportivas/marcas_deportivas_lotto",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_lotto.png"
+    },
+    "marcas_deportivas/marcas_deportivas_mizuno": {
+      "id": "marcas_deportivas/marcas_deportivas_mizuno",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_mizuno.png"
+    },
+    "marcas_deportivas/marcas_deportivas_newbalance": {
+      "id": "marcas_deportivas/marcas_deportivas_newbalance",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_newbalance.png"
+    },
+    "marcas_deportivas/marcas_deportivas_nike": {
+      "id": "marcas_deportivas/marcas_deportivas_nike",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_nike.png"
+    },
+    "marcas_deportivas/marcas_deportivas_puma": {
+      "id": "marcas_deportivas/marcas_deportivas_puma",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_puma.png"
+    },
+    "marcas_deportivas/marcas_deportivas_reebok": {
+      "id": "marcas_deportivas/marcas_deportivas_reebok",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_reebok.png"
+    },
+    "marcas_deportivas/marcas_deportivas_thenorthenface": {
+      "id": "marcas_deportivas/marcas_deportivas_thenorthenface",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_thenorthenface.png"
+    },
+    "marcas_deportivas/marcas_deportivas_umbro": {
+      "id": "marcas_deportivas/marcas_deportivas_umbro",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_umbro.png"
+    },
+    "marcas_deportivas/marcas_deportivas_underarmour": {
+      "id": "marcas_deportivas/marcas_deportivas_underarmour",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_underarmour.png"
+    },
+    "marcas_deportivas/marcas_deportivas_vans": {
+      "id": "marcas_deportivas/marcas_deportivas_vans",
+      "group": "marcas_deportivas",
+      "file": "assets/Marcas/deportivas/marcas_deportivas_vans.png"
+    },
+    "marcas_tecnologicas/tecnologia_acer": {
+      "id": "marcas_tecnologicas/tecnologia_acer",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_acer.png"
+    },
+    "marcas_tecnologicas/tecnologia_adobe": {
+      "id": "marcas_tecnologicas/tecnologia_adobe",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_adobe.png"
+    },
+    "marcas_tecnologicas/tecnologia_amazon": {
+      "id": "marcas_tecnologicas/tecnologia_amazon",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_amazon.png"
+    },
+    "marcas_tecnologicas/tecnologia_amd": {
+      "id": "marcas_tecnologicas/tecnologia_amd",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_amd.png"
+    },
+    "marcas_tecnologicas/tecnologia_apple": {
+      "id": "marcas_tecnologicas/tecnologia_apple",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_apple.png"
+    },
+    "marcas_tecnologicas/tecnologia_azus": {
+      "id": "marcas_tecnologicas/tecnologia_azus",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_azus.png"
+    },
+    "marcas_tecnologicas/tecnologia_corsair": {
+      "id": "marcas_tecnologicas/tecnologia_corsair",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_corsair.png"
+    },
+    "marcas_tecnologicas/tecnologia_dell": {
+      "id": "marcas_tecnologicas/tecnologia_dell",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_dell.png"
+    },
+    "marcas_tecnologicas/tecnologia_discord": {
+      "id": "marcas_tecnologicas/tecnologia_discord",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_discord.png"
+    },
+    "marcas_tecnologicas/tecnologia_google": {
+      "id": "marcas_tecnologicas/tecnologia_google",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_google.png"
+    },
+    "marcas_tecnologicas/tecnologia_hp": {
+      "id": "marcas_tecnologicas/tecnologia_hp",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_hp.png"
+    },
+    "marcas_tecnologicas/tecnologia_huawei": {
+      "id": "marcas_tecnologicas/tecnologia_huawei",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_huawei.png"
+    },
+    "marcas_tecnologicas/tecnologia_intel": {
+      "id": "marcas_tecnologicas/tecnologia_intel",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_intel.png"
+    },
+    "marcas_tecnologicas/tecnologia_lenovo": {
+      "id": "marcas_tecnologicas/tecnologia_lenovo",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_lenovo.png"
+    },
+    "marcas_tecnologicas/tecnologia_lg": {
+      "id": "marcas_tecnologicas/tecnologia_lg",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_lg.png"
+    },
+    "marcas_tecnologicas/tecnologia_logitech": {
+      "id": "marcas_tecnologicas/tecnologia_logitech",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_logitech.png"
+    },
+    "marcas_tecnologicas/tecnologia_meta": {
+      "id": "marcas_tecnologicas/tecnologia_meta",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_meta.png"
+    },
+    "marcas_tecnologicas/tecnologia_ms": {
+      "id": "marcas_tecnologicas/tecnologia_ms",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_ms.png"
+    },
+    "marcas_tecnologicas/tecnologia_netflix": {
+      "id": "marcas_tecnologicas/tecnologia_netflix",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_netflix.png"
+    },
+    "marcas_tecnologicas/tecnologia_nvidia": {
+      "id": "marcas_tecnologicas/tecnologia_nvidia",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_nvidia.png"
+    },
+    "marcas_tecnologicas/tecnologia_oneplus": {
+      "id": "marcas_tecnologicas/tecnologia_oneplus",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_oneplus.png"
+    },
+    "marcas_tecnologicas/tecnologia_oppo": {
+      "id": "marcas_tecnologicas/tecnologia_oppo",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_oppo.png"
+    },
+    "marcas_tecnologicas/tecnologia_qualcomm": {
+      "id": "marcas_tecnologicas/tecnologia_qualcomm",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_qualcomm.png"
+    },
+    "marcas_tecnologicas/tecnologia_razer": {
+      "id": "marcas_tecnologicas/tecnologia_razer",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_razer.png"
+    },
+    "marcas_tecnologicas/tecnologia_realme": {
+      "id": "marcas_tecnologicas/tecnologia_realme",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_realme.png"
+    },
+    "marcas_tecnologicas/tecnologia_samsung": {
+      "id": "marcas_tecnologicas/tecnologia_samsung",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_samsung.png"
+    },
+    "marcas_tecnologicas/tecnologia_sony": {
+      "id": "marcas_tecnologicas/tecnologia_sony",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_sony.png"
+    },
+    "marcas_tecnologicas/tecnologia_spotify": {
+      "id": "marcas_tecnologicas/tecnologia_spotify",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_spotify.png"
+    },
+    "marcas_tecnologicas/tecnologia_vivo": {
+      "id": "marcas_tecnologicas/tecnologia_vivo",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_vivo.png"
+    },
+    "marcas_tecnologicas/tecnologia_xiaomi": {
+      "id": "marcas_tecnologicas/tecnologia_xiaomi",
+      "group": "marcas_tecnologicas",
+      "file": "assets/Marcas/tecnologicas/tecnologia_xiaomi.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_astonmartin": {
+      "id": "marcas_vehiculos/logo_vehiculo_astonmartin",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_astonmartin.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_audi": {
+      "id": "marcas_vehiculos/logo_vehiculo_audi",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_audi.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_bmw": {
+      "id": "marcas_vehiculos/logo_vehiculo_bmw",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_bmw.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_bugatti": {
+      "id": "marcas_vehiculos/logo_vehiculo_bugatti",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_bugatti.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_chevrolet": {
+      "id": "marcas_vehiculos/logo_vehiculo_chevrolet",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_chevrolet.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_citroen": {
+      "id": "marcas_vehiculos/logo_vehiculo_citroen",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_citroen.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_ferrari": {
+      "id": "marcas_vehiculos/logo_vehiculo_ferrari",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_ferrari.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_fiat": {
+      "id": "marcas_vehiculos/logo_vehiculo_fiat",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_fiat.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_ford": {
+      "id": "marcas_vehiculos/logo_vehiculo_ford",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_ford.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_honda": {
+      "id": "marcas_vehiculos/logo_vehiculo_honda",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_honda.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_hyundai": {
+      "id": "marcas_vehiculos/logo_vehiculo_hyundai",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_hyundai.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_kn": {
+      "id": "marcas_vehiculos/logo_vehiculo_kn",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_kn.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_lamborghini": {
+      "id": "marcas_vehiculos/logo_vehiculo_lamborghini",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_lamborghini.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_maserati": {
+      "id": "marcas_vehiculos/logo_vehiculo_maserati",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_maserati.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_mazda": {
+      "id": "marcas_vehiculos/logo_vehiculo_mazda",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_mazda.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_mclaren": {
+      "id": "marcas_vehiculos/logo_vehiculo_mclaren",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_mclaren.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_mercedes_benz": {
+      "id": "marcas_vehiculos/logo_vehiculo_mercedes_benz",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_mercedes_benz.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_mitsubishi": {
+      "id": "marcas_vehiculos/logo_vehiculo_mitsubishi",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_mitsubishi.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_nissan": {
+      "id": "marcas_vehiculos/logo_vehiculo_nissan",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_nissan.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_peugeot": {
+      "id": "marcas_vehiculos/logo_vehiculo_peugeot",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_peugeot.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_porsche": {
+      "id": "marcas_vehiculos/logo_vehiculo_porsche",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_porsche.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_renault": {
+      "id": "marcas_vehiculos/logo_vehiculo_renault",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_renault.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_seat": {
+      "id": "marcas_vehiculos/logo_vehiculo_seat",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_seat.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_skoda": {
+      "id": "marcas_vehiculos/logo_vehiculo_skoda",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_skoda.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_subaru": {
+      "id": "marcas_vehiculos/logo_vehiculo_subaru",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_subaru.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_suzuki": {
+      "id": "marcas_vehiculos/logo_vehiculo_suzuki",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_suzuki.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_telsa": {
+      "id": "marcas_vehiculos/logo_vehiculo_telsa",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_telsa.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_toyota": {
+      "id": "marcas_vehiculos/logo_vehiculo_toyota",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_toyota.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_volkswagen": {
+      "id": "marcas_vehiculos/logo_vehiculo_volkswagen",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_volkswagen.png"
+    },
+    "marcas_vehiculos/logo_vehiculo_volvo": {
+      "id": "marcas_vehiculos/logo_vehiculo_volvo",
+      "group": "marcas_vehiculos",
+      "file": "assets/Marcas/Vehiculos/Solo logos/logo_vehiculo_volvo.png"
+    }
+  },
+  "music": {
+    "generator": "assets/music/lambda_adaptive_music_test/music_generator.py",
+    "default_config": "assets/music/lambda_adaptive_music_test/music_config.json",
+    "sample_output": "assets/music/lambda_adaptive_music_test/lambda_music.wav",
+    "defaults": {
+      "mood": "misterio creciente",
+      "music_style": "dark cinematic electronic",
+      "bpm": 108,
+      "duration": 40,
+      "variation_seed": 7,
+      "bass": 0.85,
+      "drums": 0.55,
+      "melody": 0.3,
+      "ambient": 0.75,
+      "tension": 0.9,
+      "energy": 0.65,
+      "brightness": 0.25,
+      "sfx_intensity": 0.7,
+      "timeline": [
+        {
+          "start": 0,
+          "end": 8,
+          "intensity": 0.35
+        },
+        {
+          "start": 8,
+          "end": 25,
+          "intensity": 0.6
+        },
+        {
+          "start": 25,
+          "end": 35,
+          "intensity": 0.9
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "intensity": 0.45
+        }
+      ]
+    }
+  }
+}

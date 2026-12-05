@@ -1,0 +1,21 @@
+{
+  "name": "lambda-short-composer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Composición de Shorts con Remotion para lambda_automatizacion_yt",
+  "scripts": {
+    "render": "remotion render",
+    "studio": "remotion studio",
+    "browser": "remotion browser ensure"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "5.9.3"
+  }
+}

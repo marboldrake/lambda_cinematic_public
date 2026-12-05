@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "created_at": "2026-12-05T11:32:05+00:00",
+  "payload": {
+    "title": "¿Y si la velocidad de la luz fuera de 100 km/h?",
+    "description": "¿Qué pasaría si la física cambiara y la velocidad de la luz fuera súper lenta? La relatividad deformaría la realidad diaria. ¡Descúbrelo! #ciencia #whatif #fisica #curiosidades #universo #relatividad",
+    "hook": "¡La luz viaja a solo cien kilómetros por hora!",
+    "character": "ingeniero",
+    "scenes": [
+      {
+        "id": 1,
+        "template": "hook",
+        "duration_sec": 4.0,
+        "narration": "¡La luz viaja a solo cien kilómetros por hora!",
+        "character_emotion": "surprised",
+        "character_pose": "sorprendido",
+        "camera_move": "dolly_in",
+        "background_variant": "cityscape",
+        "background_asset": "city/city_1",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+            "at_sec": 0.1,
+            "duration_sec": 0.8,
+            "gain": 0.6
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "template": "context",
+        "duration_sec": 6.0,
+        "narration": "Si la velocidad física de la luz cayera tanto, las leyes del universo cambiarían nuestras ciudades para siempre.",
+        "character_emotion": "thinking",
+        "character_pose": "pensativo",
+        "camera_move": "pan_right",
+        "background_variant": "cityscape",
+        "background_asset": "city/city_3",
+        "overlays": [],
+        "sfx_cues": []
+      },
+      {
+        "id": 3,
+        "template": "development",
+        "duration_sec": 7.0,
+        "narration": "Al caminar rápido por la calle, verías el efecto Doppler en vivo: los colores frente a ti cambiarían a azul radiante.",
+        "character_emotion": "neutral",
+        "character_pose": "caminando",
+        "camera_move": "pan_left",
+        "background_variant": "cityscape",
+        "background_asset": "city/city_5",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "tecnology/mixkit_electric_buzz_glitch_2594",
+            "at_sec": 2.5,
+            "duration_sec": 1.0,
+            "gain": 0.5
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "template": "development",
+        "duration_sec": 7.0,
+        "narration": "Al conducir un coche a ochenta kilómetros por hora, el tiempo para ti se frenaría casi por completo.",
+        "character_emotion": "angry",
+        "character_pose": "indicando",
+        "camera_move": "zoom_out",
+        "background_variant": "cityscape",
+        "background_asset": "city/city_2",
+        "overlays": [],
+        "sfx_cues": []
+      },
+      {
+        "id": 5,
+        "template": "climax",
+        "duration_sec": 7.5,
+        "narration": "¡Pero al alcanzar los cien kilómetros por hora, todo a tu alrededor colapsaría en una sombra infinita e insuperable!",
+        "character_emotion": "surprised",
+        "character_pose": "cayendo",
+        "camera_move": "shake",
+        "background_variant": "cityscape",
+        "background_asset": "city/city_7",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+            "at_sec": 0.5,
+            "duration_sec": 1.5,
+            "gain": 0.7
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "template": "close",
+        "duration_sec": 5.5,
+        "narration": "¿Te gustaría experimentar la relatividad en la vida real? ¡Comenta tu teoría y suscríbete!",
+        "character_emotion": "happy",
+        "character_pose": "explicativo",
+        "camera_move": "static",
+        "background_variant": "cityscape",
+        "background_asset": "city/city_4",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "notfication/mixkit_positive_notification_951",
+            "at_sec": 0.2,
+            "duration_sec": 1.0,
+            "gain": 0.6
+          }
+        ]
+      }
+    ],
+    "music": {
+      "genre": "electronic",
+      "emotion": "curiosidad electrizante",
+      "atmosphere": "misteriosa y dinámica",
+      "bpm": 124,
+      "key_root": "F#",
+      "scale": "minor",
+      "progression": [
+        0,
+        3,
+        5,
+        4
+      ],
+      "chords": "triads",
+      "percussion": "electronic",
+      "bass_style": "saw",
+      "lead": "synth",
+      "pad": "dark",
+      "melody_density": 0.6,
+      "harmonic_rhythm_bars": 2,
+      "energy": 0.8,
+      "tension": 0.85,
+      "brightness": 0.5,
+      "impact_positions": [
+        0.1,
+        0.8
+      ],
+      "phase_energy": {
+        "hook": 0.6,
+        "context": 0.5,
+        "development": 0.7,
+        "climax": 0.95,
+        "close": 0.4
+      },
+      "ending": "cut",
+      "variation_seed": 8472
+    },
+    "publish_at_utc": "2026-12-07T18:00:00Z",
+    "ideal_publish_time_utc": "18:00 UTC",
+    "ideal_publish_time_canarias": "18:00 (Canarias, UTC+0)"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "astronauta",
+  "name": "El Astronauta",
+  "description": "Canal de espacio: curiosidades, funcionamiento de misiones y tecnología espacial. El personaje es siempre el astronauta.",
+  "locked_character": "astonauta",
+  "background_families": ["apocaliptic", "nature"],
+  "sfx_groups": ["tecnology", "transport", "extras", "notfication", "nature"],
+  "overlay_groups": ["ia", "marcas_tecnologicas"],
+  "topic_domain": "el espacio, las misiones espaciales y la tecnología aeroespacial",
+  "tts_voice": "es-ES-AlvaroNeural",
+  "target_sec": 40
+}

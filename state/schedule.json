@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "video": "output\\video_01\\short.mp4",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_01/short.mp4",
+      "title": "¿Qué pasaría si la Tierra se frena 5 segundos?",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_02/short.mp4",
+      "title": "¿Qué pasaría si la Tierra PERDIERA la gravedad 5 segundos?",
+      "publish_at_utc": "2026-12-06T19:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_01/short.mp4",
+      "title": "¿Qué pasaría si la Luna desapareciera HOY?",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_02/short.mp4",
+      "title": "¿Qué pasaría si la Tierra se queda 5 segundos SIN OXÍGENO?",
+      "publish_at_utc": "2026-12-06T17:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output\\video_01\\short.mp4",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_01/short.mp4",
+      "title": "¿Qué pasaría si un asteroide de ORO cayera en la Tierra? 😱",
+      "publish_at_utc": "2026-12-07T19:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_02/short.mp4",
+      "title": "¿Y si un AGUJERO NEGRO diminuto atravesara la Tierra? 💥",
+      "publish_at_utc": "2026-12-06T19:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_01/short.mp4",
+      "title": "¿Y si los OCÉANOS Desaparecieran HOY? 😱",
+      "publish_at_utc": "2026-12-07T19:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_02/short.mp4",
+      "title": "¿Y si un RAYO GAMMA golpeara la Tierra? 💥",
+      "publish_at_utc": "2026-12-06T19:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output\\video_01\\short.mp4",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_01/short.mp4",
+      "title": "¿Y si la Tierra tuviera el tamaño de Júpiter? 😱",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_01/short.mp4",
+      "title": "¿Y si el NÚCLEO de la Tierra se CONGELARA por completo? 😱",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_02/short.mp4",
+      "title": "¿Y si TODOS los volcanes del planeta erupcionaran a la vez? 🌋",
+      "publish_at_utc": "2026-12-06T18:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output\\video_01\\short.mp4",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_01/short.mp4",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    },
+    {
+      "video": "output/video_01/short.mp4",
+      "title": "¿Y si la velocidad de la luz fuera de 100 km/h?",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+# Producción de Shorts con motor cinematográfico (Lambda Cinematic).
+#
+# Solo ejecución manual: no hay cron y la publicación en YouTube está apagada.
+# El perfil visual se elige al lanzar el workflow (low / medium / high).
+name: Lambda Cinematic
+
+on:
+  workflow_dispatch:
+    inputs:
+      videos:
+        description: "Número de vídeos a generar (1-2)."
+        required: false
+        type: string
+        default: "2"
+      topic:
+        description: "Tema fijo (vacío = lo elige Gemini)."
+        required: false
+        type: string
+        default: ""
+      offline:
+        description: "true = producir con tests/fixtures y sin Gemini (smoke test)."
+        required: false
+        type: string
+        default: "false"
+      profile:
+        description: "Perfil visual: low, medium o high."
+        required: false
+        type: string
+        default: "medium"
+      channel:
+        description: "Perfil de canal (what_if, astronauta...)."
+        required: false
+        type: string
+        default: "what_if"
+
+permissions:
+  contents: write
+
+env:
+  FPS: "24"
+  TARGET_DURATION_SEC: "40"
+  UPLOAD_TO_YOUTUBE: "false"
+  COMPOSITOR: "remotion"
+  VISUAL_PROFILE: ${{ inputs.profile || 'medium' }}
+  CHANNEL: ${{ inputs.channel || 'what_if' }}
+
+jobs:
+  produce:
+    name: Producir vídeos cinematográficos
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Configurar Node 22 (Remotion)
+        uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+
+      - name: Cachear pip
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+          restore-keys: |
+            ${{ runner.os }}-pip-
+
+      - name: Cachear dependencias de Remotion
+        uses: actions/cache@v6
+        with:
+          path: remotion/node_modules
+          key: ${{ runner.os }}-remotion-${{ hashFiles('remotion/package-lock.json', 'remotion/package.json') }}
+          restore-keys: |
+            ${{ runner.os }}-remotion-
+
+      - name: Instalar dependencias de Python
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Instalar Chromium para Playwright
+        run: python -m playwright install chromium --with-deps
+
+      - name: Instalar FFmpeg
+        run: |
+          set -euo pipefail
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffmpeg -version | head -n 1
+          ffprobe -version | head -n 1
+
+      - name: Instalar tipografías del proyecto
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.local/share/fonts"
+          cp assets/fonts/*.ttf "$HOME/.local/share/fonts/"
+          fc-cache -f "$HOME/.local/share/fonts" >/dev/null
+          fc-list | grep -i montserrat | head -n 3 || true
+
+      - name: Instalar dependencias de Remotion
+        working-directory: remotion
+        run: |
+          set -euo pipefail
+          npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+          npx remotion browser ensure
+
+      - name: Montar biblioteca privada de assets
+        if: always()
+        env:
+          ASSETS_REPO_TOKEN: ${{ secrets.ASSETS_REPO_TOKEN }}
+        run: |
+          set -euo pipefail
+          # La biblioteca pasa a ser la fuente de assets del runner.
+          if [ -z "${ASSETS_REPO_TOKEN:-}" ]; then
+            echo "::error::Falta el secret ASSETS_REPO_TOKEN; sin la biblioteca no hay assets."
+            exit 1
+          fi
+          rm -rf assets
+          python scripts/sync_asset_library.py pull --root . --mount assets
+          python scripts/sync_asset_library.py status --root . --mount assets
+          python scripts/build_asset_catalog.py
+          python scripts/build_asset_catalog.py --check
+
+      - name: Producir vídeos
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VIDEOS: ${{ inputs.videos || '2' }}
+          TOPIC: ${{ inputs.topic }}
+          SCRIPT_JSON_DIR: ${{ inputs.offline == 'true' && 'tests/fixtures' || '' }}
+        run: python src/main.py
+
+      - name: Resumen de producción
+        if: always()
+        run: |
+          if [ -f output/run_summary.json ]; then
+            echo "## Resumen de la tanda" >> "$GITHUB_STEP_SUMMARY"
+            echo '```json' >> "$GITHUB_STEP_SUMMARY"
+            cat output/run_summary.json >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Sin resumen: la producción no llegó a ejecutarse" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Subir artefactos
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: cinematic-${{ github.run_id }}-${{ inputs.profile || 'medium' }}
+          path: |
+            output/**/short.mp4
+            output/**/metadata.txt
+            output/**/quality_report.json
+            output/**/asset_plan.json
+            output/**/frames/render_diag.json
+            output/**/work/compose_diag.json
+            output/**/work/music_config.json
+            output/**/work/subtitles.ass
+            output/run_summary.json
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: Guardar nuevos assets en la biblioteca privada
+        if: always()
+        env:
+          ASSETS_REPO_TOKEN: ${{ secrets.ASSETS_REPO_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${ASSETS_REPO_TOKEN:-}" ]; then
+            echo "::notice::Sin ASSETS_REPO_TOKEN no hay biblioteca que sincronizar."
+            exit 0
+          fi
+          if [ -d assets/.git ]; then
+            python scripts/sync_asset_library.py push --root . --mount assets \
+              --message "assets: recursos de la tanda ${{ github.run_id }}"
+          else
+            echo "::notice::La biblioteca no está montada; no hay nada que sincronizar."
+          fi
+
+      - name: Commit del historial y del calendario
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          changed=0
+          for file in state/history.json state/schedule.json state/ai_cache; do
+            if [ -e "$file" ]; then
+              git add -- "$file"
+              changed=1
+            fi
+          done
+          if [ "$changed" -eq 0 ]; then
+            echo "::notice::No hay estado que registrar todavía."
+            exit 0
+          fi
+          if git diff --cached --quiet; then
+            echo "::notice::Sin cambios de estado; se omite el commit."
+            exit 0
+          fi
+          git commit -m "chore(state): actualizar historial de produccion [skip ci]"
+          git push

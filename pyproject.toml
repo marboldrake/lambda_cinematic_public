@@ -1,0 +1,18 @@
+# Configuración de herramientas. Las dependencias viven en requirements*.txt.
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = ["graphify-out", "output", "frames", ".venv", "venv", "assets", "remotion"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B011"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

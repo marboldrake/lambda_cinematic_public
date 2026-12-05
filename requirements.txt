@@ -1,0 +1,41 @@
+# Dependencias del pipeline, con versiones exactas.
+# Regenerar tras cualquier cambio: pip install -r requirements.txt
+# Verificado contra PyPI el 2026-12-02.
+
+# Navegador headless que renderiza la escena Three.js y captura los frames.
+playwright==1.65.3
+
+# Texto a voz usando el servicio en linea de Microsoft Edge (sin API key).
+edge-tts==7.4.2
+
+# SDK oficial de Gemini (Google GenAI SDK).
+# google-generativeai es el SDK legado y esta sin mantenimiento activo
+# (https://ai.google.dev/gemini-api/docs/libraries); se usa google-genai.
+# Fijado en la serie 2.x: la 3.x cambia el endpoint por defecto a v1 y el
+# transporte HTTP a httpx2. Ver "Notas de version" en el README antes de subir.
+google-genai==2.34.0
+
+# Modelos y validacion de los JSON que devuelve el LLM.
+pydantic==2.14.4
+
+# Reintentos con backoff exponencial para llamadas a APIs externas.
+# 9.1.4 y NO 9.2.x: google-genai 2.34.0 exige tenacity<9.2.0; con 9.2.1 pip
+# falla con ResolutionImpossible y no se instala nada.
+tenacity==9.1.4
+
+# Lectura de .env en local. En CI no se usa (los valores vienen de secrets).
+python-dotenv==1.2.4
+
+# Cliente HTTP para la API de datos de YouTube y descargas auxiliares.
+requests==2.34.2
+
+# Monitorizacion de memoria del navegador para reiniciar Chromium entre escenas.
+psutil==7.2.2
+
+# Subida a YouTube (Data API v3) con OAuth de usuario.
+google-api-python-client==2.202.0
+google-auth-oauthlib==1.5.0
+
+# Síntesis de la música de fondo con el generador local de assets/music.
+# Sin numpy el vídeo se produce igualmente, pero sin banda sonora.
+numpy>=2.1,<3.0

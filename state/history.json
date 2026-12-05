@@ -1,0 +1,2467 @@
+{
+  "version": 1,
+  "videos": [
+    {
+      "date": "2026-12-02T18:25:28+00:00",
+      "title": "Por qué el pulpo tiene tres corazones",
+      "topic": "automático",
+      "duration_sec": 38.46,
+      "scenes": 8,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true
+    },
+    {
+      "date": "2026-12-02T18:27:11+00:00",
+      "title": "El pueblo que se quedó sin internet",
+      "topic": "automático",
+      "duration_sec": 37.46,
+      "scenes": 8,
+      "video_id": null,
+      "file": "output/video_02/short.mp4",
+      "quality_passed": true
+    },
+    {
+      "date": "2026-12-02T18:53:55+00:00",
+      "title": "El hombre que sobrevivió al vacío del espacio",
+      "topic": "automático",
+      "duration_sec": 33.34,
+      "scenes": 7,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true
+    },
+    {
+      "date": "2026-12-02T18:58:07+00:00",
+      "title": "El lugar MÁS SILENCIOSO del mundo te volvería loco 🤫",
+      "topic": "automático",
+      "duration_sec": 44.9,
+      "scenes": 9,
+      "video_id": null,
+      "file": "output/video_02/short.mp4",
+      "quality_passed": true
+    },
+    {
+      "date": "2026-12-02T19:20:01+00:00",
+      "title": "El árbol MÁS PELIGROSO del mundo está enjaulado 😱",
+      "topic": "automático",
+      "duration_sec": 31.14,
+      "scenes": 7,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true
+    },
+    {
+      "date": "2026-12-02T19:25:12+00:00",
+      "title": "Las 7 personas que controlan el Internet mundial",
+      "topic": "automático",
+      "duration_sec": 40.62,
+      "scenes": 7,
+      "video_id": null,
+      "file": "output/video_02/short.mp4",
+      "quality_passed": true
+    },
+    {
+      "date": "2026-12-04T15:58:47+00:00",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "filosofo",
+      "duration_sec": 40.33,
+      "scenes": 7,
+      "video_id": null,
+      "file": "output\\video_01\\short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "music": "dark cinematic electronic",
+      "assets": {
+        "channel": "what_if",
+        "character": "filosofo",
+        "music": {
+          "mood": "misterio creciente",
+          "music_style": "dark cinematic electronic",
+          "bpm": 108,
+          "energy": 0.65,
+          "tension": 0.9,
+          "brightness": 0.25,
+          "bass": 0.85,
+          "drums": 0.55,
+          "melody": 0.3,
+          "ambient": 0.75,
+          "sfx_intensity": 0.7,
+          "variation_seed": 11,
+          "intensity_curve": [
+            {
+              "position": 0.0,
+              "intensity": 0.35
+            },
+            {
+              "position": 0.55,
+              "intensity": 0.8
+            },
+            {
+              "position": 1.0,
+              "intensity": 0.45
+            }
+          ]
+        },
+        "publish_at_utc": "2027-01-15T18:30:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_3",
+            "background_file": "assets/Backgrounds/nature/nature_3/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/filosofo/filosofo_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_air_woosh_1489",
+                "at_sec": 0.2,
+                "duration_sec": 1.2,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "city/city_2",
+            "background_file": "assets/Backgrounds/city/city 2/10.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "nature/nature_5",
+            "background_file": "assets/Backgrounds/nature/nature_5/origbig.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "city/city_5",
+            "background_file": "assets/Backgrounds/city/city 5/7.png",
+            "pose": "caminando",
+            "character_file": "assets/Personajes/filosofo/filosofo_caminando.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce2/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/filosofo/filosofo_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.4,
+                "duration_sec": 1.6,
+                "gain": 0.9
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "development",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "feliz",
+            "character_file": "assets/Personajes/filosofo/filosofo_feliz.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 7,
+            "template": "close",
+            "background": "nature/nature_7",
+            "background_file": "assets/Backgrounds/nature/nature_7/origbig.png",
+            "pose": "saludando",
+            "character_file": "assets/Personajes/filosofo/filosofo_saludando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 3.6,
+                "duration_sec": 0.8,
+                "gain": 0.6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T16:18:31+00:00",
+      "title": "¿Qué pasaría si la Tierra se frena 5 segundos?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "ingeniero",
+      "duration_sec": 29.63,
+      "scenes": 5,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "music": "cinematic dark synth drop",
+      "assets": {
+        "channel": "what_if",
+        "character": "ingeniero",
+        "music": {
+          "mood": "tensión apocalíptica",
+          "music_style": "cinematic dark synth drop",
+          "bpm": 120,
+          "energy": 0.8,
+          "tension": 0.95,
+          "brightness": 0.3,
+          "bass": 0.9,
+          "drums": 0.7,
+          "melody": 0.4,
+          "ambient": 0.6,
+          "sfx_intensity": 0.8,
+          "variation_seed": 42,
+          "intensity_curve": [
+            {
+              "position": 0.0,
+              "intensity": 0.4
+            },
+            {
+              "position": 0.4,
+              "intensity": 0.65
+            },
+            {
+              "position": 0.75,
+              "intensity": 0.98
+            },
+            {
+              "position": 1.0,
+              "intensity": 0.5
+            }
+          ]
+        },
+        "publish_at_utc": "2026-12-07T18:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "city/city_1",
+            "background_file": "assets/Backgrounds/city/city 1/10.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_air_woosh_1489",
+                "at_sec": 0.1,
+                "duration_sec": 0.8,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "city/city_3",
+            "background_file": "assets/Backgrounds/city/city 3/7.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_explicativo.png",
+            "overlays": [
+              "fianzas/fianza_edificios"
+            ],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce1/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_electric_buzz_glitch_2594",
+                "at_sec": 0.2,
+                "duration_sec": 1.0,
+                "gain": 0.5
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce2/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.3,
+                "duration_sec": 2.0,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "template": "close",
+            "background": "apocaliptic/postapocalypce3/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T16:27:36+00:00",
+      "title": "¿Qué pasaría si la Tierra PERDIERA la gravedad 5 segundos?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 39.3,
+      "scenes": 5,
+      "video_id": null,
+      "file": "output/video_02/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-06T19:00:00Z",
+      "music": "sci-fi orchestral tension",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "mood": "tension cosmica",
+          "music_style": "sci-fi orchestral tension",
+          "bpm": 120,
+          "energy": 0.8,
+          "tension": 0.95,
+          "brightness": 0.4,
+          "bass": 0.8,
+          "drums": 0.7,
+          "melody": 0.4,
+          "ambient": 0.6,
+          "sfx_intensity": 0.8,
+          "variation_seed": 105,
+          "intensity_curve": [
+            {
+              "position": 0.0,
+              "intensity": 0.4
+            },
+            {
+              "position": 0.3,
+              "intensity": 0.6
+            },
+            {
+              "position": 0.7,
+              "intensity": 0.95
+            },
+            {
+              "position": 1.0,
+              "intensity": 0.5
+            }
+          ]
+        },
+        "publish_at_utc": "2026-12-06T19:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+                "at_sec": 0.1,
+                "duration_sec": 1.0,
+                "gain": 0.5
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "city/city_2",
+            "background_file": "assets/Backgrounds/city/city 2/10.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "city/city_5",
+            "background_file": "assets/Backgrounds/city/city 5/7.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_epic_orchestra_transition_2290",
+                "at_sec": 0.5,
+                "duration_sec": 2.0,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce4/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+            "pose": "enfadado",
+            "character_file": "assets/Personajes/astonauta/astronautra_enfadado.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cool_impact_movie_trailer_2909",
+                "at_sec": 1.0,
+                "duration_sec": 1.5,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "template": "close",
+            "background": "apocaliptic/postapocalypce4/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Pale/postapocalypse4.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_sci_fi_confirmation_914",
+                "at_sec": 4.5,
+                "duration_sec": 1.0,
+                "gain": 0.4
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T16:44:19+00:00",
+      "title": "¿Qué pasaría si la Luna desapareciera HOY?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 42.05,
+      "scenes": 6,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "music": "dark cinematic electronic",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "mood": "tensión cósmica",
+          "music_style": "dark cinematic electronic",
+          "bpm": 120,
+          "energy": 0.8,
+          "tension": 0.95,
+          "brightness": 0.3,
+          "bass": 0.9,
+          "drums": 0.7,
+          "melody": 0.4,
+          "ambient": 0.8,
+          "sfx_intensity": 0.8,
+          "variation_seed": 402,
+          "intensity_curve": [
+            {
+              "position": 0.0,
+              "intensity": 0.4
+            },
+            {
+              "position": 0.3,
+              "intensity": 0.6
+            },
+            {
+              "position": 0.75,
+              "intensity": 0.95
+            },
+            {
+              "position": 1.0,
+              "intensity": 0.5
+            }
+          ]
+        },
+        "publish_at_utc": "2026-12-07T18:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_4",
+            "background_file": "assets/Backgrounds/nature/nature_4/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_electric_gamma_ray_whoosh_2614",
+                "at_sec": 0.2,
+                "duration_sec": 1.0,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "city/city_2",
+            "background_file": "assets/Backgrounds/city/city 2/10.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [
+              "ia/ia_brain"
+            ],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce1/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "nature/mixkit_thunder_strike_in_storm_2405",
+                "at_sec": 0.5,
+                "duration_sec": 1.5,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "fantasylands",
+            "background_file": "assets/Backgrounds/fantasylands/game_background_4.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce2/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.1,
+                "duration_sec": 1.5,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "close",
+            "background": "city/city_2",
+            "background_file": "assets/Backgrounds/city/city 2/10.png",
+            "pose": "saludando",
+            "character_file": "assets/Personajes/astonauta/astronautra_saludando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 0.2,
+                "duration_sec": 1.0,
+                "gain": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T16:53:57+00:00",
+      "title": "¿Qué pasaría si la Tierra se queda 5 segundos SIN OXÍGENO?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 42.94,
+      "scenes": 6,
+      "video_id": null,
+      "file": "output/video_02/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-06T17:00:00Z",
+      "music": "epic hybrid orchestral tension",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "mood": "apocalíptico y tenso",
+          "music_style": "epic hybrid orchestral tension",
+          "bpm": 120,
+          "energy": 0.75,
+          "tension": 0.95,
+          "brightness": 0.3,
+          "bass": 0.9,
+          "drums": 0.7,
+          "melody": 0.4,
+          "ambient": 0.6,
+          "sfx_intensity": 0.8,
+          "variation_seed": 815,
+          "intensity_curve": [
+            {
+              "position": 0.0,
+              "intensity": 0.4
+            },
+            {
+              "position": 0.4,
+              "intensity": 0.65
+            },
+            {
+              "position": 0.75,
+              "intensity": 0.95
+            },
+            {
+              "position": 1.0,
+              "intensity": 0.5
+            }
+          ]
+        },
+        "publish_at_utc": "2026-12-06T17:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "city/city_1",
+            "background_file": "assets/Backgrounds/city/city 1/10.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+                "at_sec": 0.1,
+                "duration_sec": 0.8,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "city/city_5",
+            "background_file": "assets/Backgrounds/city/city 5/7.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_pensativo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_electric_buzz_glitch_2594",
+                "at_sec": 0.5,
+                "duration_sec": 1.0,
+                "gain": 0.5
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce3/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [
+              "fianzas/fianza_edificios"
+            ],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cool_impact_movie_trailer_2909",
+                "at_sec": 1.0,
+                "duration_sec": 1.2,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "city/city_7",
+            "background_file": "assets/Backgrounds/city/city 7/7.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce4/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.2,
+                "duration_sec": 1.5,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "close",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T17:54:15+00:00",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "filosofo",
+      "duration_sec": 42.37,
+      "scenes": 7,
+      "video_id": null,
+      "file": "output\\video_01\\short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "music": "dark cinematic electronic",
+      "assets": {
+        "channel": "what_if",
+        "character": "filosofo",
+        "music": {
+          "mood": "misterio creciente",
+          "music_style": "dark cinematic electronic",
+          "bpm": 108,
+          "energy": 0.65,
+          "tension": 0.9,
+          "brightness": 0.25,
+          "bass": 0.85,
+          "drums": 0.55,
+          "melody": 0.3,
+          "ambient": 0.75,
+          "sfx_intensity": 0.7,
+          "variation_seed": 11,
+          "intensity_curve": [
+            {
+              "position": 0.0,
+              "intensity": 0.35
+            },
+            {
+              "position": 0.55,
+              "intensity": 0.8
+            },
+            {
+              "position": 1.0,
+              "intensity": 0.45
+            }
+          ]
+        },
+        "publish_at_utc": "2027-01-15T18:30:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_3",
+            "background_file": "assets/Backgrounds/nature/nature_3/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/filosofo/filosofo_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_air_woosh_1489",
+                "at_sec": 0.2,
+                "duration_sec": 1.2,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "city/city_2",
+            "background_file": "assets/Backgrounds/city/city 2/10.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "nature/nature_5",
+            "background_file": "assets/Backgrounds/nature/nature_5/origbig.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "city/city_5",
+            "background_file": "assets/Backgrounds/city/city 5/7.png",
+            "pose": "caminando",
+            "character_file": "assets/Personajes/filosofo/filosofo_caminando.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce2/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/filosofo/filosofo_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.4,
+                "duration_sec": 1.6,
+                "gain": 0.9
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "development",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "feliz",
+            "character_file": "assets/Personajes/filosofo/filosofo_feliz.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 7,
+            "template": "close",
+            "background": "nature/nature_7",
+            "background_file": "assets/Backgrounds/nature/nature_7/origbig.png",
+            "pose": "saludando",
+            "character_file": "assets/Personajes/filosofo/filosofo_saludando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 3.6,
+                "duration_sec": 0.8,
+                "gain": 0.6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T18:03:57+00:00",
+      "title": "¿Qué pasaría si un asteroide de ORO cayera en la Tierra? 😱",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 39.7,
+      "scenes": 6,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-07T19:00:00Z",
+      "music": "dark epic synth cinematic",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "mood": "tensión épica y especulación",
+          "music_style": "dark epic synth cinematic",
+          "bpm": 115,
+          "energy": 0.75,
+          "tension": 0.85,
+          "brightness": 0.3,
+          "bass": 0.8,
+          "drums": 0.7,
+          "melody": 0.4,
+          "ambient": 0.6,
+          "sfx_intensity": 0.65,
+          "variation_seed": 4092,
+          "intensity_curve": [
+            {
+              "position": 0.0,
+              "intensity": 0.3
+            },
+            {
+              "position": 0.3,
+              "intensity": 0.5
+            },
+            {
+              "position": 0.75,
+              "intensity": 0.95
+            },
+            {
+              "position": 1.0,
+              "intensity": 0.4
+            }
+          ]
+        },
+        "publish_at_utc": "2026-12-07T19:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "apocaliptic/postapocalypce1/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_fast_whoosh_transition_1490",
+                "at_sec": 0.1,
+                "duration_sec": 0.8,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "apocaliptic/postapocalypce2/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_pensativo.png",
+            "overlays": [
+              "fianzas/fianza_lingoteoro"
+            ],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "city/city_1",
+            "background_file": "assets/Backgrounds/city/city 1/10.png",
+            "pose": "enfadado",
+            "character_file": "assets/Personajes/astonauta/astronautra_enfadado.png",
+            "overlays": [
+              "fianzas/fianza_graficadeperdida"
+            ],
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_electric_buzz_glitch_2594",
+                "at_sec": 1.2,
+                "duration_sec": 1.0,
+                "gain": 0.5
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "city/city_2",
+            "background_file": "assets/Backgrounds/city/city 2/10.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [
+              "fianzas/fianza_banco"
+            ],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce3/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.3,
+                "duration_sec": 2.5,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "close",
+            "background": "city/city_3",
+            "background_file": "assets/Backgrounds/city/city 3/7.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 4.0,
+                "duration_sec": 1.0,
+                "gain": 0.7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T18:10:04+00:00",
+      "title": "¿Y si un AGUJERO NEGRO diminuto atravesara la Tierra? 💥",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 37.02,
+      "scenes": 5,
+      "video_id": null,
+      "file": "output/video_02/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-06T19:00:00Z",
+      "music": "ambient scifi tension drone",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "mood": "misterio cósmico",
+          "music_style": "ambient scifi tension drone",
+          "bpm": 115,
+          "energy": 0.7,
+          "tension": 0.95,
+          "brightness": 0.2,
+          "bass": 0.9,
+          "drums": 0.6,
+          "melody": 0.3,
+          "ambient": 0.8,
+          "sfx_intensity": 0.75,
+          "variation_seed": 9812,
+          "intensity_curve": [
+            {
+              "position": 0.0,
+              "intensity": 0.4
+            },
+            {
+              "position": 0.5,
+              "intensity": 0.7
+            },
+            {
+              "position": 0.8,
+              "intensity": 1.0
+            },
+            {
+              "position": 1.0,
+              "intensity": 0.5
+            }
+          ]
+        },
+        "publish_at_utc": "2026-12-06T19:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "fantasylands",
+            "background_file": "assets/Backgrounds/fantasylands/game_background_4.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_futuristic_transition_sweep_2634",
+                "at_sec": 0.1,
+                "duration_sec": 1.0,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "city/city_5",
+            "background_file": "assets/Backgrounds/city/city 5/7.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_tunnel_reverb_woosh_1486",
+                "at_sec": 4.5,
+                "duration_sec": 1.5,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce4/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 1.0,
+                "duration_sec": 2.0,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "template": "close",
+            "background": "city/city_7",
+            "background_file": "assets/Backgrounds/city/city 7/7.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 3.5,
+                "duration_sec": null,
+                "gain": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T18:29:25+00:00",
+      "title": "¿Y si los OCÉANOS Desaparecieran HOY? 😱",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "yo",
+      "duration_sec": 36.5,
+      "scenes": 6,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-07T19:00:00Z",
+      "music": "dark orchestral synth synthwave tension",
+      "assets": {
+        "channel": "what_if",
+        "character": "yo",
+        "music": {
+          "mood": "misterio apocalíptico",
+          "music_style": "dark orchestral synth synthwave tension",
+          "bpm": 115,
+          "energy": 0.8,
+          "tension": 0.95,
+          "brightness": 0.3,
+          "bass": 0.9,
+          "drums": 0.7,
+          "melody": 0.4,
+          "ambient": 0.8,
+          "sfx_intensity": 0.75,
+          "variation_seed": 4291,
+          "intensity_curve": [
+            {
+              "position": 0.0,
+              "intensity": 0.3
+            },
+            {
+              "position": 0.35,
+              "intensity": 0.55
+            },
+            {
+              "position": 0.8,
+              "intensity": 0.95
+            },
+            {
+              "position": 1.0,
+              "intensity": 0.4
+            }
+          ]
+        },
+        "publish_at_utc": "2026-12-07T19:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_5",
+            "background_file": "assets/Backgrounds/nature/nature_5/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/Yo/yo_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_tunnel_reverb_woosh_1486",
+                "at_sec": 0.1,
+                "duration_sec": 1.0,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "city/city_1",
+            "background_file": "assets/Backgrounds/city/city 1/10.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/Yo/yo_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce1/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/Yo/yo_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_mystwrious_bass_pulse_2298",
+                "at_sec": 0.5,
+                "duration_sec": 2.0,
+                "gain": 0.5
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce2/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/postapocalypse2.png",
+            "pose": "enfadado",
+            "character_file": "assets/Personajes/Yo/yo_enfadado.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce3/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/Yo/yo_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_epic_orchestra_transition_2290",
+                "at_sec": 0.2,
+                "duration_sec": 1.5,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "close",
+            "background": "city/city_3",
+            "background_file": "assets/Backgrounds/city/city 3/7.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/Yo/yo_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T18:38:26+00:00",
+      "title": "¿Y si un RAYO GAMMA golpeara la Tierra? 💥",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 40.3,
+      "scenes": 6,
+      "video_id": null,
+      "file": "output/video_02/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-06T19:00:00Z",
+      "music": "ambient sci-fi cosmic horror synth",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "mood": "apocalíptico espacial",
+          "music_style": "ambient sci-fi cosmic horror synth",
+          "bpm": 115,
+          "energy": 0.7,
+          "tension": 0.95,
+          "brightness": 0.2,
+          "bass": 0.9,
+          "drums": 0.6,
+          "melody": 0.25,
+          "ambient": 0.8,
+          "sfx_intensity": 0.75,
+          "variation_seed": 9812,
+          "intensity_curve": [
+            {
+              "position": 0.0,
+              "intensity": 0.3
+            },
+            {
+              "position": 0.4,
+              "intensity": 0.6
+            },
+            {
+              "position": 0.75,
+              "intensity": 0.95
+            },
+            {
+              "position": 1.0,
+              "intensity": 0.4
+            }
+          ]
+        },
+        "publish_at_utc": "2026-12-06T19:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_electric_gamma_ray_whoosh_2614",
+                "at_sec": 0.1,
+                "duration_sec": 1.5,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "nature/nature_2",
+            "background_file": "assets/Backgrounds/nature/nature_2/origbig.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "city/city_2",
+            "background_file": "assets/Backgrounds/city/city 2/10.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.2,
+                "duration_sec": 1.5,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce4/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+            "pose": "agachado",
+            "character_file": "assets/Personajes/astonauta/astronauta_agachado.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce4/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Pale/postapocalypse4.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "nature/mixkit_storm_vortex_2410",
+                "at_sec": 0.1,
+                "duration_sec": 2.0,
+                "gain": 0.5
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "close",
+            "background": "nature/nature_3",
+            "background_file": "assets/Backgrounds/nature/nature_3/origbig.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 0.5,
+                "duration_sec": null,
+                "gain": 0.6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T19:45:11+00:00",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "filosofo",
+      "duration_sec": 42.37,
+      "scenes": 7,
+      "video_id": null,
+      "file": "output\\video_01\\short.mp4",
+      "quality_passed": true,
+      "compositor": "ffmpeg",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "music": "cinematic / tensión creciente",
+      "assets": {
+        "channel": "what_if",
+        "character": "filosofo",
+        "music": {
+          "genre": "cinematic",
+          "emotion": "tensión creciente",
+          "atmosphere": "oscura y épica",
+          "bpm": 92,
+          "key_root": "D",
+          "scale": "minor",
+          "progression": [
+            0,
+            5,
+            3,
+            4
+          ],
+          "chords": "triads",
+          "percussion": "cinematic",
+          "bass_style": "sub",
+          "lead": "bell",
+          "pad": "dark",
+          "melody_density": 0.3,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.7,
+          "tension": 0.9,
+          "brightness": 0.25,
+          "impact_positions": [
+            0.15,
+            0.68
+          ],
+          "phase_energy": {
+            "hook": 0.55,
+            "context": 0.4,
+            "development": 0.6,
+            "climax": 0.95,
+            "close": 0.3
+          },
+          "ending": "resolve",
+          "variation_seed": 11
+        },
+        "publish_at_utc": "2027-01-15T18:30:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_3",
+            "background_file": "assets/Backgrounds/nature/nature_3/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/filosofo/filosofo_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_air_woosh_1489",
+                "at_sec": 0.2,
+                "duration_sec": 1.2,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "nature/nature_5",
+            "background_file": "assets/Backgrounds/nature/nature_5/origbig.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "nature/nature_2",
+            "background_file": "assets/Backgrounds/nature/nature_2/origbig.png",
+            "pose": "caminando",
+            "character_file": "assets/Personajes/filosofo/filosofo_caminando.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "nature/nature_4",
+            "background_file": "assets/Backgrounds/nature/nature_4/origbig.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/filosofo/filosofo_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.4,
+                "duration_sec": 1.6,
+                "gain": 0.9
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "development",
+            "background": "nature/nature_6",
+            "background_file": "assets/Backgrounds/nature/nature_6/origbig.png",
+            "pose": "feliz",
+            "character_file": "assets/Personajes/filosofo/filosofo_feliz.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 7,
+            "template": "close",
+            "background": "nature/nature_7",
+            "background_file": "assets/Backgrounds/nature/nature_7/origbig.png",
+            "pose": "saludando",
+            "character_file": "assets/Personajes/filosofo/filosofo_saludando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 3.6,
+                "duration_sec": 0.8,
+                "gain": 0.6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T20:14:01+00:00",
+      "title": "¿Y si la Tierra tuviera el tamaño de Júpiter? 😱",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 42.02,
+      "scenes": 5,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "music": "cinematic / tensión aplastante",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "genre": "cinematic",
+          "emotion": "tensión aplastante",
+          "atmosphere": "cataclísmica y pesada",
+          "bpm": 85,
+          "key_root": "F",
+          "scale": "phrygian",
+          "progression": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "chords": "power",
+          "percussion": "cinematic",
+          "bass_style": "sub",
+          "lead": "none",
+          "pad": "dark",
+          "melody_density": 0.2,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.8,
+          "tension": 0.95,
+          "brightness": 0.2,
+          "impact_positions": [
+            0.12,
+            0.72
+          ],
+          "phase_energy": {
+            "hook": 0.6,
+            "context": 0.45,
+            "development": 0.7,
+            "climax": 0.98,
+            "close": 0.35
+          },
+          "ending": "cut",
+          "variation_seed": 40291
+        },
+        "publish_at_utc": "2026-12-07T18:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "apocaliptic/postapocalypce1/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+                "at_sec": 0.2,
+                "duration_sec": 1.0,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "apocaliptic/postapocalypce2/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_pensativo.png",
+            "overlays": [
+              "fianzas/fianza_edificios"
+            ],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce3/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+            "pose": "agachado",
+            "character_file": "assets/Personajes/astonauta/astronauta_agachado.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_bass_double_swell_2666",
+                "at_sec": 0.5,
+                "duration_sec": 1.5,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce4/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.1,
+                "duration_sec": 2.0,
+                "gain": 0.9
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "template": "close",
+            "background": "apocaliptic/postapocalypce1/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/postapocalypse1.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 1.0,
+                "duration_sec": 1.0,
+                "gain": 0.5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T20:26:35+00:00",
+      "title": "¿Y si el NÚCLEO de la Tierra se CONGELARA por completo? 😱",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "ingeniero",
+      "duration_sec": 41.23,
+      "scenes": 6,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "music": "cinematic / tensión creciente",
+      "assets": {
+        "channel": "what_if",
+        "character": "ingeniero",
+        "music": {
+          "genre": "cinematic",
+          "emotion": "tensión creciente",
+          "atmosphere": "apocalíptica y helada",
+          "bpm": 115,
+          "key_root": "D",
+          "scale": "minor",
+          "progression": [
+            0,
+            5,
+            3,
+            4
+          ],
+          "chords": "triads",
+          "percussion": "cinematic",
+          "bass_style": "sub",
+          "lead": "synth",
+          "pad": "dark",
+          "melody_density": 0.4,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.8,
+          "tension": 0.9,
+          "brightness": 0.2,
+          "impact_positions": [
+            0.1,
+            0.75
+          ],
+          "phase_energy": {
+            "hook": 0.6,
+            "context": 0.45,
+            "development": 0.7,
+            "climax": 0.95,
+            "close": 0.35
+          },
+          "ending": "riser",
+          "variation_seed": 482
+        },
+        "publish_at_utc": "2026-12-07T18:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "apocaliptic/postapocalypce1/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+                "at_sec": 0.2,
+                "duration_sec": 1.0,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "apocaliptic/postapocalypce1/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/postapocalypse1.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce2/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_pensativo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_electric_buzz_glitch_2594",
+                "at_sec": 3.0,
+                "duration_sec": 1.5,
+                "gain": 0.5
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce2/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/postapocalypse2.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_indicando.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce3/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.5,
+                "duration_sec": 2.0,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "close",
+            "background": "apocaliptic/postapocalypce4/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+            "pose": "agachado",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_agachado.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_sci_fi_confirmation_914",
+                "at_sec": 4.5,
+                "duration_sec": 1.0,
+                "gain": 0.6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04T20:33:56+00:00",
+      "title": "¿Y si TODOS los volcanes del planeta erupcionaran a la vez? 🌋",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "ingeniero",
+      "duration_sec": 41.99,
+      "scenes": 5,
+      "video_id": null,
+      "file": "output/video_02/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-06T18:00:00Z",
+      "music": "mystery / tensión apocalíptica",
+      "assets": {
+        "channel": "what_if",
+        "character": "ingeniero",
+        "music": {
+          "genre": "mystery",
+          "emotion": "tensión apocalíptica",
+          "atmosphere": "asfixiante y oscura",
+          "bpm": 115,
+          "key_root": "F#",
+          "scale": "phrygian",
+          "progression": [
+            0,
+            1,
+            3,
+            1
+          ],
+          "chords": "power",
+          "percussion": "cinematic",
+          "bass_style": "sub",
+          "lead": "synth",
+          "pad": "dark",
+          "melody_density": 0.2,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.8,
+          "tension": 0.95,
+          "brightness": 0.15,
+          "impact_positions": [
+            0.1,
+            0.72
+          ],
+          "phase_energy": {
+            "hook": 0.6,
+            "context": 0.45,
+            "development": 0.7,
+            "climax": 0.98,
+            "close": 0.35
+          },
+          "ending": "riser",
+          "variation_seed": 934
+        },
+        "publish_at_utc": "2026-12-06T18:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+                "at_sec": 0.1,
+                "duration_sec": 1.0,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "nature/nature_2",
+            "background_file": "assets/Backgrounds/nature/nature_2/origbig.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "nature/nature_5",
+            "background_file": "assets/Backgrounds/nature/nature_5/origbig.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "nature/mixkit_thunder_strike_in_storm_2405",
+                "at_sec": 0.8,
+                "duration_sec": 2.0,
+                "gain": 0.5
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "climax",
+            "background": "nature/nature_8",
+            "background_file": "assets/Backgrounds/nature/nature_8/origbig.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.2,
+                "duration_sec": 1.5,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "template": "close",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-05T10:15:24+00:00",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "filosofo",
+      "duration_sec": 42.37,
+      "scenes": 7,
+      "video_id": null,
+      "file": "output\\video_01\\short.mp4",
+      "quality_passed": true,
+      "compositor": "ffmpeg",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "music": "cinematic / tensión creciente",
+      "assets": {
+        "channel": "what_if",
+        "character": "filosofo",
+        "music": {
+          "genre": "cinematic",
+          "emotion": "tensión creciente",
+          "atmosphere": "oscura y épica",
+          "bpm": 92,
+          "key_root": "D",
+          "scale": "minor",
+          "progression": [
+            0,
+            5,
+            3,
+            4
+          ],
+          "chords": "triads",
+          "percussion": "cinematic",
+          "bass_style": "sub",
+          "lead": "bell",
+          "pad": "dark",
+          "melody_density": 0.3,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.7,
+          "tension": 0.9,
+          "brightness": 0.25,
+          "impact_positions": [
+            0.15,
+            0.68
+          ],
+          "phase_energy": {
+            "hook": 0.55,
+            "context": 0.4,
+            "development": 0.6,
+            "climax": 0.95,
+            "close": 0.3
+          },
+          "ending": "resolve",
+          "variation_seed": 11
+        },
+        "publish_at_utc": "2027-01-15T18:30:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_3",
+            "background_file": "assets/Backgrounds/nature/nature_3/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/filosofo/filosofo_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_air_woosh_1489",
+                "at_sec": 0.2,
+                "duration_sec": 1.2,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "nature/nature_5",
+            "background_file": "assets/Backgrounds/nature/nature_5/origbig.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "nature/nature_2",
+            "background_file": "assets/Backgrounds/nature/nature_2/origbig.png",
+            "pose": "caminando",
+            "character_file": "assets/Personajes/filosofo/filosofo_caminando.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "nature/nature_4",
+            "background_file": "assets/Backgrounds/nature/nature_4/origbig.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/filosofo/filosofo_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.4,
+                "duration_sec": 1.6,
+                "gain": 0.9
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "development",
+            "background": "nature/nature_6",
+            "background_file": "assets/Backgrounds/nature/nature_6/origbig.png",
+            "pose": "feliz",
+            "character_file": "assets/Personajes/filosofo/filosofo_feliz.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 7,
+            "template": "close",
+            "background": "nature/nature_7",
+            "background_file": "assets/Backgrounds/nature/nature_7/origbig.png",
+            "pose": "saludando",
+            "character_file": "assets/Personajes/filosofo/filosofo_saludando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 3.6,
+                "duration_sec": 0.8,
+                "gain": 0.6
+              }
+            ]
+          }
+        ],
+        "visual_profile": "medium"
+      }
+    },
+    {
+      "date": "2026-12-05T10:37:34+00:00",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "filosofo",
+      "duration_sec": 42.37,
+      "scenes": 7,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "music": "cinematic / tensión creciente",
+      "assets": {
+        "channel": "what_if",
+        "character": "filosofo",
+        "music": {
+          "genre": "cinematic",
+          "emotion": "tensión creciente",
+          "atmosphere": "oscura y épica",
+          "bpm": 92,
+          "key_root": "D",
+          "scale": "minor",
+          "progression": [
+            0,
+            5,
+            3,
+            4
+          ],
+          "chords": "triads",
+          "percussion": "cinematic",
+          "bass_style": "sub",
+          "lead": "bell",
+          "pad": "dark",
+          "melody_density": 0.3,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.7,
+          "tension": 0.9,
+          "brightness": 0.25,
+          "impact_positions": [
+            0.15,
+            0.68
+          ],
+          "phase_energy": {
+            "hook": 0.55,
+            "context": 0.4,
+            "development": 0.6,
+            "climax": 0.95,
+            "close": 0.3
+          },
+          "ending": "resolve",
+          "variation_seed": 11
+        },
+        "publish_at_utc": "2027-01-15T18:30:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_3",
+            "background_file": "assets/Backgrounds/nature/nature_3/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/filosofo/filosofo_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_air_woosh_1489",
+                "at_sec": 0.2,
+                "duration_sec": 1.2,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "nature/nature_5",
+            "background_file": "assets/Backgrounds/nature/nature_5/origbig.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "nature/nature_2",
+            "background_file": "assets/Backgrounds/nature/nature_2/origbig.png",
+            "pose": "caminando",
+            "character_file": "assets/Personajes/filosofo/filosofo_caminando.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "nature/nature_4",
+            "background_file": "assets/Backgrounds/nature/nature_4/origbig.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/filosofo/filosofo_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.4,
+                "duration_sec": 1.6,
+                "gain": 0.9
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "development",
+            "background": "nature/nature_6",
+            "background_file": "assets/Backgrounds/nature/nature_6/origbig.png",
+            "pose": "feliz",
+            "character_file": "assets/Personajes/filosofo/filosofo_feliz.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 7,
+            "template": "close",
+            "background": "nature/nature_7",
+            "background_file": "assets/Backgrounds/nature/nature_7/origbig.png",
+            "pose": "saludando",
+            "character_file": "assets/Personajes/filosofo/filosofo_saludando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 3.6,
+                "duration_sec": 0.8,
+                "gain": 0.6
+              }
+            ]
+          }
+        ],
+        "visual_profile": "medium"
+      }
+    },
+    {
+      "date": "2026-12-05T11:47:48+00:00",
+      "title": "¿Y si la velocidad de la luz fuera de 100 km/h?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "ingeniero",
+      "duration_sec": 40.49,
+      "scenes": 6,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "music": "electronic / curiosidad electrizante",
+      "assets": {
+        "channel": "what_if",
+        "character": "ingeniero",
+        "music": {
+          "genre": "electronic",
+          "emotion": "curiosidad electrizante",
+          "atmosphere": "misteriosa y dinámica",
+          "bpm": 124,
+          "key_root": "F#",
+          "scale": "minor",
+          "progression": [
+            0,
+            3,
+            5,
+            4
+          ],
+          "chords": "triads",
+          "percussion": "electronic",
+          "bass_style": "saw",
+          "lead": "synth",
+          "pad": "dark",
+          "melody_density": 0.6,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.8,
+          "tension": 0.85,
+          "brightness": 0.5,
+          "impact_positions": [
+            0.1,
+            0.8
+          ],
+          "phase_energy": {
+            "hook": 0.6,
+            "context": 0.5,
+            "development": 0.7,
+            "climax": 0.95,
+            "close": 0.4
+          },
+          "ending": "cut",
+          "variation_seed": 8472
+        },
+        "publish_at_utc": "2026-12-07T18:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "city/city_1",
+            "background_file": "assets/Backgrounds/city/city 1/10.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+                "at_sec": 0.1,
+                "duration_sec": 0.8,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "city/city_3",
+            "background_file": "assets/Backgrounds/city/city 3/7.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "city/city_5",
+            "background_file": "assets/Backgrounds/city/city 5/7.png",
+            "pose": "caminando",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_caminando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_electric_buzz_glitch_2594",
+                "at_sec": 2.5,
+                "duration_sec": 1.0,
+                "gain": 0.5
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "city/city_2",
+            "background_file": "assets/Backgrounds/city/city 2/10.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_indicando.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "city/city_7",
+            "background_file": "assets/Backgrounds/city/city 7/7.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.5,
+                "duration_sec": 1.5,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "close",
+            "background": "city/city_4",
+            "background_file": "assets/Backgrounds/city/city 4/9.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/ingeniero/ingeniero_explicativo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_positive_notification_951",
+                "at_sec": 0.2,
+                "duration_sec": 1.0,
+                "gain": 0.6
+              }
+            ]
+          }
+        ],
+        "visual_profile": "medium"
+      }
+    }
+  ]
+}
