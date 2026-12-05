@@ -147,6 +147,13 @@
       "publish_at_utc": "2026-12-08T18:00:00Z",
       "status": "pendiente",
       "uploaded": false
+    },
+    {
+      "video": "output/video_01/short.mp4",
+      "title": "¿Y si la Tierra fuera EXPULSADA del Sistema Solar? 🌌",
+      "publish_at_utc": "2026-12-08T18:00:00Z",
+      "status": "pendiente",
+      "uploaded": false
     }
   ]
 }

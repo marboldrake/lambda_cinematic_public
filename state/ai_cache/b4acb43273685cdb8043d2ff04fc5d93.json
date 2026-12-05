@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "created_at": "2026-12-05T15:46:32+00:00",
+  "payload": {
+    "title": "¿Y si la Tierra fuera EXPULSADA del Sistema Solar? 🌌",
+    "description": "¿Qué sucedería si nuestro planeta vagara por el espacio interestelar sin la luz del Sol? Descubre cómo afectaría a los océanos, la atmósfera y la supervivencia humana. #WhatIf #Ciencia #Espacio #Universo #Curiosidades",
+    "hook": "¿Qué pasaría si la Tierra fuera expulsada del Sistema Solar?",
+    "character": "astonauta",
+    "scenes": [
+      {
+        "id": 1,
+        "template": "hook",
+        "duration_sec": 3.5,
+        "narration": "¿Qué pasaría si la Tierra fuera expulsada del Sistema Solar?",
+        "character_emotion": "surprised",
+        "character_pose": "sorprendido",
+        "camera_move": "dolly_in",
+        "background_variant": "particles",
+        "background_asset": "apocaliptic/postapocalypce1/bright",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+            "at_sec": 0.1,
+            "duration_sec": 1.0,
+            "gain": 0.7
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "template": "context",
+        "duration_sec": 7.0,
+        "narration": "Si una estrella gigante pasara cerca, su gravedad rompería nuestra órbita, convirtiéndonos en un planeta vagabundo.",
+        "character_emotion": "thinking",
+        "character_pose": "explicativo",
+        "camera_move": "pan_left",
+        "background_variant": "grid",
+        "background_asset": "apocaliptic/postapocalypce2/bright",
+        "overlays": [],
+        "sfx_cues": []
+      },
+      {
+        "id": 3,
+        "template": "development",
+        "duration_sec": 7.5,
+        "narration": "En pocos meses, la temperatura caería a cien grados bajo cero. Los océanos se congelarían por completo en la superficie.",
+        "character_emotion": "neutral",
+        "character_pose": "pensativo",
+        "camera_move": "zoom_out",
+        "background_variant": "gradient",
+        "background_asset": "apocaliptic/postapocalypce3/bright",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "nature/mixkit_storm_rumble_starting_2409",
+            "at_sec": 0.2,
+            "duration_sec": 2.0,
+            "gain": 0.5
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "template": "development",
+        "duration_sec": 7.0,
+        "narration": "Toda la red eléctrica colapsaría y la atmósfera empezaría a congelarse, lloviendo aire líquido sobre las ciudades desiertas.",
+        "character_emotion": "angry",
+        "character_pose": "enfadado",
+        "camera_move": "shake",
+        "background_variant": "cityscape",
+        "background_asset": "apocaliptic/postapocalypce4/bright",
+        "overlays": [],
+        "sfx_cues": []
+      },
+      {
+        "id": 5,
+        "template": "climax",
+        "duration_sec": 8.5,
+        "narration": "¡Pero la vida no terminaría! La única supervivencia humana estaría bajo tierra, usando calor geotérmico para resistir millones de años en la oscuridad.",
+        "character_emotion": "surprised",
+        "character_pose": "indicando",
+        "camera_move": "dolly_in",
+        "background_variant": "particles",
+        "background_asset": "apocaliptic/postapocalypce1/pale",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+            "at_sec": 0.1,
+            "duration_sec": 1.5,
+            "gain": 0.8
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "template": "close",
+        "duration_sec": 6.0,
+        "narration": "¿Preferirías vivir en un búnker subterráneo o arriesgarte en la superficie congelada? Comenta tu respuesta.",
+        "character_emotion": "happy",
+        "character_pose": "saludando",
+        "camera_move": "static",
+        "background_variant": "gradient",
+        "background_asset": "apocaliptic/postapocalypce2/pale",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "notfication/mixkit_bell_notification_933",
+            "at_sec": 0.3,
+            "duration_sec": 1.0,
+            "gain": 0.6
+          }
+        ]
+      }
+    ],
+    "music": {
+      "genre": "cinematic",
+      "emotion": "tensión apocalíptica",
+      "atmosphere": "helada y sombría",
+      "bpm": 110,
+      "key_root": "D",
+      "scale": "minor",
+      "progression": [
+        0,
+        5,
+        3,
+        4
+      ],
+      "chords": "triads",
+      "percussion": "cinematic",
+      "bass_style": "sub",
+      "lead": "synth",
+      "pad": "dark",
+      "melody_density": 0.4,
+      "harmonic_rhythm_bars": 2,
+      "energy": 0.8,
+      "tension": 0.95,
+      "brightness": 0.2,
+      "impact_positions": [
+        0.08,
+        0.72
+      ],
+      "phase_energy": {
+        "hook": 0.6,
+        "context": 0.45,
+        "development": 0.65,
+        "climax": 0.95,
+        "close": 0.35
+      },
+      "ending": "riser",
+      "variation_seed": 8421
+    },
+    "publish_at_utc": "2026-12-08T18:00:00Z",
+    "ideal_publish_time_utc": "18:00 UTC",
+    "ideal_publish_time_canarias": "18:00 (Canarias, UTC+0)"
+  }
+}
