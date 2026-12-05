@@ -2702,6 +2702,484 @@
           ]
         }
       }
+    },
+    {
+      "date": "2026-12-05T13:40:59+00:00",
+      "title": "¿Qué pasaría si la GRAVEDAD se DUPLICARA hoy?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 39.21,
+      "scenes": 5,
+      "video_id": null,
+      "file": "output/video_01/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-08T17:00:00Z",
+      "music": "cinematic / tensión extrema",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "genre": "cinematic",
+          "emotion": "tensión extrema",
+          "atmosphere": "caótica y opresiva",
+          "bpm": 110,
+          "key_root": "C",
+          "scale": "minor",
+          "progression": [
+            0,
+            5,
+            3,
+            4
+          ],
+          "chords": "power",
+          "percussion": "cinematic",
+          "bass_style": "sub",
+          "lead": "synth",
+          "pad": "dark",
+          "melody_density": 0.2,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.8,
+          "tension": 0.95,
+          "brightness": 0.2,
+          "impact_positions": [
+            0.12,
+            0.72
+          ],
+          "phase_energy": {
+            "hook": 0.6,
+            "context": 0.5,
+            "development": 0.75,
+            "climax": 0.98,
+            "close": 0.4
+          },
+          "ending": "cut",
+          "variation_seed": 8421
+        },
+        "publish_at_utc": "2026-12-08T17:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "city/city_1",
+            "background_file": "assets/Backgrounds/city/city 1/10.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+                "at_sec": 0.2,
+                "duration_sec": 1.0,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "city/city_3",
+            "background_file": "assets/Backgrounds/city/city 3/7.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "city/city_5",
+            "background_file": "assets/Backgrounds/city/city 5/7.png",
+            "pose": "agachado",
+            "character_file": "assets/Personajes/astonauta/astronauta_agachado.png",
+            "overlays": [
+              "fianzas/fianza_edificios"
+            ],
+            "sfx": [
+              {
+                "asset": "tecnology/mixkit_bass_double_swell_2666",
+                "at_sec": 0.5,
+                "duration_sec": 1.5,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "climax",
+            "background": "city/city_7",
+            "background_file": "assets/Backgrounds/city/city 7/7.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cool_impact_movie_trailer_2909",
+                "at_sec": 0.1,
+                "duration_sec": 2.0,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "template": "close",
+            "background": "city/city_1",
+            "background_file": "assets/Backgrounds/city/city 1/10.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 0.3,
+                "duration_sec": 1.0,
+                "gain": 0.5
+              }
+            ]
+          }
+        ],
+        "visual_profile": "medium",
+        "discovery": {
+          "source": "heuristica",
+          "scenes": [
+            {
+              "scene_id": 1,
+              "concept": "¿Soportaría tu cuerpo el doble de tu propio peso?",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 2,
+              "concept": "Si la gravedad terrestre aumentara al doble en este instante, todo en el planeta",
+              "primitive": "fall",
+              "animation": {
+                "id": "cf87325b55",
+                "kind": "fall",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/fall_cf87325b55.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "falling_object",
+                "description": "Objeto que cae con estela y flecha de gravedad",
+                "tags": [
+                  "fall",
+                  "falling_object"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: gravedad"
+            },
+            {
+              "scene_id": 3,
+              "concept": "Los edificios y puentes colapsarían bajo su propia estructura. Tu corazón tendrí",
+              "primitive": "pulse",
+              "animation": {
+                "id": "9051bc55f1",
+                "kind": "pulse",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/pulse_9051bc55f1.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "inflate_object",
+                "description": "Objeto que se expande y contrae (respiración)",
+                "tags": [
+                  "pulse",
+                  "inflate_object"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: corazon"
+            },
+            {
+              "scene_id": 4,
+              "concept": "En cuestión de minutos, los aviones caerían del cielo y la atmósfera se comprimi",
+              "primitive": "fall",
+              "animation": {
+                "id": "cf87325b55",
+                "kind": "fall",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_01/animations/fall_cf87325b55.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "falling_object",
+                "description": "Objeto que cae con estela y flecha de gravedad",
+                "tags": [
+                  "fall",
+                  "falling_object"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: cae, caer"
+            },
+            {
+              "scene_id": 5,
+              "concept": "La vida humana se extinguiría en días. ¿Crees que lograrías sobrevivir las prime",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-05T13:52:56+00:00",
+      "title": "¿Y si la Tierra Dejara de Girar de Golpe? 😱",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "astonauta",
+      "duration_sec": 48.05,
+      "scenes": 6,
+      "video_id": null,
+      "file": "output/video_02/short.mp4",
+      "quality_passed": true,
+      "compositor": "remotion",
+      "publish_at_utc": "2026-12-07T18:00:00Z",
+      "music": "electronic / catástrofe inminente",
+      "assets": {
+        "channel": "what_if",
+        "character": "astonauta",
+        "music": {
+          "genre": "electronic",
+          "emotion": "catástrofe inminente",
+          "atmosphere": "tensa e industrial",
+          "bpm": 128,
+          "key_root": "F#",
+          "scale": "phrygian",
+          "progression": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "chords": "power",
+          "percussion": "electronic",
+          "bass_style": "saw",
+          "lead": "synth",
+          "pad": "dark",
+          "melody_density": 0.5,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.85,
+          "tension": 0.95,
+          "brightness": 0.4,
+          "impact_positions": [
+            0.1,
+            0.45,
+            0.8
+          ],
+          "phase_energy": {
+            "hook": 0.6,
+            "context": 0.45,
+            "development": 0.75,
+            "climax": 0.98,
+            "close": 0.4
+          },
+          "ending": "cut",
+          "variation_seed": 3912
+        },
+        "publish_at_utc": "2026-12-07T18:00:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "apocaliptic/postapocalypce1/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Bright/postapocalypse1.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/astonauta/astronautra_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+                "at_sec": 0.1,
+                "duration_sec": 1.0,
+                "gain": 0.7
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "apocaliptic/postapocalypce2/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Bright/postapocalypse2.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce3/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce3/Bright/postapocalypse3.png",
+            "pose": "cayendo",
+            "character_file": "assets/Personajes/astonauta/astronauta_cayendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_cool_impact_movie_trailer_2909",
+                "at_sec": 0.5,
+                "duration_sec": 1.5,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "apocaliptic/postapocalypce4/bright",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce4/Bright/postapocalypse4.png",
+            "pose": "corriendo",
+            "character_file": "assets/Personajes/astonauta/astronautra_corriendo.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "nature/mixkit_storm_vortex_2410",
+                "at_sec": 0.2,
+                "duration_sec": 2.0,
+                "gain": 0.6
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "apocaliptic/postapocalypce1/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce1/Pale/postapocalypse1.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/astonauta/astronautra_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.3,
+                "duration_sec": 1.5,
+                "gain": 0.9
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "close",
+            "background": "apocaliptic/postapocalypce2/pale",
+            "background_file": "assets/Backgrounds/apocaliptic/Postapocalypce2/Pale/postapocalypse2.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/astonauta/astronautra_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          }
+        ],
+        "visual_profile": "medium",
+        "discovery": {
+          "source": "heuristica",
+          "scenes": [
+            {
+              "scene_id": 1,
+              "concept": "¿Qué pasaría si la Tierra se detuviera de golpe?",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 2,
+              "concept": "En el ecuador, la Tierra gira a unos mil seiscientos kilómetros por hora. Si ese",
+              "primitive": null,
+              "animation": null,
+              "overlays": [],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 3,
+              "concept": "Todo lo que no estuviera pegado al suelo saldría volando hacia el este como un m",
+              "primitive": "reveal",
+              "animation": {
+                "id": "c2f8ef5990",
+                "kind": "reveal",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_02/animations/reveal_c2f8ef5990.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "diagram_reveal",
+                "description": "Diagrama de barras que se despliega",
+                "tags": [
+                  "reveal",
+                  "diagram_reveal"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: anos"
+            },
+            {
+              "scene_id": 4,
+              "concept": "Vientos supersónicos de más de mil quinientos kilómetros por hora arrasarían la ",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 5,
+              "concept": "Y por si fuera poco, los océanos migrarían hacia los polos, inundando Canadá y E",
+              "primitive": "reveal",
+              "animation": {
+                "id": "c2f8ef5990",
+                "kind": "reveal",
+                "sheet_path": "/home/runner/work/lambda_cinematic_public/lambda_cinematic_public/output/video_02/animations/reveal_c2f8ef5990.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "diagram_reveal",
+                "description": "Diagrama de barras que se despliega",
+                "tags": [
+                  "reveal",
+                  "diagram_reveal"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_sacodedinero",
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: anos"
+            },
+            {
+              "scene_id": 6,
+              "concept": "Un lado en día eterno y el otro congelado en noche continua. ¿En qué lado elegir",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            }
+          ]
+        }
+      }
     }
   ]
 }
