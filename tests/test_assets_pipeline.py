@@ -7,6 +7,8 @@ from pathlib import Path
 
 import pytest
 
+pytest.importorskip("PIL", reason="Pillow es necesario para generar assets 2.5D")
+
 from lib.asset_discovery import (
     ALLOWED_ANIMATIONS,
     detect_overlays,

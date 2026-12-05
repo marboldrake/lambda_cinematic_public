@@ -336,12 +336,18 @@ def produce_video(
         result.timings["script"] = round(time.monotonic() - started, 2)
 
         started = time.monotonic()
-        discovery = discover_assets(
-            script,
-            catalog,
-            directory / "animations",
-            cache_dir=PROJECT_ROOT / "state" / "discovery",
-        )
+        try:
+            discovery = discover_assets(
+                script,
+                catalog,
+                directory / "animations",
+                cache_dir=PROJECT_ROOT / "state" / "discovery",
+            )
+        except Exception as exc:  # noqa: BLE001 - sin assets 2.5D el vídeo sigue
+            LOGGER.warning("Descubrimiento de assets no disponible (%s); se sigue sin animaciones", exc)
+            from lib.asset_discovery import DiscoveryPlan  # noqa: PLC0415
+
+            discovery = DiscoveryPlan(scenes=[])
         result.assets["discovery"] = discovery.to_dict()
         animations_payload: dict[int, dict[str, object]] = {}
         animation_times: dict[int, float] = {}
