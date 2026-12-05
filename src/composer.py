@@ -396,6 +396,58 @@ def burn_subtitles(
     return output_path
 
 
+def plan_events(
+    script: VideoScript,
+    timeline: Timeline,
+    catalog: dict[str, object],
+    *,
+    animations: Mapping[int, float] | None = None,
+    overlays: Mapping[int, Sequence[str]] | None = None,
+) -> list[SfxEvent]:
+    """Convierte el plan del motor de SFX en eventos del compositor.
+
+    Args:
+        script: Guion del vídeo.
+        timeline: Línea temporal central.
+        catalog: Catálogo de assets.
+        animations: ``{scene_id: segundo}`` de las animaciones.
+        overlays: ``{scene_id: [ids]}`` de overlays.
+
+    Returns:
+        Eventos con ruta, instante y ganancia.
+    """
+    try:
+        from lib.sfx_engine import plan_sfx  # noqa: PLC0415
+    except ModuleNotFoundError:  # pragma: no cover - ruta directa
+        LOGGER.warning("Motor de SFX no disponible; se usan solo los cues del guion")
+        return collect_sfx_events(script, timeline, catalog=catalog)
+
+    items = plan_sfx(
+        script,
+        timeline,
+        catalog,
+        animations=dict(animations or {}) or None,
+        overlays=dict(overlays or {}) or None,
+    )
+    events: list[SfxEvent] = []
+    for item in items:
+        relative = sfx_file(catalog, item.asset)
+        if not relative:
+            LOGGER.warning("Efecto %r sin archivo en el catálogo; se omite", item.asset)
+            continue
+        events.append(
+            SfxEvent(
+                path=Path(relative),
+                start_sec=item.at_sec,
+                gain=item.gain,
+                duration_sec=item.duration_sec,
+            )
+        )
+    events.sort(key=lambda event: event.start_sec)
+    LOGGER.info("Efectos de sonido del motor: %d", len(events))
+    return events
+
+
 def collect_sfx_events(
     script: VideoScript, timeline: Timeline, *, catalog: dict[str, object] | None = None
 ) -> list[SfxEvent]:
@@ -519,6 +571,8 @@ def compose(
     fps: int = DEFAULT_FPS,
     music_path: Path | None = None,
     timeline: Timeline | None = None,
+    animations: Mapping[int, float] | None = None,
+    overlays: Mapping[int, Sequence[str]] | None = None,
 ) -> Path:
     """Ensambla el vídeo final con el compositor configurado.
 
@@ -531,6 +585,8 @@ def compose(
         fps: Frames por segundo.
         music_path: Música generada en local para este vídeo.
         timeline: Línea temporal central. Si falta, se reconstruye aquí.
+        animations: ``{scene.id: segundo_de_inicio}`` de las animaciones 2.5D.
+        overlays: ``{scene.id: [ids]}`` de overlays que aparecen.
 
     Returns:
         La ruta del vídeo final.
@@ -556,7 +612,13 @@ def compose(
     step_a = time.monotonic() - started
 
     catalog = load_catalog()
-    sfx_events = collect_sfx_events(script, line, catalog=catalog)
+    sfx_events = plan_events(
+        script,
+        line,
+        catalog,
+        animations=animations,
+        overlays=overlays,
+    )
     words = _words_by_scene(script, audio_by_scene)
     title = closing_title(script, line)
     caption_lines = drop_title_duplicates(build_from_words(script, line, words), title)

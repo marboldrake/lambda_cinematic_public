@@ -29,13 +29,17 @@ const CaptionGroupView: React.FC<{
   const enter = spring({ frame, fps, config: { damping: 18, mass: 0.6, stiffness: 110 } });
   const scale = 0.9 + 0.1 * Math.min(enter, 1.02);
   const lift = (1 - Math.min(enter, 1)) * 22;
+  const isTop = group.anchor !== 'bottom';
+  const { height } = useVideoConfig();
+  const offset = Math.round(height * (group.vertical ?? 0.12));
 
   return (
     <AbsoluteFill
       style={{
-        justifyContent: 'flex-end',
+        justifyContent: isTop ? 'flex-start' : 'flex-end',
         alignItems: 'center',
-        paddingBottom: 420,
+        paddingTop: isTop ? offset : 0,
+        paddingBottom: isTop ? 0 : offset,
       }}
     >
       <div

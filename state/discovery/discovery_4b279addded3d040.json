@@ -1,0 +1,89 @@
+{
+  "source": "heuristica",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "concept": "Si el Sol se apagara ahora, tardarías ocho minutos en notarlo.",
+      "primitive": null,
+      "animation": null,
+      "overlays": [
+        "fianzas/fianza_balance"
+      ],
+      "rationale": "sin conceptos visuales claros"
+    },
+    {
+      "scene_id": 2,
+      "concept": "La luz tarda ocho minutos en llegar. Cuando se apagara, seguiríamos viendo el ci",
+      "primitive": null,
+      "animation": null,
+      "overlays": [
+        "fianzas/fianza_balance"
+      ],
+      "rationale": "sin conceptos visuales claros"
+    },
+    {
+      "scene_id": 3,
+      "concept": "y la Tierra seguiría girando, congelándose desde la superficie hacia el interior",
+      "primitive": null,
+      "animation": null,
+      "overlays": [
+        "fianzas/fianza_balance"
+      ],
+      "rationale": "sin conceptos visuales claros"
+    },
+    {
+      "scene_id": 4,
+      "concept": "En una semana las ciudades quedarían a oscuras y el agua empezaría a congelarse.",
+      "primitive": null,
+      "animation": null,
+      "overlays": [
+        "fianzas/fianza_balance"
+      ],
+      "rationale": "sin conceptos visuales claros"
+    },
+    {
+      "scene_id": 5,
+      "concept": "El pánico llegaría antes que el frío: sin luz no hay cosechas ni telecomunicacio",
+      "primitive": null,
+      "animation": null,
+      "overlays": [
+        "fianzas/fianza_balance"
+      ],
+      "rationale": "sin conceptos visuales claros"
+    },
+    {
+      "scene_id": 6,
+      "concept": "Pero la gravedad no cambiaría: la Tierra seguiría atrapada en su órbita.",
+      "primitive": "fall",
+      "animation": {
+        "id": "cf87325b55",
+        "kind": "fall",
+        "sheet_path": "C:\\Users\\arafa\\Documents\\lambda_cinematic_public\\output\\video_01\\animations\\fall_cf87325b55.png",
+        "frames": 24,
+        "frame_width": 256,
+        "frame_height": 256,
+        "fps": 12,
+        "animation": "falling_object",
+        "description": "Objeto que cae con estela y flecha de gravedad",
+        "tags": [
+          "fall",
+          "falling_object"
+        ]
+      },
+      "overlays": [
+        "fianzas/fianza_balance"
+      ],
+      "rationale": "coincidencias: gravedad, orbita"
+    },
+    {
+      "scene_id": 7,
+      "concept": "Así que el fin del mundo no sería tan rápido como te contaron. ¿Lo sabías?",
+      "primitive": null,
+      "animation": null,
+      "overlays": [
+        "fianzas/fianza_balance"
+      ],
+      "rationale": "sin conceptos visuales claros"
+    }
+  ]
+}

@@ -120,17 +120,54 @@ class CaptionLine:
     ``highlight_index`` marca la única palabra que puede llevar el color de
     acento. Si es ``None``, el grupo entero se queda en el color base: no todas
     las palabras se destacan.
+
+    ``anchor`` y ``vertical`` dicen dónde va el texto: ``top`` con la fracción
+    de altura desde arriba, o ``bottom`` con la fracción desde abajo. Se calcula
+    por escena para no tapar al personaje.
     """
 
     words: tuple[Word, ...]
     start_sec: float
     end_sec: float
     highlight_index: int | None = None
+    anchor: str = "top"
+    vertical: float = 0.12
 
     @property
     def text(self) -> str:
         """Texto plano del grupo."""
         return " ".join(word.text for word in self.words)
+
+
+#: Zona del personaje en pantalla (fracción de altura): de la cabeza a los pies.
+CHARACTER_TOP_FRACTION: Final[float] = 0.62
+#: Franjas candidatas: (nombre, fracción central, fracción ocupada).
+CAPTION_BANDS: Final[dict[str, tuple[float, float]]] = {
+    "top": (0.10, 0.14),
+    "upper": (0.30, 0.14),
+    "bottom": (0.10, 0.12),
+}
+#: Fracción que ocupa el rótulo de cierre desde arriba.
+TITLE_ZONE_BOTTOM: Final[float] = 0.32
+
+
+def caption_band(scene_template: str, *, has_closing_title: bool = False) -> tuple[str, float]:
+    """Elige la franja libre para los subtítulos de una escena.
+
+    El personaje ocupa la mitad inferior, así que el texto va arriba. En la
+    escena de cierre el rótulo letra a letra ocupa la franja superior, por lo que
+    los subtítulos bajan lo justo para no chocar.
+
+    Args:
+        scene_template: Plantilla de la escena (``hook``, ``close``...).
+        has_closing_title: Si la escena lleva rótulo de cierre arriba.
+
+    Returns:
+        ``(anchor, vertical)`` con la fracción de altura.
+    """
+    if has_closing_title or scene_template == "close":
+        return "top", 0.36
+    return "top", CAPTION_BANDS["top"][0]
 
 
 def keywords_of(script: VideoScript) -> set[str]:
@@ -271,6 +308,8 @@ def build_captions(
     scene_start_sec: float,
     scene_end_sec: float,
     keywords: set[str] | None = None,
+    anchor: str = "top",
+    vertical: float = 0.12,
 ) -> list[CaptionLine]:
     """Convierte las palabras de una escena en grupos de subtítulo absolutos.
 
@@ -279,6 +318,8 @@ def build_captions(
         scene_start_sec: Instante absoluto en el que empieza la escena.
         scene_end_sec: Instante absoluto en el que termina la escena.
         keywords: Palabras del título y del gancho, para elegir el acento.
+        anchor: Franja donde colocar el texto (``top`` o ``bottom``).
+        vertical: Fracción de altura desde el borde elegido.
 
     Returns:
         Grupos con tiempos absolutos y recortados a la escena.
@@ -305,6 +346,8 @@ def build_captions(
                 start_sec=start,
                 end_sec=min(end, scene_end_sec),
                 highlight_index=pick_highlight(group, accent_words),
+                anchor=anchor,
+                vertical=vertical,
             )
         )
     return lines
@@ -489,6 +532,7 @@ def build_ass(
             )
             if end <= start:
                 end = start + 0.12
+            position = _position_tag(line, width=width, height=height)
             pop = (
                 "{\\fscx78\\fscy78\\t(0,110,\\fscx104\\fscy104)\\t(110,200,\\fscx100\\fscy100)}"
                 if index == 0
@@ -496,7 +540,7 @@ def build_ass(
             )
             events.append(
                 f"Dialogue: 0,{_ass_time(start)},{_ass_time(end)},Sub,,0,0,0,,"
-                f"{pop}{_animated_text(line, index)}"
+                f"{position}{pop}{_animated_text(line, index)}"
             )
 
     if title is not None and title.text.strip():
@@ -518,6 +562,24 @@ def build_ass(
     output_path.write_text(content, encoding="utf-8", newline="\n")
     LOGGER.info("Subtítulos animados en %s (%d eventos)", output_path.name, len(events))
     return output_path
+
+
+def _position_tag(line: CaptionLine, *, width: int, height: int) -> str:
+    """Genera la etiqueta ASS que coloca el grupo en su franja segura.
+
+    Args:
+        line: Grupo de subtítulo con su franja.
+        width: Ancho de referencia.
+        height: Alto de referencia.
+
+    Returns:
+        Etiqueta ``\\an``/``\\pos`` lista para anteponer al texto.
+    """
+    if line.anchor == "bottom":
+        y = int(height * (1.0 - line.vertical))
+        return f"{{\\an2\\pos({width // 2},{y})}}"
+    y = int(height * line.vertical)
+    return f"{{\\an8\\pos({width // 2},{y})}}"
 
 
 def _title_events(title: ClosingTitle) -> list[str]:
@@ -604,6 +666,8 @@ def caption_payload(lines: Sequence[CaptionLine]) -> list[dict[str, object]]:
             "startSec": round(line.start_sec, 3),
             "endSec": round(line.end_sec, 3),
             "highlight": line.highlight_index,
+            "anchor": line.anchor,
+            "vertical": round(line.vertical, 4),
             "words": [
                 {
                     "text": word.text,
@@ -663,12 +727,18 @@ def build_from_words(
         words = list(words_by_scene.get(scene.id, ()))
         if not words:
             continue
+        anchor, vertical = caption_band(
+            scene.template.value,
+            has_closing_title=scene.template.value == "close",
+        )
         lines.extend(
             build_captions(
                 words,
                 scene_start_sec=span.start_sec,
                 scene_end_sec=span.end_sec,
                 keywords=accent_words,
+                anchor=anchor,
+                vertical=vertical,
             )
         )
     if not lines:

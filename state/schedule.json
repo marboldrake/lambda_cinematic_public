@@ -119,6 +119,13 @@
       "publish_at_utc": "2026-12-07T18:00:00Z",
       "status": "pendiente",
       "uploaded": false
+    },
+    {
+      "video": "output\\video_01\\short.mp4",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "status": "pendiente",
+      "uploaded": false
     }
   ]
 }

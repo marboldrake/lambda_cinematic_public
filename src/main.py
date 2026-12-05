@@ -20,14 +20,22 @@ from __future__ import annotations
 import json
 import logging
 import os
+import sys
 import time
 from collections.abc import Sequence
 from dataclasses import asdict, dataclass, field
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Final
+from urllib.parse import quote
+
+#: ``lib/`` no está en ``sys.path`` cuando se ejecuta ``python src/main.py``.
+_REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(_REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(_REPO_ROOT))
 
 try:  # Ejecución como módulo: python -m src.main
+    from lib.asset_discovery import ANIMATION_START_SEC, discover_assets
     from src.asset_catalog import load_catalog
     from src.asset_validation import AssetPlanError, describe_plan
     from src.channels import Channel, ChannelError, load_channel
@@ -57,6 +65,7 @@ except ModuleNotFoundError:  # Ejecución directa: python src/main.py
     from channels import Channel, ChannelError, load_channel  # type: ignore[no-redef]
     from composer import compose  # type: ignore[no-redef]
     from gemini_agent import GeminiConfigError, ScriptGenerationError  # type: ignore[no-redef]
+    from lib.asset_discovery import ANIMATION_START_SEC, discover_assets  # type: ignore[no-redef]
     from metadata_builder import build_metadata_txt  # type: ignore[no-redef]
     from models import VideoScript  # type: ignore[no-redef]
     from music_generator import generate_music  # type: ignore[no-redef]
@@ -324,12 +333,45 @@ def produce_video(
         result.assets = describe_plan(script, catalog)
         result.assets["channel"] = channel.id
         result.assets["visual_profile"] = visual_profile
+        result.timings["script"] = round(time.monotonic() - started, 2)
+
+        started = time.monotonic()
+        discovery = discover_assets(
+            script,
+            catalog,
+            directory / "animations",
+            cache_dir=PROJECT_ROOT / "state" / "discovery",
+        )
+        result.assets["discovery"] = discovery.to_dict()
+        animations_payload: dict[int, dict[str, object]] = {}
+        animation_times: dict[int, float] = {}
+        overlay_map: dict[int, list[str]] = {}
+        for item in discovery.scenes:
+            if item.overlays:
+                overlay_map[item.scene_id] = list(item.overlays)
+            if item.animation is None:
+                continue
+            sheet = Path(item.animation.sheet_path).resolve()
+            try:
+                relative = sheet.relative_to(PROJECT_ROOT).as_posix()
+            except ValueError:
+                LOGGER.warning("Animación fuera del repo (%s); se omite", sheet)
+                continue
+            animations_payload[item.scene_id] = {
+                "url": "/" + quote(relative, safe="/"),
+                "frames": item.animation.frames,
+                "fps": item.animation.fps,
+                "start_sec": ANIMATION_START_SEC,
+                "anchor": "left" if item.scene_id % 2 else "right",
+                "animation": item.animation.animation,
+            }
+            animation_times[item.scene_id] = ANIMATION_START_SEC
+        result.timings["discovery"] = round(time.monotonic() - started, 2)
         (directory / "asset_plan.json").write_text(
             json.dumps(result.assets, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
             newline="\n",
         )
-        result.timings["script"] = round(time.monotonic() - started, 2)
 
         started = time.monotonic()
         audio_paths = generate_audio(script.scenes, audio_dir)
@@ -361,7 +403,11 @@ def produce_video(
 
         started = time.monotonic()
         frames_by_scene = render_frames(
-            script, frames_dir, fps=fps, visual_profile=visual_profile
+            script,
+            frames_dir,
+            fps=fps,
+            visual_profile=visual_profile,
+            animations=animations_payload,
         )
         result.timings["render"] = round(time.monotonic() - started, 2)
 
@@ -375,6 +421,8 @@ def produce_video(
             fps=fps,
             music_path=music_path,
             timeline=timeline,
+            animations=animation_times,
+            overlays=overlay_map,
         )
         result.timings["compose"] = round(time.monotonic() - started, 2)
         compose_diag_path = work_dir / "compose_diag.json"

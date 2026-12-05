@@ -20,6 +20,8 @@ export type CaptionGroup = {
   startSec: number;
   endSec: number;
   highlight: number | null;
+  anchor: 'top' | 'bottom';
+  vertical: number;
   words: CaptionWord[];
 };
 

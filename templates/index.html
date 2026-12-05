@@ -27,6 +27,7 @@
       import { preloadTextures, createOverlay } from '../lib/asset_stage.js';
       import { createCinematicStage } from '../lib/cinematic/stage.js';
       import { createCinematicCharacter } from '../lib/cinematic/ink.js';
+      import { createSpriteAnimation } from '../lib/cinematic/anim_sprite.js';
       import { resolveProfile } from '../lib/cinematic/profiles.js';
       import { buildHook } from './cinematic_scene.js';
       import { buildContext } from './cinematic_scene.js';
@@ -47,6 +48,7 @@
       let camera = null;
       let current = null;
       let overlays = [];
+      let spriteAnimation = null;
 
       window.__sceneReady = false;
       window.__lastRenderError = null;
@@ -73,6 +75,7 @@
             payload.character_url,
             ...poseUrls,
             ...(payload.overlay_urls ?? []),
+            ...(payload.animation?.url ? [payload.animation.url] : []),
           ]);
 
           if (renderer === null) {
@@ -116,6 +119,12 @@
           scene.add(background.group);
           scene.add(character.group);
 
+          spriteAnimation = createSpriteAnimation(
+            THREE,
+            payload.animation ?? null,
+            scene
+          );
+
           overlays = (payload.overlay_urls ?? [])
             .map((url) => createOverlay(THREE, url))
             .filter((overlay) => overlay !== null);
@@ -129,6 +138,8 @@
             character_texture: Boolean(payload.character_url),
             background_texture: Boolean(payload.background_url),
             overlays: overlays.length,
+            animation: payload.animation ? payload.animation.animation : null,
+            animation_url: payload.animation?.url ?? null,
             depth_layers: profile.settings.depthLayers,
             particles: profile.settings.particles,
             shafts: profile.settings.lightShafts,
@@ -149,6 +160,9 @@
 
           current.update(0);
           overlays.forEach((overlay) => overlay.update(0));
+          if (spriteAnimation) {
+            spriteAnimation.update(0);
+          }
           renderer.render(scene, camera);
           window.__sceneReady = true;
           return true;
@@ -187,6 +201,9 @@
         try {
           current.update(time);
           overlays.forEach((overlay) => overlay.update(time));
+          if (spriteAnimation) {
+            spriteAnimation.update(time);
+          }
           renderer.render(scene, camera);
           return true;
         } catch (error) {

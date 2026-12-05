@@ -174,10 +174,8 @@ def _pose_sequence(
                 break
 
     schedule = [(0.0, primary)]
-    if secondary != primary and scene.duration_sec > 2.5:
-        schedule.append((round(scene.duration_sec * 0.55, 3), secondary))
-    if scene.duration_sec > 6.0 and len(schedule) == 2:
-        schedule.append((round(scene.duration_sec * 0.82, 3), primary))
+    if secondary != primary and scene.duration_sec > 5.0:
+        schedule.append((round(scene.duration_sec * 0.62, 3), secondary))
 
     sequence: list[dict[str, object]] = []
     for from_sec, pose in schedule:
@@ -215,6 +213,7 @@ def _scene_payload(
     root: Path,
     catalog: dict[str, object],
     visual_profile: str = DEFAULT_VISUAL_PROFILE,
+    animation: dict[str, object] | None = None,
 ) -> dict[str, object]:
     """Serializa una escena para ``window.__initScene``.
 
@@ -262,6 +261,7 @@ def _scene_payload(
         "character_url": character_url,
         "pose_sequence": pose_sequence,
         "overlay_urls": overlay_urls,
+        "animation": animation,
         "visual_profile": visual_profile,
         "grade": {"shadow": 0x0A1630, "highlight": 0xFFC38A, "strength": 0.85},
         "width": width,
@@ -375,6 +375,7 @@ def _render_scene(
     root: Path,
     catalog: dict[str, object],
     visual_profile: str = DEFAULT_VISUAL_PROFILE,
+    animation: dict[str, object] | None = None,
 ) -> Path:
     """Captura todos los frames de una escena.
 
@@ -409,6 +410,7 @@ def _render_scene(
         root=root,
         catalog=catalog,
         visual_profile=visual_profile,
+        animation=animation,
     )
     page.evaluate("(payload) => window.__initScene(payload)", payload)  # type: ignore[attr-defined]
 
@@ -481,6 +483,7 @@ def render_frames(
     height: int = DEFAULT_HEIGHT,
     memory_limit_gb: float = DEFAULT_MEMORY_LIMIT_GB,
     visual_profile: str = DEFAULT_VISUAL_PROFILE,
+    animations: dict[int, dict[str, object]] | None = None,
 ) -> dict[int, Path]:
     """Renderiza todas las escenas del guion y devuelve sus carpetas de frames.
 
@@ -541,6 +544,7 @@ def render_frames(
                     root=root,
                     catalog=catalog,
                     visual_profile=visual_profile,
+                    animation=(animations or {}).get(scene.id),
                 )
                 stats["start_sec"] = span.start_sec
                 scene_stats.append(stats)

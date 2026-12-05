@@ -22,7 +22,13 @@ from src.channels import ChannelError, list_channels, load_channel
 from src.models import VideoScript
 
 #: En el repositorio público los assets se montan desde la biblioteca privada.
-ASSETS_ON_DISK = (Path(__file__).resolve().parent.parent / "assets" / "Personajes").is_dir()
+ASSETS_ON_DISK = (
+    Path(__file__).resolve().parent.parent
+    / "assets"
+    / "Personajes"
+    / "abogado"
+    / "abogado_explicativo.png"
+).is_file()
 needs_assets = pytest.mark.skipif(not ASSETS_ON_DISK, reason="assets viven en lambda-assets-library")
 
 
