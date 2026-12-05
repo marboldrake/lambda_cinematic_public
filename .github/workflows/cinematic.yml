@@ -1,4 +1,4 @@
-﻿# Producción de Shorts con motor cinematográfico (Lambda Cinematic).
+# Producción de Shorts con motor cinematográfico (Lambda Cinematic).
 #
 # Solo ejecución manual: no hay cron y la publicación en YouTube está apagada.
 # El perfil visual se elige al lanzar el workflow (low / medium / high).
@@ -135,6 +135,7 @@ jobs:
       - name: Producir vídeos
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COVER_API_KEY: ${{ secrets.COVER_API_KEY }}
           VIDEOS: ${{ inputs.videos || '2' }}
           TOPIC: ${{ inputs.topic }}
           SCRIPT_JSON_DIR: ${{ inputs.offline == 'true' && 'tests/fixtures' || '' }}
