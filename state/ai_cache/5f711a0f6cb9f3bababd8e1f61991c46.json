@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "created_at": "2026-12-05T13:05:09+00:00",
+  "payload": {
+    "title": "¿Qué pasaría si la GRAVEDAD se DUPLICARA hoy?",
+    "description": "Descubre el desastroso impacto de doblar la fuerza de gravedad en la Tierra de un segundo a otro. #whatif #ciencia #curiosidades #espacio #fisica",
+    "hook": "¿Soportaría tu cuerpo el doble de tu propio peso?",
+    "character": "astonauta",
+    "scenes": [
+      {
+        "id": 1,
+        "template": "hook",
+        "duration_sec": 4.0,
+        "narration": "¿Soportaría tu cuerpo el doble de tu propio peso?",
+        "character_emotion": "surprised",
+        "character_pose": "sorprendido",
+        "camera_move": "dolly_in",
+        "background_variant": "cityscape",
+        "background_asset": "city/city_1",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "extras/mixkit_cinematic_whoosh_fast_transition_1492",
+            "at_sec": 0.2,
+            "duration_sec": 1.0,
+            "gain": 0.7
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "template": "context",
+        "duration_sec": 6.5,
+        "narration": "Si la gravedad terrestre aumentara al doble en este instante, todo en el planeta pesaría el doble de inmediato.",
+        "character_emotion": "thinking",
+        "character_pose": "explicativo",
+        "camera_move": "pan_left",
+        "background_variant": "particles",
+        "background_asset": "city/city_3",
+        "overlays": [],
+        "sfx_cues": []
+      },
+      {
+        "id": 3,
+        "template": "development",
+        "duration_sec": 8.0,
+        "narration": "Los edificios y puentes colapsarían bajo su propia estructura. Tu corazón tendría que trabajar al límite para potenciar la sangre hasta tu cerebro.",
+        "character_emotion": "angry",
+        "character_pose": "agachado",
+        "camera_move": "shake",
+        "background_variant": "grid",
+        "background_asset": "city/city_5",
+        "overlays": [
+          "fianzas/fianza_edificios"
+        ],
+        "sfx_cues": [
+          {
+            "asset": "tecnology/mixkit_bass_double_swell_2666",
+            "at_sec": 0.5,
+            "duration_sec": 1.5,
+            "gain": 0.6
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "template": "climax",
+        "duration_sec": 9.0,
+        "narration": "En cuestión de minutos, los aviones caerían del cielo y la atmósfera se comprimiría, haciendo que respirar fuera una tortura mortal.",
+        "character_emotion": "surprised",
+        "character_pose": "cayendo",
+        "camera_move": "zoom_out",
+        "background_variant": "particles",
+        "background_asset": "city/city_7",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "extras/mixkit_cool_impact_movie_trailer_2909",
+            "at_sec": 0.1,
+            "duration_sec": 2.0,
+            "gain": 0.8
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "template": "close",
+        "duration_sec": 7.5,
+        "narration": "La vida humana se extinguiría en días. ¿Crees que lograrías sobrevivir las primeras horas? ¡Coméntalo abajo!",
+        "character_emotion": "neutral",
+        "character_pose": "indicando",
+        "camera_move": "pan_right",
+        "background_variant": "gradient",
+        "background_asset": "city/city_1",
+        "overlays": [],
+        "sfx_cues": [
+          {
+            "asset": "notfication/mixkit_bell_notification_933",
+            "at_sec": 0.3,
+            "duration_sec": 1.0,
+            "gain": 0.5
+          }
+        ]
+      }
+    ],
+    "music": {
+      "genre": "cinematic",
+      "emotion": "tensión extrema",
+      "atmosphere": "caótica y opresiva",
+      "bpm": 110,
+      "key_root": "C",
+      "scale": "minor",
+      "progression": [
+        0,
+        5,
+        3,
+        4
+      ],
+      "chords": "power",
+      "percussion": "cinematic",
+      "bass_style": "sub",
+      "lead": "synth",
+      "pad": "dark",
+      "melody_density": 0.2,
+      "harmonic_rhythm_bars": 2,
+      "energy": 0.8,
+      "tension": 0.95,
+      "brightness": 0.2,
+      "impact_positions": [
+        0.12,
+        0.72
+      ],
+      "phase_energy": {
+        "hook": 0.6,
+        "context": 0.5,
+        "development": 0.75,
+        "climax": 0.98,
+        "close": 0.4
+      },
+      "ending": "cut",
+      "variation_seed": 8421
+    },
+    "publish_at_utc": "2026-12-08T17:00:00Z",
+    "ideal_publish_time_utc": "17:00 UTC",
+    "ideal_publish_time_canarias": "17:00 (Canarias, UTC+0)"
+  }
+}
