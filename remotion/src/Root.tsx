@@ -28,6 +28,8 @@ const defaultProps: ShortProps = {
       startSec: 0,
       endSec: 2,
       highlight: 0,
+      anchor: 'bottom',
+      vertical: 0.1,
       words: [{ text: 'Demostración', startSec: 0, endSec: 2 }],
     },
   ],

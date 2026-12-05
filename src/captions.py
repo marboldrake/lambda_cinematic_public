@@ -1,4 +1,4 @@
-"""Subtítulos animados y rótulo de cierre a partir de los tiempos reales.
+﻿"""Subtítulos animados y rótulo de cierre a partir de los tiempos reales.
 
 ``edge-tts`` devuelve, además del audio, un evento ``WordBoundary`` por palabra
 con su instante de entrada y su duración. Con esos tiempos se generan dos cosas:
@@ -141,33 +141,31 @@ class CaptionLine:
 
 #: Zona del personaje en pantalla (fracción de altura): de la cabeza a los pies.
 CHARACTER_TOP_FRACTION: Final[float] = 0.62
-#: Franjas candidatas: (nombre, fracción central, fracción ocupada).
-CAPTION_BANDS: Final[dict[str, tuple[float, float]]] = {
-    "top": (0.10, 0.14),
-    "upper": (0.30, 0.14),
-    "bottom": (0.10, 0.12),
+#: Franjas candidatas: (fracción central, fracción ocupada).
+CAPTION_BANDS: Final[dict[str, float]] = {
+    "top": 0.17,
+    "bottom": 0.10,
 }
-#: Fracción que ocupa el rótulo de cierre desde arriba.
-TITLE_ZONE_BOTTOM: Final[float] = 0.32
+#: Fracción que ocupa el título de capítulo desde arriba.
+TITLE_ZONE_BOTTOM: Final[float] = 0.30
 
 
 def caption_band(scene_template: str, *, has_closing_title: bool = False) -> tuple[str, float]:
     """Elige la franja libre para los subtítulos de una escena.
 
-    El personaje ocupa la mitad inferior, así que el texto va arriba. En la
-    escena de cierre el rótulo letra a letra ocupa la franja superior, por lo que
-    los subtítulos bajan lo justo para no chocar.
+    El personaje está a la izquierda y el título del capítulo ocupa la franja
+    superior centrada, así que los subtítulos van abajo para no pisar ni al uno
+    ni al otro.
 
     Args:
         scene_template: Plantilla de la escena (``hook``, ``close``...).
         has_closing_title: Si la escena lleva rótulo de cierre arriba.
 
     Returns:
-        ``(anchor, vertical)`` con la fracción de altura.
+        ``(anchor, vertical)`` con la fracción de altura desde el borde.
     """
-    if has_closing_title or scene_template == "close":
-        return "top", 0.36
-    return "top", CAPTION_BANDS["top"][0]
+    _ = scene_template, has_closing_title
+    return "top", CAPTION_BANDS["top"]
 
 
 def keywords_of(script: VideoScript) -> set[str]:

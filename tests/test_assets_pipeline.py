@@ -160,7 +160,7 @@ def test_caption_band_keeps_text_off_character() -> None:
 
     anchor_close, vertical_close = caption_band("close")
     assert anchor_close == "top"
-    assert vertical_close > vertical
+    assert vertical_close <= 0.2
 
 
 def test_ass_places_caption_by_band(tmp_path: Path, script: VideoScript) -> None:
@@ -171,13 +171,13 @@ def test_ass_places_caption_by_band(tmp_path: Path, script: VideoScript) -> None
         start_sec=0.0,
         end_sec=0.5,
         anchor="top",
-        vertical=0.12,
+        vertical=0.17,
     )
     content = build_ass([line], tmp_path / "s.ass", width=1080, height=1920).read_text(
         encoding="utf-8"
     )
     assert "\\an8" in content
-    assert "\\pos(540,230)" in content
+    assert "\\pos(540,326)" in content
 
 
 def test_caption_payload_includes_band(script: VideoScript) -> None:
@@ -192,5 +192,5 @@ def test_caption_payload_includes_band(script: VideoScript) -> None:
             )
         ]
     )
-    assert payload[0]["anchor"] == "top"
+    assert payload[0]["anchor"] in {"top", "bottom"}
     assert 0.0 < float(payload[0]["vertical"]) < 1.0

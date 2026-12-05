@@ -9,6 +9,7 @@ import {
 } from 'remotion';
 
 import { Captions } from './Captions';
+import { ChapterTitle } from './ChapterTitle';
 import { ClosingTitle } from './ClosingTitle';
 import { useProjectFonts } from './Fonts';
 import type { SceneClip, ShortProps } from './types';
@@ -115,6 +116,10 @@ export const Short: React.FC<ShortProps> = ({
           >
             <SceneShot scene={scene} index={index} durationInFrames={durationInFrames} />
             <Audio src={staticFile(scene.src)} />
+            <ChapterTitle
+              template={scene.template}
+              durationInFrames={Math.min(durationInFrames, Math.round(2.2 * fps))}
+            />
             {index > 0 ? <SceneFlash durationInFrames={6} /> : null}
           </Sequence>
         );

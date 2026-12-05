@@ -38,7 +38,6 @@ try:  # Ejecución como módulo: python -m src.main
     from src.utils import ensure_dir
 except ModuleNotFoundError:  # Ejecución directa: python src/main.py
     from asset_catalog import (  # type: ignore[no-redef]
-        EMOTION_TO_POSE,
         background_hero,
         character_image,
         load_catalog,
@@ -130,6 +129,46 @@ def frame_count(duration_sec: float, fps: int) -> int:
     return max(1, math.ceil(duration_sec * fps))
 
 
+#: Gestos principales de la producción y la pose del catálogo que los representa.
+MAIN_GESTURES: Final[dict[str, str]] = {
+    "saludo": "saludando",
+    "pensativo": "pensativo",
+    "explicativo": "explicativo",
+    "hablando": "explicativo",
+}
+#: Pose prohibida: el personaje no debe caer nunca.
+FORBIDDEN_POSES: Final[frozenset[str]] = frozenset({"cayendo"})
+
+
+def _resolve_gesture(scene: Scene, catalog: dict[str, object], character_id: str) -> tuple[str, str]:
+    """Traduce la pose del guion a uno de los cuatro gestos principales.
+
+    Args:
+        scene: Escena del guion.
+        catalog: Catálogo cargado.
+        character_id: Personaje canónico.
+
+    Returns:
+        ``(gesto, pose)`` con la pose válida del catálogo.
+    """
+    requested = (scene.character_pose or "").strip().lower()
+    if requested in FORBIDDEN_POSES:
+        requested = "explicativo"
+    gesture = next(
+        (name for name, pose in MAIN_GESTURES.items() if pose == requested), None
+    )
+    if gesture is None:
+        # Se acepta la pose si existe en el catálogo, pero el cierre siempre saluda.
+        gesture = requested or "explicativo"
+    pose = MAIN_GESTURES.get(gesture, gesture)
+    if scene.template.value == "close":
+        return "saludo", MAIN_GESTURES["saludo"]
+    resolved = resolve_pose(catalog, character_id, pose) or resolve_pose(
+        catalog, character_id, "explicativo"
+    )
+    return gesture, resolved or pose
+
+
 def _pose_sequence(
     scene: Scene,
     character_id: str,
@@ -138,9 +177,8 @@ def _pose_sequence(
 ) -> list[dict[str, object]]:
     """Construye la secuencia de poses del personaje dentro de una escena.
 
-    El personaje no se queda en una sola imagen: empieza con la pose pedida por
-    el guion y, hacia el final de la escena, cambia a otra pose coherente con la
-    emoción (o a un movimiento) para que la escena respire.
+    Solo hay cuatro gestos principales. El cierre saluda siempre y nunca se
+    cambia de pose a mitad: el personaje se mantiene estable mientras explica.
 
     Args:
         scene: Escena del guion.
@@ -149,23 +187,17 @@ def _pose_sequence(
         root: Raíz del repositorio.
 
     Returns:
-        Lista de ``{"url", "from_sec"}`` ordenada; vacía si no hay imagen.
+        Lista de ``{"url", "from_sec"}``; vacía si no hay imagen.
     """
-    primary = scene.character_pose
-    emotion_pose = resolve_pose(
-        catalog, character_id, EMOTION_TO_POSE.get(scene.character_emotion.value, "explicativo")
-    )
-    secondary = emotion_pose or primary
-    if secondary == primary:
+    gesture, primary = _resolve_gesture(scene, catalog, character_id)
+    secondary = primary
+    if scene.template.value != "close" and scene.duration_sec > 5.0:
+        # Un único cambio, y solo hacia un gesto distinto con sentido.
         candidates = (
-            "indicando",
-            "caminando",
-            "pensativo",
             "explicativo",
+            "pensativo",
             "saludando",
-            "feliz",
         )
-        # Rota el orden según la escena para que no todas cambien a la misma pose.
         offset = scene.id % len(candidates)
         for candidate in candidates[offset:] + candidates[:offset]:
             resolved = resolve_pose(catalog, character_id, candidate)
@@ -174,14 +206,16 @@ def _pose_sequence(
                 break
 
     schedule = [(0.0, primary)]
-    if secondary != primary and scene.duration_sec > 5.0:
-        schedule.append((round(scene.duration_sec * 0.62, 3), secondary))
+    if secondary != primary:
+        schedule.append((round(scene.duration_sec * 0.6, 3), secondary))
 
     sequence: list[dict[str, object]] = []
     for from_sec, pose in schedule:
         url = _asset_url(character_image(catalog, character_id, pose), root=root)
         if url:
-            sequence.append({"url": url, "from_sec": from_sec, "pose": pose})
+            sequence.append(
+                {"url": url, "from_sec": from_sec, "pose": pose, "gesture": gesture}
+            )
     return sequence
 
 

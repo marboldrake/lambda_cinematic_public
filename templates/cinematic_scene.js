@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Escenas cinematográficas: un único módulo con los cinco papeles narrativos.
  *
  * Todas comparten la misma base (cámara, personaje, escenario) y solo cambian el
@@ -51,7 +51,7 @@ export function buildHook(context) {
       depthWrite: false,
     })
   );
-  ring.position.set(0, -1.9, 1.1);
+  ring.position.set(0.95, -1.9, 1.1);
   scene.add(ring);
 
   return {
@@ -85,7 +85,7 @@ export function buildContext(context) {
         depthWrite: false,
       })
     );
-    mesh.position.set(side * 1.7, -1.4, 1.2);
+    mesh.position.set(side * 2.0, -1.4, 1.2);
     scene.add(mesh);
     return mesh;
   });
@@ -161,7 +161,7 @@ export function buildClimax(context) {
         depthWrite: false,
       })
     );
-    mesh.position.set(0, -1.6, 1.3);
+    mesh.position.set(0.95, -1.4, 1.3);
     scene.add(mesh);
     return mesh;
   });

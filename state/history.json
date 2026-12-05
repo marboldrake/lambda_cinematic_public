@@ -2702,6 +2702,246 @@
           ]
         }
       }
+    },
+    {
+      "date": "2026-12-05T15:11:44+00:00",
+      "title": "¿Qué pasaría si el Sol se apagara esta noche?",
+      "topic": "automático",
+      "channel": "what_if",
+      "character": "filosofo",
+      "duration_sec": 42.37,
+      "scenes": 7,
+      "video_id": null,
+      "file": "output\\video_01\\short.mp4",
+      "quality_passed": true,
+      "compositor": "ffmpeg",
+      "publish_at_utc": "2027-01-15T18:30:00Z",
+      "music": "cinematic / tensión creciente",
+      "assets": {
+        "channel": "what_if",
+        "character": "filosofo",
+        "music": {
+          "genre": "cinematic",
+          "emotion": "tensión creciente",
+          "atmosphere": "oscura y épica",
+          "bpm": 92,
+          "key_root": "D",
+          "scale": "minor",
+          "progression": [
+            0,
+            5,
+            3,
+            4
+          ],
+          "chords": "triads",
+          "percussion": "cinematic",
+          "bass_style": "sub",
+          "lead": "bell",
+          "pad": "dark",
+          "melody_density": 0.3,
+          "harmonic_rhythm_bars": 2,
+          "energy": 0.7,
+          "tension": 0.9,
+          "brightness": 0.25,
+          "impact_positions": [
+            0.15,
+            0.68
+          ],
+          "phase_energy": {
+            "hook": 0.55,
+            "context": 0.4,
+            "development": 0.6,
+            "climax": 0.95,
+            "close": 0.3
+          },
+          "ending": "resolve",
+          "variation_seed": 11
+        },
+        "publish_at_utc": "2027-01-15T18:30:00Z",
+        "scenes": [
+          {
+            "id": 1,
+            "template": "hook",
+            "background": "nature/nature_3",
+            "background_file": "assets/Backgrounds/nature/nature_3/origbig.png",
+            "pose": "sorprendido",
+            "character_file": "assets/Personajes/filosofo/filosofo_sorprendido.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_air_woosh_1489",
+                "at_sec": 0.2,
+                "duration_sec": 1.2,
+                "gain": 0.8
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "template": "context",
+            "background": "nature/nature_1",
+            "background_file": "assets/Backgrounds/nature/nature_1/origbig.png",
+            "pose": "explicativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_explicativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 3,
+            "template": "development",
+            "background": "nature/nature_5",
+            "background_file": "assets/Backgrounds/nature/nature_5/origbig.png",
+            "pose": "pensativo",
+            "character_file": "assets/Personajes/filosofo/filosofo_pensativo.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 4,
+            "template": "development",
+            "background": "nature/nature_2",
+            "background_file": "assets/Backgrounds/nature/nature_2/origbig.png",
+            "pose": "caminando",
+            "character_file": "assets/Personajes/filosofo/filosofo_caminando.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 5,
+            "template": "climax",
+            "background": "nature/nature_4",
+            "background_file": "assets/Backgrounds/nature/nature_4/origbig.png",
+            "pose": "indicando",
+            "character_file": "assets/Personajes/filosofo/filosofo_indicando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "extras/mixkit_movie_trailer_epic_impact_2908",
+                "at_sec": 0.4,
+                "duration_sec": 1.6,
+                "gain": 0.9
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "template": "development",
+            "background": "nature/nature_6",
+            "background_file": "assets/Backgrounds/nature/nature_6/origbig.png",
+            "pose": "feliz",
+            "character_file": "assets/Personajes/filosofo/filosofo_feliz.png",
+            "overlays": [],
+            "sfx": []
+          },
+          {
+            "id": 7,
+            "template": "close",
+            "background": "nature/nature_7",
+            "background_file": "assets/Backgrounds/nature/nature_7/origbig.png",
+            "pose": "saludando",
+            "character_file": "assets/Personajes/filosofo/filosofo_saludando.png",
+            "overlays": [],
+            "sfx": [
+              {
+                "asset": "notfication/mixkit_bell_notification_933",
+                "at_sec": 3.6,
+                "duration_sec": 0.8,
+                "gain": 0.6
+              }
+            ]
+          }
+        ],
+        "visual_profile": "medium",
+        "discovery": {
+          "source": "heuristica",
+          "scenes": [
+            {
+              "scene_id": 1,
+              "concept": "Si el Sol se apagara ahora, tardarías ocho minutos en notarlo.",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 2,
+              "concept": "La luz tarda ocho minutos en llegar. Cuando se apagara, seguiríamos viendo el ci",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 3,
+              "concept": "y la Tierra seguiría girando, congelándose desde la superficie hacia el interior",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 4,
+              "concept": "En una semana las ciudades quedarían a oscuras y el agua empezaría a congelarse.",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 5,
+              "concept": "El pánico llegaría antes que el frío: sin luz no hay cosechas ni telecomunicacio",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            },
+            {
+              "scene_id": 6,
+              "concept": "Pero la gravedad no cambiaría: la Tierra seguiría atrapada en su órbita.",
+              "primitive": "fall",
+              "animation": {
+                "id": "cf87325b55",
+                "kind": "fall",
+                "sheet_path": "C:\\Users\\arafa\\Documents\\lambda_cinematic_public\\output\\video_01\\animations\\fall_cf87325b55.png",
+                "frames": 24,
+                "frame_width": 256,
+                "frame_height": 256,
+                "fps": 12,
+                "animation": "falling_object",
+                "description": "Objeto que cae con estela y flecha de gravedad",
+                "tags": [
+                  "fall",
+                  "falling_object"
+                ]
+              },
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "coincidencias: gravedad, orbita"
+            },
+            {
+              "scene_id": 7,
+              "concept": "Así que el fin del mundo no sería tan rápido como te contaron. ¿Lo sabías?",
+              "primitive": null,
+              "animation": null,
+              "overlays": [
+                "fianzas/fianza_balance"
+              ],
+              "rationale": "sin conceptos visuales claros"
+            }
+          ]
+        }
+      }
     }
   ]
 }
